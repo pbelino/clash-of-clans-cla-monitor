@@ -1,0 +1,337 @@
+{
+  "items": [
+    {
+      "result": "lose",
+      "endTime": "20261224T221133.000Z",
+      "teamSize": 10,
+      "attacksPerMember": 2,
+      "battleModifier": "none",
+      "clan": {
+        "tag": "#2C829YRCP",
+        "name": "Seinão?",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/5bgx_6g9BSjpL36LA9DSN2XJX7neEQJk0f04MrAh50E.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/5bgx_6g9BSjpL36LA9DSN2XJX7neEQJk0f04MrAh50E.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/5bgx_6g9BSjpL36LA9DSN2XJX7neEQJk0f04MrAh50E.png"
+        },
+        "clanLevel": 13,
+        "attacks": 16,
+        "stars": 28,
+        "destructionPercentage": 96.6,
+        "expEarned": 173
+      },
+      "opponent": {
+        "tag": "#9VRQ2PLP",
+        "name": "Emohlaem",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/O4Yia4oDE7IcI2BOBxOmyZk_0r-uhfMLx0vc7bzUN48.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/O4Yia4oDE7IcI2BOBxOmyZk_0r-uhfMLx0vc7bzUN48.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/O4Yia4oDE7IcI2BOBxOmyZk_0r-uhfMLx0vc7bzUN48.png"
+        },
+        "clanLevel": 23,
+        "stars": 29,
+        "destructionPercentage": 97.5
+      }
+    },
+    {
+      "result": "lose",
+      "endTime": "20261222T221010.000Z",
+      "teamSize": 10,
+      "attacksPerMember": 2,
+      "battleModifier": "none",
+      "clan": {
+        "tag": "#2C829YRCP",
+        "name": "Seinão?",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/y9a6-FLSWDqZlbw50mtJDz-4hUrg4QUMsEj_U0G7sF4.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/y9a6-FLSWDqZlbw50mtJDz-4hUrg4QUMsEj_U0G7sF4.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/y9a6-FLSWDqZlbw50mtJDz-4hUrg4QUMsEj_U0G7sF4.png"
+        },
+        "clanLevel": 13,
+        "attacks": 19,
+        "stars": 29,
+        "destructionPercentage": 97.3,
+        "expEarned": 169
+      },
+      "opponent": {
+        "tag": "#2LGU2Y8C2",
+        "name": "La Ciénaga",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/DJfwpk5_5EjZGQimPMHX7GiGZ57XRWUUN46WsmDOiwI.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/DJfwpk5_5EjZGQimPMHX7GiGZ57XRWUUN46WsmDOiwI.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/DJfwpk5_5EjZGQimPMHX7GiGZ57XRWUUN46WsmDOiwI.png"
+        },
+        "clanLevel": 20,
+        "stars": 29,
+        "destructionPercentage": 98.9
+      }
+    },
+    {
+      "result": "win",
+      "endTime": "20261220T221302.000Z",
+      "teamSize": 10,
+      "attacksPerMember": 2,
+      "battleModifier": "none",
+      "clan": {
+        "tag": "#2C829YRCP",
+        "name": "Seinão?",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/y9a6-FLSWDqZlbw50mtJDz-4hUrg4QUMsEj_U0G7sF4.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/y9a6-FLSWDqZlbw50mtJDz-4hUrg4QUMsEj_U0G7sF4.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/y9a6-FLSWDqZlbw50mtJDz-4hUrg4QUMsEj_U0G7sF4.png"
+        },
+        "clanLevel": 13,
+        "attacks": 12,
+        "stars": 30,
+        "destructionPercentage": 100.0,
+        "expEarned": 219
+      },
+      "opponent": {
+        "tag": "#2RQG8YRQ2",
+        "name": "Eminencia",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/rQrY60ahtjdzCWbGrFqeMlFk_nv4RifX2bt7PwOUsxQ.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/rQrY60ahtjdzCWbGrFqeMlFk_nv4RifX2bt7PwOUsxQ.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/rQrY60ahtjdzCWbGrFqeMlFk_nv4RifX2bt7PwOUsxQ.png"
+        },
+        "clanLevel": 16,
+        "stars": 27,
+        "destructionPercentage": 97.0
+      }
+    },
+    {
+      "result": "lose",
+      "endTime": "20261216T224212.000Z",
+      "teamSize": 10,
+      "attacksPerMember": 2,
+      "battleModifier": "none",
+      "clan": {
+        "tag": "#2C829YRCP",
+        "name": "Seinão?",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/y9a6-FLSWDqZlbw50mtJDz-4hUrg4QUMsEj_U0G7sF4.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/y9a6-FLSWDqZlbw50mtJDz-4hUrg4QUMsEj_U0G7sF4.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/y9a6-FLSWDqZlbw50mtJDz-4hUrg4QUMsEj_U0G7sF4.png"
+        },
+        "clanLevel": 13,
+        "attacks": 14,
+        "stars": 26,
+        "destructionPercentage": 97.4,
+        "expEarned": 166
+      },
+      "opponent": {
+        "tag": "#2C002V8V9",
+        "name": "Predatolian",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/qCel-7cW9CNfoFdQTNXzADlHsq4C6YBgAb9j11c2coI.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/qCel-7cW9CNfoFdQTNXzADlHsq4C6YBgAb9j11c2coI.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/qCel-7cW9CNfoFdQTNXzADlHsq4C6YBgAb9j11c2coI.png"
+        },
+        "clanLevel": 13,
+        "stars": 30,
+        "destructionPercentage": 100.0
+      }
+    },
+    {
+      "result": "win",
+      "endTime": "20261214T020522.000Z",
+      "teamSize": 10,
+      "attacksPerMember": 2,
+      "battleModifier": "none",
+      "clan": {
+        "tag": "#2C829YRCP",
+        "name": "Seinão?",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/y9a6-FLSWDqZlbw50mtJDz-4hUrg4QUMsEj_U0G7sF4.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/y9a6-FLSWDqZlbw50mtJDz-4hUrg4QUMsEj_U0G7sF4.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/y9a6-FLSWDqZlbw50mtJDz-4hUrg4QUMsEj_U0G7sF4.png"
+        },
+        "clanLevel": 13,
+        "attacks": 16,
+        "stars": 30,
+        "destructionPercentage": 100.0,
+        "expEarned": 200
+      },
+      "opponent": {
+        "tag": "#2GUJRQGU9",
+        "name": "DEMON STARS",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/bbREcmW5kiWY5JavU3QmdTgAXrhIGzKjpYtmmCoQfWw.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/bbREcmW5kiWY5JavU3QmdTgAXrhIGzKjpYtmmCoQfWw.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/bbREcmW5kiWY5JavU3QmdTgAXrhIGzKjpYtmmCoQfWw.png"
+        },
+        "clanLevel": 17,
+        "stars": 28,
+        "destructionPercentage": 93.5
+      }
+    },
+    {
+      "result": null,
+      "endTime": "20261211T061822.000Z",
+      "teamSize": 15,
+      "attacksPerMember": 1,
+      "battleModifier": "none",
+      "clan": {
+        "tag": "#2C829YRCP",
+        "name": "Seinão?",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/y9a6-FLSWDqZlbw50mtJDz-4hUrg4QUMsEj_U0G7sF4.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/y9a6-FLSWDqZlbw50mtJDz-4hUrg4QUMsEj_U0G7sF4.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/y9a6-FLSWDqZlbw50mtJDz-4hUrg4QUMsEj_U0G7sF4.png"
+        },
+        "clanLevel": 13,
+        "attacks": 100,
+        "stars": 268,
+        "destructionPercentage": 541.73334,
+        "expEarned": 0
+      },
+      "opponent": {
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png"
+        },
+        "clanLevel": 0,
+        "stars": 223,
+        "destructionPercentage": 0.0
+      }
+    },
+    {
+      "result": "win",
+      "endTime": "20261201T112602.000Z",
+      "teamSize": 10,
+      "attacksPerMember": 2,
+      "battleModifier": "none",
+      "clan": {
+        "tag": "#2C829YRCP",
+        "name": "Seinão?",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/y9a6-FLSWDqZlbw50mtJDz-4hUrg4QUMsEj_U0G7sF4.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/y9a6-FLSWDqZlbw50mtJDz-4hUrg4QUMsEj_U0G7sF4.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/y9a6-FLSWDqZlbw50mtJDz-4hUrg4QUMsEj_U0G7sF4.png"
+        },
+        "clanLevel": 13,
+        "attacks": 18,
+        "stars": 30,
+        "destructionPercentage": 100.0,
+        "expEarned": 225
+      },
+      "opponent": {
+        "tag": "#2QJLUGUQP",
+        "name": "Sin clan",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/giKhinl_lwKLzPj8RULQz9FzZXgBqlZ2ZO-NL5UD-8k.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/giKhinl_lwKLzPj8RULQz9FzZXgBqlZ2ZO-NL5UD-8k.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/giKhinl_lwKLzPj8RULQz9FzZXgBqlZ2ZO-NL5UD-8k.png"
+        },
+        "clanLevel": 16,
+        "stars": 18,
+        "destructionPercentage": 66.1
+      }
+    },
+    {
+      "result": "win",
+      "endTime": "20261129T012508.000Z",
+      "teamSize": 10,
+      "attacksPerMember": 2,
+      "battleModifier": "none",
+      "clan": {
+        "tag": "#2C829YRCP",
+        "name": "Seinão?",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/y9a6-FLSWDqZlbw50mtJDz-4hUrg4QUMsEj_U0G7sF4.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/y9a6-FLSWDqZlbw50mtJDz-4hUrg4QUMsEj_U0G7sF4.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/y9a6-FLSWDqZlbw50mtJDz-4hUrg4QUMsEj_U0G7sF4.png"
+        },
+        "clanLevel": 13,
+        "attacks": 16,
+        "stars": 30,
+        "destructionPercentage": 100.0,
+        "expEarned": 214
+      },
+      "opponent": {
+        "tag": "#228PY288",
+        "name": "Орск",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/iaMqDwHznt6xw-xNsKKraLh39qLSuNHYynzQbAHh48E.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/iaMqDwHznt6xw-xNsKKraLh39qLSuNHYynzQbAHh48E.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/iaMqDwHznt6xw-xNsKKraLh39qLSuNHYynzQbAHh48E.png"
+        },
+        "clanLevel": 25,
+        "stars": 17,
+        "destructionPercentage": 68.7
+      }
+    },
+    {
+      "result": "tie",
+      "endTime": "20261127T003050.000Z",
+      "teamSize": 10,
+      "attacksPerMember": 2,
+      "battleModifier": "none",
+      "clan": {
+        "tag": "#2C829YRCP",
+        "name": "Seinão?",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/glW7GwnMujf6J-EityZBeXKq3bbq5oWD9tARXG-GsYo.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/glW7GwnMujf6J-EityZBeXKq3bbq5oWD9tARXG-GsYo.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/glW7GwnMujf6J-EityZBeXKq3bbq5oWD9tARXG-GsYo.png"
+        },
+        "clanLevel": 12,
+        "attacks": 18,
+        "stars": 30,
+        "destructionPercentage": 100.0,
+        "expEarned": 173
+      },
+      "opponent": {
+        "tag": "#22PRVRJUJ",
+        "name": "Seventeen",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/pZVNGnp17w0_ErJ7tZX_82AmtnBzA2zKCeihWO1q8k0.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/pZVNGnp17w0_ErJ7tZX_82AmtnBzA2zKCeihWO1q8k0.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/pZVNGnp17w0_ErJ7tZX_82AmtnBzA2zKCeihWO1q8k0.png"
+        },
+        "clanLevel": 22,
+        "stars": 30,
+        "destructionPercentage": 100.0
+      }
+    },
+    {
+      "result": "win",
+      "endTime": "20261124T232148.000Z",
+      "teamSize": 10,
+      "attacksPerMember": 2,
+      "battleModifier": "none",
+      "clan": {
+        "tag": "#2C829YRCP",
+        "name": "Seinão?",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/glW7GwnMujf6J-EityZBeXKq3bbq5oWD9tARXG-GsYo.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/glW7GwnMujf6J-EityZBeXKq3bbq5oWD9tARXG-GsYo.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/glW7GwnMujf6J-EityZBeXKq3bbq5oWD9tARXG-GsYo.png"
+        },
+        "clanLevel": 12,
+        "attacks": 18,
+        "stars": 30,
+        "destructionPercentage": 100.0,
+        "expEarned": 219
+      },
+      "opponent": {
+        "tag": "#20L8UPYLY",
+        "name": "RED STAR ICE 18",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/4kIi68QIyftnXNNy3P5mADHYbZZTzf5lsBfRTgUDLN8.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/4kIi68QIyftnXNNy3P5mADHYbZZTzf5lsBfRTgUDLN8.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/4kIi68QIyftnXNNy3P5mADHYbZZTzf5lsBfRTgUDLN8.png"
+        },
+        "clanLevel": 27,
+        "stars": 29,
+        "destructionPercentage": 99.7
+      }
+    }
+  ],
+  "paging": {
+    "cursors": {
+      "after": "eyJwb3MiOjEwfQ"
+    }
+  }
+}
