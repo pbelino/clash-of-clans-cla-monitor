@@ -156,6 +156,7 @@ def gerar_html(a: dict, texto_whatsapp: str) -> str:
     return f"""<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>{_e(c['nome'])} · Painel do clã</title>
 <style>{CSS}</style></head><body><main>
 <header>{escudo}<div><h1>{_e(c['nome'])}</h1>
