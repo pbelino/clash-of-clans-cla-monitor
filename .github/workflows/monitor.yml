@@ -1,0 +1,51 @@
+name: Monitor do clã
+
+on:
+  schedule:
+    # De hora em hora, no minuto 17 (UTC). Horários "redondos" atrasam mais no GitHub.
+    - cron: "17 * * * *"
+  workflow_dispatch: # botão "Run workflow" para rodar na mão
+
+permissions:
+  contents: write # para salvar dados/ e RELATORIO.md de volta no repositório
+
+concurrency:
+  group: monitor
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Coletar dados e gerar relatório
+        env:
+          COC_EMAIL: ${{ secrets.COC_EMAIL }}
+          COC_PASSWORD: ${{ secrets.COC_PASSWORD }}
+          COC_API_TOKEN: ${{ secrets.COC_API_TOKEN }}
+          CLAN_TAG: ${{ vars.CLAN_TAG }}
+        run: |
+          if [ -z "$COC_API_TOKEN" ] && { [ -z "$COC_EMAIL" ] || [ -z "$COC_PASSWORD" ]; }; then
+            echo "::warning::Secrets COC_EMAIL e COC_PASSWORD não configurados. Nada a fazer."
+            exit 0
+          fi
+          python monitor.py
+
+      - name: Salvar no repositório
+        run: |
+          git config user.name "cla-monitor[bot]"
+          git config user.email "cla-monitor@users.noreply.github.com"
+          for caminho in dados RELATORIO.md; do
+            if [ -e "$caminho" ]; then git add "$caminho"; fi
+          done
+          if git diff --cached --quiet; then
+            echo "Sem mudanças."
+          else
+            git commit -m "dados: coleta $(date -u +'%Y-%m-%d %H:%M') UTC"
+            git push
+          fi

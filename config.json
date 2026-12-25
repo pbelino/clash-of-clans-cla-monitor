@@ -1,0 +1,11 @@
+{
+  "clan_tag": "#2C829YRCP",
+  "fuso_horario_utc": -3,
+  "nome_chave": "cla-monitor",
+  "regras": {
+    "guerra_prazo_primeiro_ataque_horas": 12,
+    "doacao_alerta_recebeu_acima": 500,
+    "doacao_alerta_doou_abaixo": 100,
+    "dias_inatividade": 7
+  }
+}
