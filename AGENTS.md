@@ -61,6 +61,14 @@ saídas apontando quem descumpriu as regras do clã:
 | 2º ataque conforme direcionamento | **Não** (direcionamento é combinado no chat) | — |
 | Rushado | Ainda não (dá para fazer com `/players/{tag}`: heróis × CV) | — |
 
+Além das pendências por evento, `analise.py` monta uma **ficha por membro** da temporada
+(mês atual no fuso do clã): faltas com peso (`regras.penalidades.pesos`), pontos e status
+(`em_dia` / `atencao` / `risco`). Daí saem os **destaques** (estrelas, 3 estrelas acima da
+posição, doadores, saque no Raide, medalhas bônus da Liga, fiéis) e as **sugestões para a
+liderança** (promoção a Ancião, possíveis rushados via `/players/{tag}` coletado 1x por dia,
+entradas e saídas). Critérios marcados com `penalidades.provisorio: true` aparecem como
+provisórios no painel.
+
 (*) Depois que o Raide acaba, a API deixa de mandar a lista `members`. A coleta guarda a
 última lista vista com o Raide em andamento (`coleta.py`), e a análise só cobra um Raide
 encerrado se essa lista existir.

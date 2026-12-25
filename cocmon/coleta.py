@@ -105,4 +105,28 @@ def coletar(cliente: ClienteCoc, cfg) -> dict:
                 temporada["_membros_da_ultima_coleta_em_andamento"] = True
         _salvar(arquivo, temporada)
 
+    # --- Jogadores (heróis), uma vez por dia ---------------------------------
+    # São ~40 chamadas (uma por membro), então não precisa ser toda hora.
+    # Usado para sugerir possíveis rushados (heróis baixos para o CV).
+    arquivo_jogadores = pasta / "atual" / "jogadores.json"
+    hoje = f"{agora:%Y-%m-%d}"
+    anterior = json.loads(arquivo_jogadores.read_text(encoding="utf-8")) if arquivo_jogadores.exists() else {}
+    if anterior.get("data") != hoje:
+        jogadores = []
+        for m in cla.get("memberList", []):
+            j = cliente.get(f"players/{cliente.tag_url(m['tag'])}")
+            if not j:
+                continue
+            jogadores.append({
+                "tag": j["tag"], "nome": j["name"], "cv": j.get("townHallLevel"),
+                "estrelas_guerra_total": j.get("warStars"),
+                # Só os heróis da vila principal ("home"); a base do construtor não conta
+                "herois": [
+                    {"nome": h["name"], "nivel": h["level"], "max": h.get("maxLevel")}
+                    for h in j.get("heroes", []) if h.get("village") == "home"
+                ],
+            })
+        _salvar(arquivo_jogadores, {"data": hoje, "jogadores": jogadores})
+        resumo["jogadores"] = len(jogadores)
+
     return resumo

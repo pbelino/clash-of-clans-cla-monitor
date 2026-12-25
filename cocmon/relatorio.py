@@ -10,6 +10,17 @@ from .analise import fmt_data
 
 RESULTADO_TXT = {"vitoria": "Vitória", "derrota": "Derrota", "empate": "Empate"}
 
+# Status de cada membro na temporada (ordem = ordem de exibição)
+STATUS = {
+    "risco": {"emoji": "🔴", "nome": "Zona de risco"},
+    "atencao": {"emoji": "🟡", "nome": "Atenção"},
+    "em_dia": {"emoji": "🟢", "nome": "Em dia"},
+}
+
+
+def _faltas_txt(ficha: dict) -> str:
+    return "; ".join(f["texto"] for f in ficha["faltas"])
+
 
 # ---------------------------------------------------------------------------
 # Markdown (GitHub)
@@ -32,6 +43,29 @@ def gerar_markdown(a: dict) -> str:
         f"- Liga de guerra: {c['liga_guerra']} · Liga da capital: {c['liga_capital']}\n"
         f"- Guerras: {c['vitorias']} vitórias, sequência atual {c['sequencia']}\n",
     ]
+
+    d, mes = a["destaques"], a["temporada"]["mes"]
+    texto = f"## Destaques de {mes}\n\n"
+    texto += _tabela(["Destaque", "Quem"], [
+        ["Mais estrelas na guerra", ", ".join(f"{f['nome']} ({f['estrelas_guerra']})" for f in d["estrelas_guerra"]) or "-"],
+        ["3 estrelas acima da posição", ", ".join(f"{f['nome']} ({f['tres_acima']}x)" for f in d["tres_acima"]) or "-"],
+        ["Maiores doadores", ", ".join(f"{f['nome']} ({f['doou']})" for f in d["doadores"]) or "-"],
+        ["Maior saque no Raide", ", ".join(f"{r['nome']} ({r['saque']})" for r in d["saque_raide"]) or "-"],
+        ["Fiéis (em dia e participaram)", ", ".join(f["nome"] for f in d["fieis"]) or "-"],
+    ] + ([["Medalhas bônus da Liga (sugestão)",
+           ", ".join(f"{f['nome']} ({f['estrelas_liga']})" for f in d["liga_bonus"]) or "-"]] if a["liga"] else []))
+    partes.append(texto)
+
+    pen = a["regras"]["penalidades"]
+    texto = (f"## Situação dos membros ({mes})\n\n"
+             f"Atenção a partir de {pen['atencao_a_partir_de']} pt · zona de risco a partir de {pen['risco_a_partir_de']} pt"
+             + (" · _critério provisório_" if pen.get("provisorio") else "") + "\n\n")
+    texto += _tabela(["Status", "Membro", "Pontos", "Faltas"],
+                     [[f"{STATUS[f['status']]['emoji']} {STATUS[f['status']]['nome']}", f["nome"], f["pontos"], _faltas_txt(f)]
+                      for f in a["situacao"] if f["status"] != "em_dia"])
+    em_dia = sum(1 for f in a["situacao"] if f["status"] == "em_dia")
+    texto += f"\n{em_dia} membro(s) em dia.\n"
+    partes.append(texto)
 
     g = a["guerra_atual"]
     texto = f"## Guerra atual — {g['estado_txt']}\n\n"
@@ -99,6 +133,19 @@ def gerar_markdown(a: dict) -> str:
 
     partes.append("## Jogos do clã\n\n_A API oficial não informa pontos dos Jogos do Clã: "
                   "essa cobrança continua manual._\n")
+
+    l = a["lideranca"]
+    p = l["promocao"]
+    texto = "## Para a liderança\n\n### Sugestão: promover a Ancião\n\n"
+    texto += (_tabela(["Membro"], [[f["nome"]] for f in p["membros"]]) if p["historico_ok"]
+              else f"_Precisa de {p['dias']} dias de histórico (desde {p['primeiro_registro']})._\n")
+    texto += (f"\n### Possíveis rushados (heróis abaixo de {a['regras']['rushado_percentual_herois']}% "
+              "da média do mesmo CV)\n\n")
+    texto += _tabela(["Membro", "CV", "Soma dos heróis", "Média do CV", "%"],
+                     [[r["nome"], r["cv"], r["herois"], r["media_cv"], r["percentual"]] for r in l["rushados"]])
+    texto += "\n### Entradas e saídas (7 dias)\n\n"
+    texto += _tabela(["Data", "Membro", "Movimento"], [[e["data"], e["nome"], e["tipo"]] for e in l["movimentacao"]])
+    partes.append(texto)
     return "\n".join(partes)
 
 
@@ -179,6 +226,29 @@ def gerar_whatsapp(a: dict, url_painel: str | None = None) -> str:
     i = a["inatividade"]
     if i["suficiente"] and i["membros"]:
         linhas.append(f"💤 *Sem atividade há {i['dias']}+ dias:* {_nomes([m['nome'] for m in i['membros']])}")
+        linhas.append("")
+
+    d = a["destaques"]
+    destaques = []
+    if d["estrelas_guerra"]:
+        f = d["estrelas_guerra"][0]
+        destaques.append(f"⭐ Mais estrelas: {f['nome']} ({f['estrelas_guerra']})")
+    if d["doadores"]:
+        f = d["doadores"][0]
+        destaques.append(f"🤝 Maior doador: {f['nome']} ({f['doou']})")
+    if d["saque_raide"]:
+        r = d["saque_raide"][0]
+        destaques.append(f"🏰 Maior saque: {r['nome']}")
+    if destaques:
+        linhas += [f"🏆 *DESTAQUES DE {a['temporada']['mes'].upper()}*"] + destaques + [""]
+
+    risco = [f["nome"] for f in a["situacao"] if f["status"] == "risco"]
+    atencao = [f["nome"] for f in a["situacao"] if f["status"] == "atencao"]
+    if risco:
+        linhas.append(f"🔴 *Zona de risco:* {_nomes(risco)}")
+    if atencao:
+        linhas.append(f"🟡 *Atenção:* {_nomes(atencao)}")
+    if risco or atencao:
         linhas.append("")
 
     linhas.append("_Jogos do Clã: confiram os pontos no jogo._")

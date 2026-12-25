@@ -7,6 +7,24 @@
     "guerra_prazo_primeiro_ataque_horas": 12,
     "doacao_alerta_recebeu_acima": 500,
     "doacao_alerta_doou_abaixo": 100,
-    "dias_inatividade": 7
+    "dias_inatividade": 7,
+    "destaques_quantidade": 3,
+    "promocao_dias_minimos_no_cla": 30,
+    "rushado_percentual_herois": 70,
+    "penalidades": {
+      "provisorio": true,
+      "atencao_a_partir_de": 1,
+      "risco_a_partir_de": 3,
+      "pesos": {
+        "guerra_sem_ataque": 1,
+        "guerra_um_ataque": 1,
+        "fora_espelho": 1,
+        "liga_sem_ataque": 1,
+        "raide_ausente": 1,
+        "raide_incompleto": 1,
+        "doacao": 1,
+        "inativo": 1
+      }
+    }
   }
 }

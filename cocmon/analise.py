@@ -19,7 +19,36 @@ REGRAS_PADRAO = {
     "doacao_alerta_recebeu_acima": 500,
     "doacao_alerta_doou_abaixo": 100,
     "dias_inatividade": 7,
+    "destaques_quantidade": 3,
+    "promocao_dias_minimos_no_cla": 30,
+    "rushado_percentual_herois": 70,
+    # Quanto vale cada tipo de falta e a partir de quantos pontos muda o status.
+    "penalidades": {
+        "provisorio": True,
+        "atencao_a_partir_de": 1,
+        "risco_a_partir_de": 3,
+        "pesos": {
+            "guerra_sem_ataque": 1, "guerra_um_ataque": 1, "fora_espelho": 1,
+            "liga_sem_ataque": 1, "raide_ausente": 1, "raide_incompleto": 1,
+            "doacao": 1, "inativo": 1,
+        },
+    },
 }
+
+# Textos de cada tipo de falta (usados em todas as saídas)
+FALTAS_TXT = {
+    "guerra_sem_ataque": "guerra sem ataque",
+    "guerra_um_ataque": "guerra com 1 ataque",
+    "fora_espelho": "1º ataque fora do espelho",
+    "liga_sem_ataque": "faltou ataque na Liga",
+    "raide_ausente": "não participou do Raide",
+    "raide_incompleto": "Raide incompleto",
+    "doacao": "só recebe tropas",
+    "inativo": "possível inatividade",
+}
+
+MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho",
+         "agosto", "setembro", "outubro", "novembro", "dezembro"]
 
 ESTADOS_GUERRA = {
     "notInWar": "Fora de guerra",
@@ -82,6 +111,7 @@ def _membros_da_guerra(guerra: dict, tag_cla: str, ataques_esperados: int) -> li
     """Para cada membro escalado: ataques feitos, estrelas e se respeitou o espelho."""
     nosso, adversario = _lados(guerra, tag_cla)
     espelho_por_posicao = {m["mapPosition"]: m for m in adversario.get("members", [])}
+    posicao_do_adversario = {m["tag"]: m["mapPosition"] for m in adversario.get("members", [])}
     resultado = []
     for m in sorted(nosso.get("members", []), key=lambda x: x["mapPosition"]):
         ataques = sorted(m.get("attacks", []), key=lambda a: a["order"])
@@ -91,6 +121,9 @@ def _membros_da_guerra(guerra: dict, tag_cla: str, ataques_esperados: int) -> li
             "feitos": len(ataques), "esperados": ataques_esperados,
             "estrelas": sum(a["stars"] for a in ataques),
             "fora_espelho": bool(ataques and espelho and ataques[0]["defenderTag"] != espelho["tag"]),
+            # 3 estrelas em base mais forte (posição menor = mais forte no mapa)
+            "tres_acima": sum(1 for a in ataques if a["stars"] == 3
+                              and posicao_do_adversario.get(a["defenderTag"], 99) < m["mapPosition"]),
         })
     return resultado
 
@@ -187,8 +220,9 @@ def _liga(pasta: Path, tag_cla: str) -> dict | None:
             info["estrelas"] += m["estrelas"]
             if encerrada and m["feitos"] == 0:
                 info["faltas"] += 1
+    estados_liga = {"preparation": "Preparação", "inWar": "Em andamento", "ended": "Encerrada"}
     return {
-        "temporada": grupo.get("season"), "estado": grupo.get("state"),
+        "temporada": grupo.get("season"), "estado": estados_liga.get(grupo.get("state"), grupo.get("state")),
         "membros": sorted(por_membro.values(), key=lambda x: (-x["faltas"], -x["estrelas"])),
     }
 
@@ -235,7 +269,7 @@ def _raides(pasta: Path, cla: dict) -> tuple[dict | None, dict | None]:
 
 def _doacoes(cla: dict, regras: dict) -> list[dict]:
     return [
-        {"nome": m["name"], "doou": m.get("donations", 0), "recebeu": m.get("donationsReceived", 0)}
+        {"tag": m["tag"], "nome": m["name"], "doou": m.get("donations", 0), "recebeu": m.get("donationsReceived", 0)}
         for m in cla.get("memberList", [])
         if m.get("donationsReceived", 0) > regras["doacao_alerta_recebeu_acima"]
         and m.get("donations", 0) < regras["doacao_alerta_doou_abaixo"]
@@ -264,8 +298,210 @@ def _inatividade(pasta: Path, cla: dict, regras: dict, agora: datetime) -> dict:
             continue  # entrou depois da data comparada
         atuais = (m.get("trophies"), m.get("builderBaseTrophies"), m.get("donations"), m.get("donationsReceived"))
         if atuais == tuple(a[c] for c in campos):
-            parados.append({"nome": m["name"], "cargo": m.get("role")})
+            parados.append({"tag": m["tag"], "nome": m["name"], "cargo": m.get("role")})
     return {"dias": dias, "suficiente": True, "desde": antigos[-1].stem, "membros": parados}
+
+
+# ---------------------------------------------------------------------------
+# Temporada: faltas, situação de cada membro, destaques e liderança
+# ---------------------------------------------------------------------------
+
+def _inicio_temporada(agora: datetime, fuso: int) -> datetime:
+    """Temporada = mês atual no fuso do clã. Devolve o dia 1 às 00:00, em UTC."""
+    local = agora.astimezone(timezone(timedelta(hours=fuso)))
+    return local.replace(day=1, hour=0, minute=0, second=0, microsecond=0).astimezone(timezone.utc)
+
+
+def _guerras_encerradas_desde(pasta: Path, inicio: datetime) -> tuple[list[dict], list[dict]]:
+    """Guerras comuns e da Liga que terminaram a partir de `inicio`."""
+    def encerradas(arquivos):
+        lista = []
+        for arquivo in arquivos:
+            g = ler_json(arquivo)
+            fim = data_api(g.get("endTime"))
+            if g.get("state") == "warEnded" and fim and fim >= inicio:
+                lista.append(g)
+        return lista
+
+    comuns = encerradas((pasta / "historico" / "guerras").glob("*.json"))
+    liga = encerradas((pasta / "historico" / "liga").glob("*/*.json"))
+    return comuns, liga
+
+
+def _fichas(pasta: Path, cla: dict, tag_cla: str, regras: dict, inicio: datetime,
+            doacoes: list[dict], inatividade: dict) -> dict[str, dict]:
+    """
+    Uma "ficha" por membro atual com tudo da temporada: estrelas, ataques,
+    se participou de algo e a lista de faltas. É a base do status
+    (em dia / atenção / zona de risco), dos destaques e das sugestões.
+    """
+    fichas = {
+        m["tag"]: {"tag": m["tag"], "nome": m["name"], "cargo": m.get("role"), "cv": m.get("townHallLevel"),
+                   "doou": m.get("donations", 0), "estrelas_guerra": 0, "ataques_guerra": 0,
+                   "tres_acima": 0, "estrelas_liga": 0, "ataques_liga": 0, "escalado_liga": 0,
+                   "participou": False, "faltas": []}
+        for m in cla.get("memberList", [])
+    }
+
+    def falta(tag, tipo, quando):
+        if tag in fichas:
+            fichas[tag]["faltas"].append({"tipo": tipo, "texto": FALTAS_TXT[tipo], "quando": quando})
+
+    comuns, liga = _guerras_encerradas_desde(pasta, inicio)
+    for g in comuns:
+        quando = data_api(g.get("endTime"))
+        for m in _membros_da_guerra(g, tag_cla, g.get("attacksPerMember", 2)):
+            f = fichas.get(m["tag"])
+            if not f:
+                continue  # já saiu do clã
+            f["estrelas_guerra"] += m["estrelas"]
+            f["ataques_guerra"] += m["feitos"]
+            f["tres_acima"] += m["tres_acima"]
+            f["participou"] = f["participou"] or m["feitos"] > 0
+            if m["feitos"] == 0:
+                falta(m["tag"], "guerra_sem_ataque", quando)
+            elif m["feitos"] < m["esperados"]:
+                falta(m["tag"], "guerra_um_ataque", quando)
+            if m["fora_espelho"]:
+                falta(m["tag"], "fora_espelho", quando)
+
+    for g in liga:
+        quando = data_api(g.get("endTime"))
+        for m in _membros_da_guerra(g, tag_cla, 1):
+            f = fichas.get(m["tag"])
+            if not f:
+                continue
+            f["estrelas_liga"] += m["estrelas"]
+            f["ataques_liga"] += m["feitos"]
+            f["escalado_liga"] += 1
+            f["tres_acima"] += m["tres_acima"]
+            f["participou"] = f["participou"] or m["feitos"] > 0
+            if m["feitos"] == 0:
+                falta(m["tag"], "liga_sem_ataque", quando)
+
+    # Raides encerrados na temporada (só os que têm a lista de quem atacou)
+    for arquivo in (pasta / "historico" / "raides").glob("*.json"):
+        r = ler_json(arquivo)
+        fim = data_api(r.get("endTime"))
+        if r.get("state") != "ended" or not r.get("members") or not fim or fim < inicio:
+            continue
+        participantes = {m["tag"]: m for m in r["members"]}
+        for tag, f in fichas.items():
+            p = participantes.get(tag)
+            if not p:
+                falta(tag, "raide_ausente", fim)
+            else:
+                f["participou"] = True
+                if p.get("attacks", 0) < p.get("attackLimit", 5) + p.get("bonusAttackLimit", 0):
+                    falta(tag, "raide_incompleto", fim)
+
+    # Alertas que valem "agora" (não por evento)
+    for d in doacoes:
+        falta(d["tag"], "doacao", None)
+    for m in inatividade["membros"]:
+        falta(m["tag"], "inativo", None)
+
+    # Pontos e status
+    pen = regras["penalidades"]
+    for f in fichas.values():
+        f["pontos"] = sum(pen["pesos"].get(x["tipo"], 1) for x in f["faltas"])
+        f["status"] = ("risco" if f["pontos"] >= pen["risco_a_partir_de"]
+                       else "atencao" if f["pontos"] >= pen["atencao_a_partir_de"] else "em_dia")
+    return fichas
+
+
+def _top(itens: list[dict], chave: str, n: int) -> list[dict]:
+    """Os n maiores por `chave`, ignorando quem tem zero."""
+    return [i for i in sorted(itens, key=lambda x: -x[chave]) if i[chave] > 0][:n]
+
+
+def _destaques(fichas: dict, raide_atual: dict | None, pasta: Path, regras: dict) -> dict:
+    n = regras["destaques_quantidade"]
+    lista = list(fichas.values())
+
+    # Saque no Raide: o mais recente que tiver lista de atacantes
+    saque = []
+    arquivos = sorted((pasta / "historico" / "raides").glob("*.json"), reverse=True)
+    for arquivo in arquivos:
+        r = ler_json(arquivo)
+        if r.get("members"):
+            saque = [{"nome": m["name"], "saque": m.get("capitalResourcesLooted", 0)}
+                     for m in r["members"] if m["tag"] in fichas]
+            break
+
+    # Medalhas bônus da Liga: quem fez todos os ataques, ordenado por estrelas
+    elegiveis_liga = [f for f in lista if f["escalado_liga"] and f["ataques_liga"] == f["escalado_liga"]]
+
+    return {
+        "estrelas_guerra": _top(lista, "estrelas_guerra", n),
+        "tres_acima": _top(lista, "tres_acima", n),
+        "doadores": _top(lista, "doou", n),
+        "saque_raide": _top(saque, "saque", n),
+        "liga_bonus": sorted(elegiveis_liga, key=lambda f: -f["estrelas_liga"]),
+        "fieis": sorted([f for f in lista if f["status"] == "em_dia" and f["participou"]],
+                        key=lambda f: f["nome"].lower()),
+    }
+
+
+def _primeira_aparicao(pasta: Path) -> tuple[dict[str, str], str | None]:
+    """Data do primeiro registro diário em que cada membro aparece."""
+    primeira = {}
+    arquivos = sorted((pasta / "historico" / "membros").glob("*.json"))
+    for arquivo in arquivos:
+        for m in ler_json(arquivo)["membros"]:
+            primeira.setdefault(m["tag"], arquivo.stem)
+    return primeira, (arquivos[0].stem if arquivos else None)
+
+
+def _entradas_saidas(pasta: Path, dias: int = 7) -> list[dict]:
+    """Compara os registros diários dos últimos `dias` e lista quem entrou e saiu."""
+    arquivos = sorted((pasta / "historico" / "membros").glob("*.json"))[-(dias + 1):]
+    eventos = []
+    for antes, depois in zip(arquivos, arquivos[1:]):
+        a = {m["tag"]: m["nome"] for m in ler_json(antes)["membros"]}
+        d = {m["tag"]: m["nome"] for m in ler_json(depois)["membros"]}
+        eventos += [{"data": depois.stem, "nome": d[t], "tipo": "entrou"} for t in d.keys() - a.keys()]
+        eventos += [{"data": depois.stem, "nome": a[t], "tipo": "saiu"} for t in a.keys() - d.keys()]
+    return sorted(eventos, key=lambda e: e["data"], reverse=True)
+
+
+def _possiveis_rushados(pasta: Path, regras: dict) -> list[dict]:
+    """
+    Critério provisório e relativo ao próprio clã: soma dos níveis dos
+    heróis abaixo de X% da média dos outros membros do mesmo CV.
+    (Assim não precisamos manter tabela de nível máximo por CV.)
+    """
+    jogadores = ler_json(pasta / "atual" / "jogadores.json", {}).get("jogadores", [])
+    pct = regras["rushado_percentual_herois"]
+    soma = {j["tag"]: sum(h["nivel"] for h in j["herois"]) for j in jogadores}
+    suspeitos = []
+    for j in jogadores:
+        mesmo_cv = [soma[o["tag"]] for o in jogadores if o["cv"] == j["cv"] and o["tag"] != j["tag"]]
+        if len(mesmo_cv) < 2:
+            continue  # pouca gente no mesmo CV para comparar
+        media = sum(mesmo_cv) / len(mesmo_cv)
+        if media and soma[j["tag"]] < media * pct / 100:
+            suspeitos.append({"nome": j["nome"], "cv": j["cv"], "herois": soma[j["tag"]],
+                              "media_cv": round(media), "percentual": round(100 * soma[j["tag"]] / media)})
+    return sorted(suspeitos, key=lambda s: s["percentual"])
+
+
+def _lideranca(pasta: Path, fichas: dict, regras: dict, agora: datetime) -> dict:
+    primeira, primeiro_registro = _primeira_aparicao(pasta)
+    dias_min = regras["promocao_dias_minimos_no_cla"]
+    limite = (agora - timedelta(days=dias_min)).strftime("%Y-%m-%d")
+    historico_ok = bool(primeiro_registro and primeiro_registro <= limite)
+    promover = [
+        f for f in fichas.values()
+        if f["cargo"] == "member" and f["status"] == "em_dia" and f["participou"]
+        and primeira.get(f["tag"], "9999") <= limite
+    ] if historico_ok else []
+    return {
+        "promocao": {"dias": dias_min, "historico_ok": historico_ok, "primeiro_registro": primeiro_registro,
+                     "membros": sorted(promover, key=lambda f: f["nome"].lower())},
+        "rushados": _possiveis_rushados(pasta, regras),
+        "movimentacao": _entradas_saidas(pasta),
+    }
 
 
 # ---------------------------------------------------------------------------
@@ -278,11 +514,32 @@ def analisar(cfg) -> dict:
     if not cla:
         raise SystemExit("Sem dados coletados ainda. Rode: python monitor.py coletar")
 
+    # Mescla as regras do config.json com os padrões. "penalidades" é um
+    # dicionário dentro do dicionário, então é mesclado à parte.
     regras = {**REGRAS_PADRAO, **cfg.regras}
+    pen_cfg = cfg.regras.get("penalidades", {})
+    regras["penalidades"] = {
+        **REGRAS_PADRAO["penalidades"], **pen_cfg,
+        "pesos": {**REGRAS_PADRAO["penalidades"]["pesos"], **pen_cfg.get("pesos", {})},
+    }
+
     agora = datetime.now(timezone.utc)
+    fuso = cfg.fuso_horario_utc
     raide_atual, raide_encerrado = _raides(pasta, cla)
+    doacoes = _doacoes(cla, regras)
+    inatividade = _inatividade(pasta, cla, regras, agora)
+    inicio = _inicio_temporada(agora, fuso)
+    fichas = _fichas(pasta, cla, cfg.clan_tag, regras, inicio, doacoes, inatividade)
+    mes = MESES[inicio.astimezone(timezone(timedelta(hours=fuso))).month - 1]
+
+    ordem_status = {"risco": 0, "atencao": 1, "em_dia": 2}
+    situacao = sorted(fichas.values(), key=lambda f: (ordem_status[f["status"]], -f["pontos"], f["nome"].lower()))
 
     return {
+        "temporada": {"inicio": inicio, "mes": mes},
+        "situacao": situacao,
+        "destaques": _destaques(fichas, raide_atual, pasta, regras),
+        "lideranca": _lideranca(pasta, fichas, regras, agora),
         "agora": agora,
         "coletado_em": datetime.fromisoformat(cla["_coletado_em"]),
         "fuso": cfg.fuso_horario_utc,
@@ -299,6 +556,6 @@ def analisar(cfg) -> dict:
         "liga": _liga(pasta, cfg.clan_tag),
         "raide_atual": raide_atual,
         "raide_encerrado": raide_encerrado,
-        "doacoes": _doacoes(cla, regras),
-        "inatividade": _inatividade(pasta, cla, regras, agora),
+        "doacoes": doacoes,
+        "inatividade": inatividade,
     }

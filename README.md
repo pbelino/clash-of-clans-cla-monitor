@@ -46,6 +46,10 @@ Comandos: `coletar` (só API), `relatorio` (só gera as saídas com os dados sal
 | `regras.guerra_prazo_primeiro_ataque_horas` | Prazo para o 1º ataque na guerra |
 | `regras.doacao_alerta_recebeu_acima` / `doacao_alerta_doou_abaixo` | Quando alertar quem só recebe |
 | `regras.dias_inatividade` | Dias sem mudança para marcar como possível inativo |
+| `regras.destaques_quantidade` | Quantos nomes em cada destaque |
+| `regras.promocao_dias_minimos_no_cla` | Dias no clã para sugerir promoção a Ancião |
+| `regras.rushado_percentual_herois` | % da média de heróis do mesmo CV abaixo do qual sugere "possível rushado" |
+| `regras.penalidades` | Peso de cada tipo de falta e a partir de quantos pontos vira "Atenção" e "Zona de risco". `provisorio: true` mostra o aviso de critério provisório |
 
 O registro de guerra do clã precisa estar **público** (configurações do clã no jogo).
 
