@@ -2,9 +2,9 @@
   "state": "ongoing",
   "startTime": "20261225T070000.000Z",
   "endTime": "20261228T070000.000Z",
-  "capitalTotalLoot": 154133,
-  "raidsCompleted": 1,
-  "totalAttacks": 49,
+  "capitalTotalLoot": 155483,
+  "raidsCompleted": 2,
+  "totalAttacks": 50,
   "enemyDistrictsDestroyed": 17,
   "offensiveReward": 0,
   "defensiveReward": 0,
@@ -60,10 +60,10 @@
     {
       "tag": "#LU02LJL99",
       "name": "777J0KER",
-      "attacks": 4,
+      "attacks": 5,
       "attackLimit": 5,
       "bonusAttackLimit": 1,
-      "capitalResourcesLooted": 17348
+      "capitalResourcesLooted": 18698
     },
     {
       "tag": "#9V0JVRCJ",
@@ -426,7 +426,7 @@
           "medium": "https://api-assets.clashofclans.com/badges/200/q5m7nt3RXzTqb3h23XGQVPrVs04IVkZ6f4uB53uAzVM.png"
         }
       },
-      "attackCount": 23,
+      "attackCount": 24,
       "districtCount": 9,
       "districtsDestroyed": 8,
       "districts": [
@@ -434,11 +434,19 @@
           "id": 70000000,
           "name": "Capital Peak",
           "districtHallLevel": 9,
-          "destructionPercent": 56,
-          "stars": 1,
-          "attackCount": 2,
-          "totalLooted": 4610,
+          "destructionPercent": 59,
+          "stars": 2,
+          "attackCount": 3,
+          "totalLooted": 5960,
           "attacks": [
+            {
+              "attacker": {
+                "tag": "#LU02LJL99",
+                "name": "777J0KER"
+              },
+              "destructionPercent": 59,
+              "stars": 2
+            },
             {
               "attacker": {
                 "tag": "#R9L9JRUY9",
@@ -728,28 +736,70 @@
           "medium": "https://api-assets.clashofclans.com/badges/200/qw0kHwhUKyxGvOQJlvvfBKYNa8xvlRhD4pKt6NO37h0.png"
         }
       },
-      "attackCount": 14,
+      "attackCount": 20,
       "districtCount": 9,
-      "districtsDestroyed": 6,
+      "districtsDestroyed": 9,
       "districts": [
         {
           "id": 70000000,
           "name": "Capital Peak",
           "districtHallLevel": 9,
-          "destructionPercent": 0,
-          "stars": 0,
-          "attackCount": 0,
-          "totalLooted": 0
+          "destructionPercent": 100,
+          "stars": 3,
+          "attackCount": 4,
+          "totalLooted": 11997,
+          "attacks": [
+            {
+              "attacker": {
+                "tag": "#YQV0QQJ92",
+                "name": "Teddy"
+              },
+              "destructionPercent": 100,
+              "stars": 3
+            },
+            {
+              "attacker": {
+                "tag": "#YQV0QQJ92",
+                "name": "Teddy"
+              },
+              "destructionPercent": 88,
+              "stars": 1
+            },
+            {
+              "attacker": {
+                "tag": "#YQV0QQJ92",
+                "name": "Teddy"
+              },
+              "destructionPercent": 70,
+              "stars": 1
+            },
+            {
+              "attacker": {
+                "tag": "#YQV0QQJ92",
+                "name": "Teddy"
+              },
+              "destructionPercent": 44,
+              "stars": 0
+            }
+          ]
         },
         {
           "id": 70000001,
           "name": "Barbarian Camp",
           "districtHallLevel": 5,
-          "destructionPercent": 75,
-          "stars": 2,
-          "attackCount": 2,
-          "totalLooted": 7655,
+          "destructionPercent": 100,
+          "stars": 3,
+          "attackCount": 3,
+          "totalLooted": 10663,
           "attacks": [
+            {
+              "attacker": {
+                "tag": "#YQV0QQJ92",
+                "name": "Teddy"
+              },
+              "destructionPercent": 100,
+              "stars": 3
+            },
             {
               "attacker": {
                 "tag": "#2VUYLGJGC",
@@ -772,11 +822,19 @@
           "id": 70000002,
           "name": "Wizard Valley",
           "districtHallLevel": 4,
-          "destructionPercent": 50,
-          "stars": 2,
-          "attackCount": 1,
-          "totalLooted": 3620,
+          "destructionPercent": 100,
+          "stars": 3,
+          "attackCount": 2,
+          "totalLooted": 8101,
           "attacks": [
+            {
+              "attacker": {
+                "tag": "#YQV0QQJ92",
+                "name": "Teddy"
+              },
+              "destructionPercent": 100,
+              "stars": 3
+            },
             {
               "attacker": {
                 "tag": "#QL9JP9RYG",

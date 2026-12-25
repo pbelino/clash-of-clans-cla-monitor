@@ -1432,7 +1432,7 @@
       "name": "Wallace Lima",
       "role": "member",
       "townHallLevel": 10,
-      "expLevel": 75,
+      "expLevel": 76,
       "league": {
         "id": 29000000,
         "name": "Unranked",
@@ -2189,5 +2189,5 @@
     "name": "Português",
     "languageCode": "PT"
   },
-  "_coletado_em": "2026-12-25T22:01:45.797555+00:00"
+  "_coletado_em": "2026-12-25T22:59:10.340418+00:00"
 }
