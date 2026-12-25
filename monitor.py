@@ -2,9 +2,10 @@
 Ponto de entrada do monitor.
 
 Uso:
-  python monitor.py            -> coleta + relatório (o que o GitHub Actions roda)
+  python monitor.py            -> coleta + saídas (o que o GitHub Actions roda)
   python monitor.py coletar    -> só busca os dados na API e salva em dados/
-  python monitor.py relatorio  -> só gera o RELATORIO.md com os dados já salvos
+  python monitor.py relatorio  -> só gera as saídas com os dados já salvos:
+                                  RELATORIO.md, WHATSAPP.txt e docs/index.html
   python monitor.py testar     -> confere credenciais e a tag do clã
 
 Requer Python 3.10+ e nada mais (só biblioteca padrão).
@@ -12,10 +13,26 @@ Requer Python 3.10+ e nada mais (só biblioteca padrão).
 
 import argparse
 
+from cocmon.analise import analisar
 from cocmon.api import criar_cliente
 from cocmon.coleta import coletar
 from cocmon.config import carregar_config
-from cocmon.relatorio import gerar_relatorio
+from cocmon.painel import gerar_html
+from cocmon.relatorio import gerar_markdown, gerar_whatsapp
+
+
+def gerar_saidas(cfg) -> None:
+    """Analisa os dados uma vez e escreve as três saídas."""
+    analise = analisar(cfg)
+    texto_whatsapp = gerar_whatsapp(analise, cfg.url_painel)
+
+    cfg.arquivo_relatorio.write_text(gerar_markdown(analise), encoding="utf-8")
+    cfg.arquivo_whatsapp.write_text(texto_whatsapp, encoding="utf-8")
+    cfg.arquivo_painel.parent.mkdir(parents=True, exist_ok=True)
+    cfg.arquivo_painel.write_text(gerar_html(analise, texto_whatsapp), encoding="utf-8")
+
+    for arquivo in (cfg.arquivo_relatorio, cfg.arquivo_whatsapp, cfg.arquivo_painel):
+        print("Gerado:", arquivo)
 
 
 def main() -> None:
@@ -39,7 +56,7 @@ def main() -> None:
         print("Coleta:", resumo)
 
     if comando in ("tudo", "relatorio"):
-        print("Relatório gerado em", gerar_relatorio(cfg))
+        gerar_saidas(cfg)
 
 
 if __name__ == "__main__":

@@ -95,6 +95,14 @@ def coletar(cliente: ClienteCoc, cfg) -> dict:
     _salvar(pasta / "atual" / "raides.json", raides or {"items": []})
     for temporada in (raides or {}).get("items", []):
         nome = _nome_arquivo(temporada.get("startTime", "sem-data"))
-        _salvar(pasta / "historico" / "raides" / f"{nome}.json", temporada)
+        arquivo = pasta / "historico" / "raides" / f"{nome}.json"
+        # Depois que o Raide acaba, a API para de mandar a lista "members".
+        # Mantemos a última lista que capturamos enquanto ele estava rolando.
+        if "members" not in temporada and arquivo.exists():
+            anterior = json.loads(arquivo.read_text(encoding="utf-8"))
+            if anterior.get("members"):
+                temporada["members"] = anterior["members"]
+                temporada["_membros_da_ultima_coleta_em_andamento"] = True
+        _salvar(arquivo, temporada)
 
     return resumo

@@ -6,8 +6,12 @@ O projeto **não depende de IA para funcionar**: tudo roda com `python monitor.p
 ## O que é
 
 Monitor de um clã do Clash of Clans usando a API oficial da Supercell
-(`https://api.clashofclans.com/v1`). Coleta dados, guarda histórico em JSON e gera
-`RELATORIO.md` apontando quem descumpriu as regras do clã.
+(`https://api.clashofclans.com/v1`). Coleta dados, guarda histórico em JSON e gera três
+saídas apontando quem descumpriu as regras do clã:
+
+- `RELATORIO.md`: tabelas, para ler no GitHub
+- `WHATSAPP.txt`: texto no formato do WhatsApp (sem tabelas), para colar no grupo
+- `docs/index.html`: painel publicado no GitHub Pages, com botão "Enviar no WhatsApp"
 
 ## Regras de ouro
 
@@ -17,7 +21,7 @@ Monitor de um clã do Clash of Clans usando a API oficial da Supercell
   `config.json`. Trocar de clã = trocar `clan_tag`.
 - **Credenciais nunca no repositório.** Só via variáveis de ambiente / `.env` (ignorado)
   / Secrets do GitHub. Nunca imprima chave, e-mail ou senha em logs.
-- **Não edite à mão** `dados/` nem `RELATORIO.md`: são gerados pela automação.
+- **Não edite à mão** `dados/`, `RELATORIO.md`, `WHATSAPP.txt` nem `docs/`: são gerados pela automação.
 - Código e comentários em **português**, bem comentados (o dono está aprendendo Python
   e vem de C#/.NET).
 
@@ -29,7 +33,9 @@ Monitor de um clã do Clash of Clans usando a API oficial da Supercell
 | `cocmon/config.py` | Lê `config.json`, `.env` e variáveis de ambiente |
 | `cocmon/api.py` | HTTP com `urllib`; login no portal e criação automática de chave por IP |
 | `cocmon/coleta.py` | Busca na API e grava `dados/atual/` e `dados/historico/` |
-| `cocmon/relatorio.py` | Lê `dados/` (offline) e gera `RELATORIO.md`, uma seção por regra |
+| `cocmon/analise.py` | Lê `dados/` (offline) e aplica as regras; devolve um dict usado por todas as saídas |
+| `cocmon/relatorio.py` | Gera `RELATORIO.md` e `WHATSAPP.txt` a partir do dict da análise |
+| `cocmon/painel.py` | Gera `docs/index.html` (HTML/CSS/JS num arquivo, sem bibliotecas) |
 | `.github/workflows/monitor.yml` | Roda de hora em hora e comita os dados |
 
 ## Autenticação
@@ -44,27 +50,33 @@ Monitor de um clã do Clash of Clans usando a API oficial da Supercell
 
 | Regra do clã | Automático? | Onde |
 |---|---|---|
-| Inscrito na guerra sem atacar / só 1 ataque | Sim | `_secao_guerra_atual`, `_secao_ultima_guerra` |
-| 1º ataque no espelho (mesma posição no mapa) | Sim | `_analisar_guerra` |
-| Prazo do 1º ataque (12h) | Aproximado (checado a cada coleta; a API não dá hora do ataque) | `_secao_guerra_atual` |
-| Ataques na Liga | Sim | `_secao_liga` |
-| Raide: participar e usar todos os ataques | Sim | `_secao_raide` |
-| Doações | Sim (por temporada) | `_secao_doacoes` |
-| Inatividade | Aproximado (sem mudança em troféus/doações; a API não dá último login) | `_secao_inatividade` |
+| Inscrito na guerra sem atacar / só 1 ataque | Sim | `_guerra_atual`, `_ultima_guerra` |
+| 1º ataque no espelho (mesma posição no mapa) | Sim | `_membros_da_guerra` |
+| Prazo do 1º ataque (12h) | Aproximado (checado a cada coleta; a API não dá hora do ataque) | `_guerra_atual` |
+| Ataques na Liga | Sim | `_liga` |
+| Raide: participar e usar todos os ataques | Sim, cobrado no último encerrado (*) | `_raides` |
+| Doações | Sim (por temporada) | `_doacoes` |
+| Inatividade | Aproximado (sem mudança em troféus/doações; a API não dá último login) | `_inatividade` |
 | Pontos dos Jogos do Clã | **Não** (a API não expõe) | — |
 | 2º ataque conforme direcionamento | **Não** (direcionamento é combinado no chat) | — |
 | Rushado | Ainda não (dá para fazer com `/players/{tag}`: heróis × CV) | — |
+
+(*) Depois que o Raide acaba, a API deixa de mandar a lista `members`. A coleta guarda a
+última lista vista com o Raide em andamento (`coleta.py`), e a análise só cobra um Raide
+encerrado se essa lista existir.
 
 ## Como adicionar uma regra nova
 
 1. Se precisar de dado novo, busque e salve em `cocmon/coleta.py` (em `dados/atual/` ou
    `dados/historico/`).
-2. Crie uma função `_secao_<nome>` em `cocmon/relatorio.py` que leia `dados/` e devolva Markdown.
+2. Crie uma função `_<nome>` em `cocmon/analise.py` que leia `dados/` e devolva dados (não texto),
+   e inclua o resultado no dict de `analisar`.
 3. Ponha o limite configurável em `config.json` → `regras` e o valor padrão em `REGRAS_PADRAO`.
-4. Inclua a seção em `gerar_relatorio` e atualize a tabela acima.
+4. Mostre o resultado nas três saídas: `gerar_markdown`, `gerar_whatsapp` (só se houver
+   pendência) e `gerar_html`. Atualize a tabela acima.
 5. Teste offline: `python monitor.py relatorio`.
 
 ## Formato das datas da API
 
-`20261225T141500.000Z` (UTC). Use `_data_api()` para converter e `_fmt()` para exibir no fuso
+`20261225T141500.000Z` (UTC). Use `data_api()` para converter e `fmt_data()` para exibir no fuso
 do `config.json`. Tags levam `#`, que vira `%23` na URL (`ClienteCoc.tag_url`).

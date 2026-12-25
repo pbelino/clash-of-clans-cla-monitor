@@ -7,7 +7,7 @@ on:
   workflow_dispatch: # botão "Run workflow" para rodar na mão
 
 permissions:
-  contents: write # para salvar dados/ e RELATORIO.md de volta no repositório
+  contents: write # para salvar dados/, RELATORIO.md, WHATSAPP.txt e docs/ de volta no repositório
 
 concurrency:
   group: monitor
@@ -40,7 +40,7 @@ jobs:
         run: |
           git config user.name "cla-monitor[bot]"
           git config user.email "cla-monitor@users.noreply.github.com"
-          for caminho in dados RELATORIO.md; do
+          for caminho in dados RELATORIO.md WHATSAPP.txt docs; do
             if [ -e "$caminho" ]; then git add "$caminho"; fi
           done
           if git diff --cached --quiet; then

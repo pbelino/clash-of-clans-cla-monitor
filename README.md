@@ -1,8 +1,11 @@
 # Monitor de clã — Clash of Clans
 
-Acompanha um clã pela [API oficial da Supercell](https://developer.clashofclans.com) e gera o
-[`RELATORIO.md`](RELATORIO.md) com quem está devendo ataque na guerra, na Liga, no Raide,
-doações e possível inatividade.
+Acompanha um clã pela [API oficial da Supercell](https://developer.clashofclans.com) e mostra
+quem está devendo ataque na guerra, na Liga, no Raide, doações e possível inatividade em:
+
+- **[Painel](https://pbelino.github.io/clash-of-clans-cla-monitor/)** (GitHub Pages), com botão para enviar no WhatsApp
+- [`WHATSAPP.txt`](WHATSAPP.txt): a mesma mensagem, para copiar e colar no grupo
+- [`RELATORIO.md`](RELATORIO.md): versão com tabelas
 
 - **Sem dependências:** só Python 3.10+ (biblioteca padrão).
 - **Sem trocar chave:** o script cria a chave da API sozinho para o IP de onde está rodando.
@@ -18,6 +21,9 @@ doações e possível inatividade.
 3. Ajuste `clan_tag` e as regras no [`config.json`](config.json).
 4. Em **Actions → Monitor do clã → Run workflow**, rode a primeira vez.
    Depois ele roda sozinho de hora em hora e salva tudo no próprio repositório.
+5. Painel: **Settings → Pages → Build and deployment → Source: Deploy from a branch**,
+   branch `main`, pasta `/docs`. No plano gratuito o repositório precisa ser público.
+   Ajuste `url_painel` no `config.json` se o endereço for outro.
 
 ## Rodando no seu PC
 
@@ -27,7 +33,7 @@ python monitor.py testar  # confere login e clã
 python monitor.py         # coleta + relatório
 ```
 
-Comandos: `coletar` (só API), `relatorio` (só gera o Markdown com os dados salvos), `testar`.
+Comandos: `coletar` (só API), `relatorio` (só gera as saídas com os dados salvos), `testar`.
 
 ## Configuração do clã (`config.json`)
 
@@ -36,6 +42,7 @@ Comandos: `coletar` (só API), `relatorio` (só gera o Markdown com os dados sal
 | `clan_tag` | Tag do clã (pode ser sobrescrita pela variável `CLAN_TAG`) |
 | `fuso_horario_utc` | Fuso para exibir horários (Brasília = `-3`) |
 | `nome_chave` | Nome das chaves que o script cria no portal |
+| `url_painel` | Link do painel, colocado no fim da mensagem do WhatsApp |
 | `regras.guerra_prazo_primeiro_ataque_horas` | Prazo para o 1º ataque na guerra |
 | `regras.doacao_alerta_recebeu_acima` / `doacao_alerta_doou_abaixo` | Quando alertar quem só recebe |
 | `regras.dias_inatividade` | Dias sem mudança para marcar como possível inativo |
@@ -52,9 +59,11 @@ O registro de guerra do clã precisa estar **público** (configurações do clã
 
 ```
 monitor.py            CLI
-cocmon/               código (config, api, coleta, relatório)
+cocmon/               código (config, api, coleta, análise, relatório, painel)
 config.json           tag do clã e regras
 dados/                gerado: foto atual + histórico em JSON
-RELATORIO.md          gerado
+RELATORIO.md          gerado: tabelas
+WHATSAPP.txt          gerado: mensagem para o grupo
+docs/index.html       gerado: painel do GitHub Pages
 AGENTS.md             instruções para qualquer IA que for mexer no projeto
 ```

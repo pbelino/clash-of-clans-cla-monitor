@@ -51,9 +51,12 @@ class Config:
     portal_email: str | None = None   # login do developer.clashofclans.com
     portal_senha: str | None = None
     nome_chave: str = "cla-monitor"   # nome das chaves criadas automaticamente
+    url_painel: str | None = None     # link do GitHub Pages, vai no fim da mensagem do WhatsApp
 
     pasta_dados: Path = RAIZ / "dados"
     arquivo_relatorio: Path = RAIZ / "RELATORIO.md"
+    arquivo_whatsapp: Path = RAIZ / "WHATSAPP.txt"
+    arquivo_painel: Path = RAIZ / "docs" / "index.html"   # publicado pelo GitHub Pages
 
 
 def carregar_config() -> Config:
@@ -79,4 +82,5 @@ def carregar_config() -> Config:
         portal_email=os.environ.get("COC_EMAIL") or None,
         portal_senha=os.environ.get("COC_PASSWORD") or None,
         nome_chave=os.environ.get("COC_KEY_NAME") or dados.get("nome_chave", "cla-monitor"),
+        url_painel=dados.get("url_painel") or None,
     )
