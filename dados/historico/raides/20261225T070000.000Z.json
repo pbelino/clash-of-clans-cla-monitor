@@ -2,10 +2,10 @@
   "state": "ongoing",
   "startTime": "20261225T070000.000Z",
   "endTime": "20261228T070000.000Z",
-  "capitalTotalLoot": 155483,
-  "raidsCompleted": 2,
-  "totalAttacks": 50,
-  "enemyDistrictsDestroyed": 17,
+  "capitalTotalLoot": 204270,
+  "raidsCompleted": 3,
+  "totalAttacks": 63,
+  "enemyDistrictsDestroyed": 21,
   "offensiveReward": 0,
   "defensiveReward": 0,
   "members": [
@@ -24,6 +24,14 @@
       "attackLimit": 5,
       "bonusAttackLimit": 1,
       "capitalResourcesLooted": 22566
+    },
+    {
+      "tag": "#G2VUR8Y02",
+      "name": "Marcos",
+      "attacks": 6,
+      "attackLimit": 5,
+      "bonusAttackLimit": 1,
+      "capitalResourcesLooted": 17998
     },
     {
       "tag": "#PJPP9UQGQ",
@@ -60,10 +68,18 @@
     {
       "tag": "#LU02LJL99",
       "name": "777J0KER",
-      "attacks": 5,
+      "attacks": 6,
       "attackLimit": 5,
       "bonusAttackLimit": 1,
-      "capitalResourcesLooted": 18698
+      "capitalResourcesLooted": 24315
+    },
+    {
+      "tag": "#L82LPLG20",
+      "name": "Leo e teca ⚔️",
+      "attacks": 6,
+      "attackLimit": 5,
+      "bonusAttackLimit": 1,
+      "capitalResourcesLooted": 25172
     },
     {
       "tag": "#9V0JVRCJ",
@@ -426,19 +442,27 @@
           "medium": "https://api-assets.clashofclans.com/badges/200/q5m7nt3RXzTqb3h23XGQVPrVs04IVkZ6f4uB53uAzVM.png"
         }
       },
-      "attackCount": 24,
+      "attackCount": 25,
       "districtCount": 9,
-      "districtsDestroyed": 8,
+      "districtsDestroyed": 9,
       "districts": [
         {
           "id": 70000000,
           "name": "Capital Peak",
           "districtHallLevel": 9,
-          "destructionPercent": 59,
-          "stars": 2,
-          "attackCount": 3,
-          "totalLooted": 5960,
+          "destructionPercent": 100,
+          "stars": 3,
+          "attackCount": 4,
+          "totalLooted": 11577,
           "attacks": [
+            {
+              "attacker": {
+                "tag": "#LU02LJL99",
+                "name": "777J0KER"
+              },
+              "destructionPercent": 100,
+              "stars": 3
+            },
             {
               "attacker": {
                 "tag": "#LU02LJL99",
@@ -718,6 +742,212 @@
               },
               "destructionPercent": 91,
               "stars": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "defender": {
+        "tag": "#RJYGYUQV",
+        "name": "COC STAR LAY",
+        "level": 18,
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/ISyB5wAm2v7B_rm-LJS360ga-83IFL8MABcjxft1RkA.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/ISyB5wAm2v7B_rm-LJS360ga-83IFL8MABcjxft1RkA.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/ISyB5wAm2v7B_rm-LJS360ga-83IFL8MABcjxft1RkA.png"
+        }
+      },
+      "attackCount": 12,
+      "districtCount": 9,
+      "districtsDestroyed": 3,
+      "districts": [
+        {
+          "id": 70000000,
+          "name": "Capital Peak",
+          "districtHallLevel": 9,
+          "destructionPercent": 0,
+          "stars": 0,
+          "attackCount": 0,
+          "totalLooted": 0
+        },
+        {
+          "id": 70000001,
+          "name": "Barbarian Camp",
+          "districtHallLevel": 5,
+          "destructionPercent": 0,
+          "stars": 0,
+          "attackCount": 0,
+          "totalLooted": 0
+        },
+        {
+          "id": 70000002,
+          "name": "Wizard Valley",
+          "districtHallLevel": 4,
+          "destructionPercent": 51,
+          "stars": 1,
+          "attackCount": 1,
+          "totalLooted": 4105,
+          "attacks": [
+            {
+              "attacker": {
+                "tag": "#L82LPLG20",
+                "name": "Leo e teca ⚔️"
+              },
+              "destructionPercent": 51,
+              "stars": 1
+            }
+          ]
+        },
+        {
+          "id": 70000003,
+          "name": "Balloon Lagoon",
+          "districtHallLevel": 4,
+          "destructionPercent": 100,
+          "stars": 3,
+          "attackCount": 3,
+          "totalLooted": 8813,
+          "attacks": [
+            {
+              "attacker": {
+                "tag": "#G2VUR8Y02",
+                "name": "Marcos"
+              },
+              "destructionPercent": 100,
+              "stars": 3
+            },
+            {
+              "attacker": {
+                "tag": "#G2VUR8Y02",
+                "name": "Marcos"
+              },
+              "destructionPercent": 72,
+              "stars": 1
+            },
+            {
+              "attacker": {
+                "tag": "#G2VUR8Y02",
+                "name": "Marcos"
+              },
+              "destructionPercent": 36,
+              "stars": 0
+            }
+          ]
+        },
+        {
+          "id": 70000004,
+          "name": "Builder's Workshop",
+          "districtHallLevel": 4,
+          "destructionPercent": 92,
+          "stars": 2,
+          "attackCount": 2,
+          "totalLooted": 8360,
+          "attacks": [
+            {
+              "attacker": {
+                "tag": "#L82LPLG20",
+                "name": "Leo e teca ⚔️"
+              },
+              "destructionPercent": 92,
+              "stars": 2
+            },
+            {
+              "attacker": {
+                "tag": "#L82LPLG20",
+                "name": "Leo e teca ⚔️"
+              },
+              "destructionPercent": 40,
+              "stars": 0
+            }
+          ]
+        },
+        {
+          "id": 70000005,
+          "name": "Dragon Cliffs",
+          "districtHallLevel": 3,
+          "destructionPercent": 0,
+          "stars": 0,
+          "attackCount": 0,
+          "totalLooted": 0
+        },
+        {
+          "id": 70000006,
+          "name": "Golem Quarry",
+          "districtHallLevel": 4,
+          "destructionPercent": 100,
+          "stars": 3,
+          "attackCount": 2,
+          "totalLooted": 9142,
+          "attacks": [
+            {
+              "attacker": {
+                "tag": "#L82LPLG20",
+                "name": "Leo e teca ⚔️"
+              },
+              "destructionPercent": 100,
+              "stars": 3
+            },
+            {
+              "attacker": {
+                "tag": "#L82LPLG20",
+                "name": "Leo e teca ⚔️"
+              },
+              "destructionPercent": 54,
+              "stars": 1
+            }
+          ]
+        },
+        {
+          "id": 70000007,
+          "name": "Skeleton Park",
+          "districtHallLevel": 3,
+          "destructionPercent": 100,
+          "stars": 3,
+          "attackCount": 3,
+          "totalLooted": 9185,
+          "attacks": [
+            {
+              "attacker": {
+                "tag": "#G2VUR8Y02",
+                "name": "Marcos"
+              },
+              "destructionPercent": 100,
+              "stars": 3
+            },
+            {
+              "attacker": {
+                "tag": "#G2VUR8Y02",
+                "name": "Marcos"
+              },
+              "destructionPercent": 71,
+              "stars": 2
+            },
+            {
+              "attacker": {
+                "tag": "#G2VUR8Y02",
+                "name": "Marcos"
+              },
+              "destructionPercent": 37,
+              "stars": 1
+            }
+          ]
+        },
+        {
+          "id": 70000008,
+          "name": "Goblin Mines",
+          "districtHallLevel": 2,
+          "destructionPercent": 75,
+          "stars": 1,
+          "attackCount": 1,
+          "totalLooted": 3565,
+          "attacks": [
+            {
+              "attacker": {
+                "tag": "#L82LPLG20",
+                "name": "Leo e teca ⚔️"
+              },
+              "destructionPercent": 75,
+              "stars": 1
             }
           ]
         }

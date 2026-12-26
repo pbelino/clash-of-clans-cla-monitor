@@ -1,25 +1,179 @@
 {
-  "state": "notInWar",
+  "state": "preparation",
+  "teamSize": 10,
+  "attacksPerMember": 2,
+  "battleModifier": "none",
+  "preparationStartTime": "20261225T233150.000Z",
+  "startTime": "20261226T223150.000Z",
+  "endTime": "20261227T223150.000Z",
   "clan": {
+    "tag": "#2C829YRCP",
+    "name": "Seinão?",
     "badgeUrls": {
-      "small": "https://api-assets.clashofclans.com/badges/70/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
-      "large": "https://api-assets.clashofclans.com/badges/512/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
-      "medium": "https://api-assets.clashofclans.com/badges/200/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png"
+      "small": "https://api-assets.clashofclans.com/badges/70/5bgx_6g9BSjpL36LA9DSN2XJX7neEQJk0f04MrAh50E.png",
+      "large": "https://api-assets.clashofclans.com/badges/512/5bgx_6g9BSjpL36LA9DSN2XJX7neEQJk0f04MrAh50E.png",
+      "medium": "https://api-assets.clashofclans.com/badges/200/5bgx_6g9BSjpL36LA9DSN2XJX7neEQJk0f04MrAh50E.png"
     },
-    "clanLevel": 0,
+    "clanLevel": 13,
     "attacks": 0,
     "stars": 0,
-    "destructionPercentage": 0.0
+    "destructionPercentage": 0.0,
+    "members": [
+      {
+        "tag": "#GJ2CUVV8Y",
+        "name": "rodrigues25",
+        "townhallLevel": 17,
+        "mapPosition": 3,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#GQGUP9UGG",
+        "name": "Ed1984",
+        "townhallLevel": 19,
+        "mapPosition": 1,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#G2VUR8Y02",
+        "name": "Marcos",
+        "townhallLevel": 16,
+        "mapPosition": 5,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#89VGPR88U",
+        "name": "Sr.Smith",
+        "townhallLevel": 16,
+        "mapPosition": 6,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#PRJQYJRY",
+        "name": "Flávio Cactos",
+        "townhallLevel": 16,
+        "mapPosition": 7,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#2JYC9C2GC",
+        "name": "MAGIOLO",
+        "townhallLevel": 16,
+        "mapPosition": 9,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#LCY88UJYU",
+        "name": "Kaus",
+        "townhallLevel": 16,
+        "mapPosition": 8,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#9V0JVRCJ",
+        "name": "Belinoide",
+        "townhallLevel": 19,
+        "mapPosition": 2,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#2CCVJVGQ",
+        "name": "PrEtInHO",
+        "townhallLevel": 17,
+        "mapPosition": 4,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#G9Y9U22VP",
+        "name": "LES69",
+        "townhallLevel": 16,
+        "mapPosition": 10,
+        "opponentAttacks": 0
+      }
+    ]
   },
   "opponent": {
+    "tag": "#2JYP8J8R8",
+    "name": "FIGLI DI ARES",
     "badgeUrls": {
-      "small": "https://api-assets.clashofclans.com/badges/70/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
-      "large": "https://api-assets.clashofclans.com/badges/512/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
-      "medium": "https://api-assets.clashofclans.com/badges/200/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png"
+      "small": "https://api-assets.clashofclans.com/badges/70/-oqOIY73JWAhHJpwnh_R_OOmxSJ0o54MkHsiH7C6IE8.png",
+      "large": "https://api-assets.clashofclans.com/badges/512/-oqOIY73JWAhHJpwnh_R_OOmxSJ0o54MkHsiH7C6IE8.png",
+      "medium": "https://api-assets.clashofclans.com/badges/200/-oqOIY73JWAhHJpwnh_R_OOmxSJ0o54MkHsiH7C6IE8.png"
     },
-    "clanLevel": 0,
+    "clanLevel": 15,
     "attacks": 0,
     "stars": 0,
-    "destructionPercentage": 0.0
+    "destructionPercentage": 0.0,
+    "members": [
+      {
+        "tag": "#RGQR9GJ2",
+        "name": "❌•LUCA•❌",
+        "townhallLevel": 16,
+        "mapPosition": 4,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#LU89PVG9C",
+        "name": "Xxs1m0n",
+        "townhallLevel": 16,
+        "mapPosition": 6,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#82JLLU9Y",
+        "name": "keeganXCVll",
+        "townhallLevel": 16,
+        "mapPosition": 8,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#2Q2UG0VQ2",
+        "name": "Seninjia",
+        "townhallLevel": 15,
+        "mapPosition": 10,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#LUYUYR0JG",
+        "name": "coco09",
+        "townhallLevel": 16,
+        "mapPosition": 7,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#8Y8CCJGRU",
+        "name": "JOKER77",
+        "townhallLevel": 17,
+        "mapPosition": 3,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#R9RLQGRQ",
+        "name": "mine-ita-chat",
+        "townhallLevel": 19,
+        "mapPosition": 1,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#LG90RQLYJ",
+        "name": "cobra",
+        "townhallLevel": 16,
+        "mapPosition": 9,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#GRYJCY2V2",
+        "name": "Lalibra4l",
+        "townhallLevel": 18,
+        "mapPosition": 2,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#2PQCYRLRL",
+        "name": "Giovanni",
+        "townhallLevel": 16,
+        "mapPosition": 5,
+        "opponentAttacks": 0
+      }
+    ]
   }
 }

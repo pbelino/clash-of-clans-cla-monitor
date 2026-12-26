@@ -1,6 +1,6 @@
 # Relatório do clã
 
-_Atualizado em 25/12 19:59 (UTC-3)_
+_Atualizado em 26/12 00:05 (UTC-3)_
 
 ## Seinão? (#2C829YRCP)
 
@@ -14,25 +14,26 @@ _Atualizado em 25/12 19:59 (UTC-3)_
 |---|---|
 | Mais estrelas na guerra | Ed1984 (6), PrEtInHO (6), Flávio Cactos (6) |
 | 3 estrelas acima da posição | PrEtInHO (1x) |
-| Maiores doadores | Belinoide (2610), Sóquesei! (2531), Ed1984 (1054) |
-| Maior saque no Raide | 6657ty56 (23146), Ed1984 (22566), 777J0KER (18698) |
-| Fiéis (em dia e participaram) | Belinoide, Caraxes, Ed1984, Flávio Cactos, Kaus, PrEtInHO, rodrigues25 |
+| Maiores doadores | Belinoide (2688), Sóquesei! (2531), Ed1984 (1112) |
+| Maior saque no Raide | Leo e teca ⚔️ (25172), 777J0KER (24315), 6657ty56 (23146) |
+| Fiéis (em dia e participaram) | 777J0KER, Belinoide, Caraxes, Ed1984, Flávio Cactos, Kaus, PrEtInHO, rodrigues25 |
 
 ## Situação dos membros (dezembro)
 
-Atenção a partir de 1 pt · zona de risco a partir de 3 pt · _critério provisório_
+Atenção a partir de 2 pt · conversar a partir de 5 pt
 
 | Status | Membro | Pontos | Faltas |
 |---|---|---|---|
-| 🟡 Atenção | 777J0KER | 1 | 1º ataque fora do espelho |
-| 🟡 Atenção | BILLY | 1 | guerra sem ataque |
-| 🟡 Atenção | Sóquesei! | 1 | guerra sem ataque |
+| 🟡 Atenção | BILLY | 2 | guerra sem ataque |
+| 🟡 Atenção | Sóquesei! | 2 | guerra sem ataque |
 
-37 membro(s) em dia.
+38 membro(s) em dia.
 
-## Guerra atual — Fora de guerra
+## Guerra atual — Dia de preparação
 
-_Sem guerra em andamento._
+Contra **FIGLI DI ARES** · 0 x 0 estrelas · ataques 0/20 · termina 27/12 19:31
+
+_Preparação: confira o castelo de guerra._
 
 ## Última guerra encerrada
 
@@ -50,7 +51,7 @@ _O clã não está numa Liga agora._
 
 ## Capital do clã / Raide
 
-**Em andamento** até 28/12 04:00: 10 de 40 já atacaram · 155.483 de ouro da capital
+**Em andamento** até 28/12 04:00: 12 de 40 já atacaram · 204.270 de ouro da capital
 
 
 ## Doações da temporada
@@ -59,7 +60,7 @@ Recebeu mais de 500 e doou menos de 100:
 
 _Nada a apontar._
 
-## Possível inatividade (7+ dias sem mudança)
+## Possível inatividade (10+ dias sem mudança)
 
 _Histórico insuficiente (primeiro registro: 2026-12-25)._
 

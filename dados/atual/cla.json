@@ -17,7 +17,7 @@
   },
   "clanLevel": 13,
   "clanPoints": 69650,
-  "clanBuilderBasePoints": 30091,
+  "clanBuilderBasePoints": 30077,
   "clanCapitalPoints": 2509,
   "capitalLeague": {
     "id": 85000012,
@@ -58,11 +58,11 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
         }
       },
-      "trophies": 729,
+      "trophies": 747,
       "builderBaseTrophies": 4494,
       "clanRank": 1,
       "previousClanRank": 1,
-      "donations": 1054,
+      "donations": 1112,
       "donationsReceived": 2613,
       "playerHouse": {
         "elements": [
@@ -111,7 +111,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png"
         }
       },
-      "trophies": 89,
+      "trophies": 105,
       "builderBaseTrophies": 3307,
       "clanRank": 2,
       "previousClanRank": 2,
@@ -164,11 +164,11 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png"
         }
       },
-      "trophies": 538,
+      "trophies": 562,
       "builderBaseTrophies": 4798,
       "clanRank": 3,
       "previousClanRank": 3,
-      "donations": 2610,
+      "donations": 2688,
       "donationsReceived": 256,
       "playerHouse": {
         "elements": [
@@ -327,8 +327,8 @@
       "builderBaseTrophies": 2692,
       "clanRank": 6,
       "previousClanRank": 6,
-      "donations": 672,
-      "donationsReceived": 3425,
+      "donations": 725,
+      "donationsReceived": 3541,
       "builderBaseLeague": {
         "id": 44000023,
         "name": "Iron League III"
@@ -679,7 +679,7 @@
       "clanRank": 13,
       "previousClanRank": 13,
       "donations": 718,
-      "donationsReceived": 804,
+      "donationsReceived": 882,
       "playerHouse": {
         "elements": [
           {
@@ -785,7 +785,7 @@
       "clanRank": 15,
       "previousClanRank": 15,
       "donations": 364,
-      "donationsReceived": 1643,
+      "donationsReceived": 1696,
       "builderBaseLeague": {
         "id": 44000025,
         "name": "Iron League I"
@@ -1238,10 +1238,10 @@
         }
       },
       "trophies": 0,
-      "builderBaseTrophies": 2303,
+      "builderBaseTrophies": 2164,
       "clanRank": 24,
       "previousClanRank": 24,
-      "donations": 224,
+      "donations": 282,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -1264,8 +1264,8 @@
         ]
       },
       "builderBaseLeague": {
-        "id": 44000021,
-        "name": "Brass League II"
+        "id": 44000020,
+        "name": "Brass League III"
       }
     },
     {
@@ -2189,5 +2189,5 @@
     "name": "Português",
     "languageCode": "PT"
   },
-  "_coletado_em": "2026-12-25T22:59:10.340418+00:00"
+  "_coletado_em": "2026-12-26T03:04:58.687877+00:00"
 }
