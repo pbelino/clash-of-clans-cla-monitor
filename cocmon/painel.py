@@ -161,8 +161,9 @@ def _bloco_situacao(a: dict) -> str:
     if em_dia:
         corpo += (f"<details><summary>Em dia ({len(em_dia)})</summary>"
                   + _lista([(f["nome"], "", "") for f in em_dia]) + "</details>")
-    regra = (f'Atenção a partir de {pen["atencao_a_partir_de"]} pt, zona de risco a partir de '
-             f'{pen["risco_a_partir_de"]} pt. Faltas do mês, zeram no dia 1.')
+    regra = (f'Atenção a partir de {pen["atencao_a_partir_de"]} pt, conversar a partir de '
+             f'{pen["risco_a_partir_de"]} pt. Faltas do mês, zeram no dia 1. '
+             'Faltas com peso 0 aparecem só como aviso.')
     if pen.get("provisorio"):
         regra += " Critério provisório, ainda em definição pela liderança."
     if not a["inatividade"]["suficiente"]:

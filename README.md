@@ -49,7 +49,8 @@ Comandos: `coletar` (só API), `relatorio` (só gera as saídas com os dados sal
 | `regras.destaques_quantidade` | Quantos nomes em cada destaque |
 | `regras.promocao_dias_minimos_no_cla` | Dias no clã para sugerir promoção a Ancião |
 | `regras.rushado_percentual_herois` | % da média de heróis do mesmo CV abaixo do qual sugere "possível rushado" |
-| `regras.penalidades` | Peso de cada tipo de falta e a partir de quantos pontos vira "Atenção" e "Zona de risco". `provisorio: true` mostra o aviso de critério provisório |
+| `regras.penalidades` | Peso de cada tipo de falta (0 = só aviso) e a partir de quantos pontos vira "Atenção" e "Conversar". `provisorio: true` mostra o aviso de critério provisório |
+| `regras.whatsapp_mostrar_situacao` | `false` = a lista de Atenção/Conversar fica só no painel, fora da mensagem do grupo |
 
 O registro de guerra do clã precisa estar **público** (configurações do clã no jogo).
 

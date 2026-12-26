@@ -22,6 +22,7 @@ REGRAS_PADRAO = {
     "destaques_quantidade": 3,
     "promocao_dias_minimos_no_cla": 30,
     "rushado_percentual_herois": 70,
+    "whatsapp_mostrar_situacao": True,
     # Quanto vale cada tipo de falta e a partir de quantos pontos muda o status.
     "penalidades": {
         "provisorio": True,
@@ -333,7 +334,7 @@ def _fichas(pasta: Path, cla: dict, tag_cla: str, regras: dict, inicio: datetime
     """
     Uma "ficha" por membro atual com tudo da temporada: estrelas, ataques,
     se participou de algo e a lista de faltas. É a base do status
-    (em dia / atenção / zona de risco), dos destaques e das sugestões.
+    (em dia / atenção / conversar), dos destaques e das sugestões.
     """
     fichas = {
         m["tag"]: {"tag": m["tag"], "nome": m["name"], "cargo": m.get("role"), "cv": m.get("townHallLevel"),

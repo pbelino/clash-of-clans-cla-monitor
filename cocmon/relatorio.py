@@ -12,7 +12,7 @@ RESULTADO_TXT = {"vitoria": "Vitória", "derrota": "Derrota", "empate": "Empate"
 
 # Status de cada membro na temporada (ordem = ordem de exibição)
 STATUS = {
-    "risco": {"emoji": "🔴", "nome": "Zona de risco"},
+    "risco": {"emoji": "🔴", "nome": "Conversar"},
     "atencao": {"emoji": "🟡", "nome": "Atenção"},
     "em_dia": {"emoji": "🟢", "nome": "Em dia"},
 }
@@ -58,7 +58,7 @@ def gerar_markdown(a: dict) -> str:
 
     pen = a["regras"]["penalidades"]
     texto = (f"## Situação dos membros ({mes})\n\n"
-             f"Atenção a partir de {pen['atencao_a_partir_de']} pt · zona de risco a partir de {pen['risco_a_partir_de']} pt"
+             f"Atenção a partir de {pen['atencao_a_partir_de']} pt · conversar a partir de {pen['risco_a_partir_de']} pt"
              + (" · _critério provisório_" if pen.get("provisorio") else "") + "\n\n")
     texto += _tabela(["Status", "Membro", "Pontos", "Faltas"],
                      [[f"{STATUS[f['status']]['emoji']} {STATUS[f['status']]['nome']}", f["nome"], f["pontos"], _faltas_txt(f)]
@@ -242,14 +242,16 @@ def gerar_whatsapp(a: dict, url_painel: str | None = None) -> str:
     if destaques:
         linhas += [f"🏆 *DESTAQUES DE {a['temporada']['mes'].upper()}*"] + destaques + [""]
 
-    risco = [f["nome"] for f in a["situacao"] if f["status"] == "risco"]
-    atencao = [f["nome"] for f in a["situacao"] if f["status"] == "atencao"]
-    if risco:
-        linhas.append(f"🔴 *Zona de risco:* {_nomes(risco)}")
-    if atencao:
-        linhas.append(f"🟡 *Atenção:* {_nomes(atencao)}")
-    if risco or atencao:
-        linhas.append("")
+    # A lista de status pode ficar só no painel (config: whatsapp_mostrar_situacao)
+    if a["regras"]["whatsapp_mostrar_situacao"]:
+        risco = [f["nome"] for f in a["situacao"] if f["status"] == "risco"]
+        atencao = [f["nome"] for f in a["situacao"] if f["status"] == "atencao"]
+        if risco:
+            linhas.append(f"🔴 *{STATUS['risco']['nome']}:* {_nomes(risco)}")
+        if atencao:
+            linhas.append(f"🟡 *{STATUS['atencao']['nome']}:* {_nomes(atencao)}")
+        if risco or atencao:
+            linhas.append("")
 
     linhas.append("_Jogos do Clã: confiram os pontos no jogo._")
     if url_painel:
