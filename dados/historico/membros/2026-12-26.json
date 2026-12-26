@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-26T16:27:45.409014+00:00",
+  "coletado_em": "2026-12-26T20:56:20.941329+00:00",
   "membros": [
     {
       "tag": "#GQGUP9UGG",
@@ -26,7 +26,7 @@
       "nome": "Belinoide",
       "cargo": "coLeader",
       "cv": 19,
-      "trofeus": 562,
+      "trofeus": 584,
       "trofeus_construtor": 4798,
       "doou": 2733,
       "recebeu": 256
@@ -126,8 +126,8 @@
       "nome": "777J0KER",
       "cargo": "member",
       "cv": 15,
-      "trofeus": 261,
-      "trofeus_construtor": 2782,
+      "trofeus": 303,
+      "trofeus_construtor": 2830,
       "doou": 718,
       "recebeu": 882
     },
@@ -306,8 +306,8 @@
       "nome": "PEDRO _RT",
       "cargo": "member",
       "cv": 11,
-      "trofeus": 54,
-      "trofeus_construtor": 2394,
+      "trofeus": 83,
+      "trofeus_construtor": 2436,
       "doou": 0,
       "recebeu": 0
     },
@@ -328,6 +328,16 @@
       "cv": 11,
       "trofeus": 160,
       "trofeus_construtor": 1457,
+      "doou": 0,
+      "recebeu": 0
+    },
+    {
+      "tag": "#QJ8JU0JR8",
+      "nome": "Tigre",
+      "cargo": "member",
+      "cv": 11,
+      "trofeus": 78,
+      "trofeus_construtor": 1864,
       "doou": 0,
       "recebeu": 0
     },
