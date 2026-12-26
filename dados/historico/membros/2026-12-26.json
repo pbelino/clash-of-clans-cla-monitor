@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-26T03:04:58.687877+00:00",
+  "coletado_em": "2026-12-26T10:07:50.391092+00:00",
   "membros": [
     {
       "tag": "#GQGUP9UGG",
@@ -197,7 +197,7 @@
       "cargo": "admin",
       "cv": 16,
       "trofeus": 0,
-      "trofeus_construtor": 3083,
+      "trofeus_construtor": 3102,
       "doou": 709,
       "recebeu": 741
     },
@@ -226,7 +226,7 @@
       "nome": "BILLY",
       "cargo": "admin",
       "cv": 14,
-      "trofeus": 226,
+      "trofeus": 346,
       "trofeus_construtor": 2413,
       "doou": 0,
       "recebeu": 0
@@ -282,6 +282,16 @@
       "recebeu": 0
     },
     {
+      "tag": "#GQ8Q9JGQ2",
+      "nome": "joaojed23",
+      "cargo": "member",
+      "cv": 11,
+      "trofeus": 160,
+      "trofeus_construtor": 1457,
+      "doou": 0,
+      "recebeu": 0
+    },
+    {
       "tag": "#QQCPQ80RY",
       "nome": "R31GT0M4T3",
       "cargo": "member",
@@ -296,7 +306,7 @@
       "nome": "Leobr",
       "cargo": "member",
       "cv": 11,
-      "trofeus": 40,
+      "trofeus": 69,
       "trofeus_construtor": 1929,
       "doou": 35,
       "recebeu": 0

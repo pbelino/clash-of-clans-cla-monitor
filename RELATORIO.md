@@ -1,10 +1,10 @@
 # Relatório do clã
 
-_Atualizado em 26/12 00:05 (UTC-3)_
+_Atualizado em 26/12 07:07 (UTC-3)_
 
 ## Seinão? (#2C829YRCP)
 
-- Nível 13 · 40/50 membros
+- Nível 13 · 41/50 membros
 - Liga de guerra: Cristal II · Liga da capital: Cristal I
 - Guerras: 73 vitórias, sequência atual 0
 
@@ -27,7 +27,7 @@ Atenção a partir de 2 pt · conversar a partir de 5 pt
 | 🟡 Atenção | BILLY | 2 | guerra sem ataque |
 | 🟡 Atenção | Sóquesei! | 2 | guerra sem ataque |
 
-38 membro(s) em dia.
+39 membro(s) em dia.
 
 ## Guerra atual — Dia de preparação
 
@@ -51,7 +51,7 @@ _O clã não está numa Liga agora._
 
 ## Capital do clã / Raide
 
-**Em andamento** até 28/12 04:00: 12 de 40 já atacaram · 204.270 de ouro da capital
+**Em andamento** até 28/12 04:00: 13 de 41 já atacaram · 221.868 de ouro da capital
 
 
 ## Doações da temporada
@@ -88,4 +88,6 @@ _Precisa de 30 dias de histórico (desde 2026-12-25)._
 
 ### Entradas e saídas (7 dias)
 
-_Nada a apontar._
+| Data | Membro | Movimento |
+|---|---|---|
+| 2026-12-26 | joaojed23 | entrou |

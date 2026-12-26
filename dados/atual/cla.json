@@ -16,8 +16,8 @@
     "medium": "https://api-assets.clashofclans.com/badges/200/5bgx_6g9BSjpL36LA9DSN2XJX7neEQJk0f04MrAh50E.png"
   },
   "clanLevel": 13,
-  "clanPoints": 69650,
-  "clanBuilderBasePoints": 30077,
+  "clanPoints": 69850,
+  "clanBuilderBasePoints": 30142,
   "clanCapitalPoints": 2509,
   "capitalLeague": {
     "id": 85000012,
@@ -34,7 +34,7 @@
     "id": 48000011,
     "name": "Crystal League II"
   },
-  "members": 40,
+  "members": 41,
   "memberList": [
     {
       "tag": "#GQGUP9UGG",
@@ -392,7 +392,7 @@
       "name": "Leo e teca ⚔️",
       "role": "coLeader",
       "townHallLevel": 17,
-      "expLevel": 233,
+      "expLevel": 234,
       "league": {
         "id": 29000000,
         "name": "Unranked",
@@ -1026,7 +1026,7 @@
         }
       },
       "trophies": 0,
-      "builderBaseTrophies": 3083,
+      "builderBaseTrophies": 3102,
       "clanRank": 20,
       "previousClanRank": 20,
       "donations": 709,
@@ -1167,7 +1167,7 @@
       "name": "BILLY",
       "role": "admin",
       "townHallLevel": 14,
-      "expLevel": 152,
+      "expLevel": 153,
       "league": {
         "id": 29000000,
         "name": "Unranked",
@@ -1184,7 +1184,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/GeLamlTvRYNnZp5lEW64pyaORN30rCdrxTjU7oJoTN8.png"
         }
       },
-      "trophies": 226,
+      "trophies": 346,
       "builderBaseTrophies": 2413,
       "clanRank": 23,
       "previousClanRank": 23,
@@ -1481,6 +1481,59 @@
       }
     },
     {
+      "tag": "#GQ8Q9JGQ2",
+      "name": "joaojed23",
+      "role": "member",
+      "townHallLevel": 11,
+      "expLevel": 76,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+        }
+      },
+      "leagueTier": {
+        "id": 105000006,
+        "name": "Barbarian League 6",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leaguetiers/125/pQHVG1p0IboE8Ggp0U1YR7U8dWhVn4YSS1zSPH61F0I.png",
+          "large": "https://api-assets.clashofclans.com/leaguetiers/326/pQHVG1p0IboE8Ggp0U1YR7U8dWhVn4YSS1zSPH61F0I.png"
+        }
+      },
+      "trophies": 160,
+      "builderBaseTrophies": 1457,
+      "clanRank": 29,
+      "previousClanRank": 0,
+      "donations": 0,
+      "donationsReceived": 0,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000146
+          },
+          {
+            "type": "walls",
+            "id": 82000048
+          },
+          {
+            "type": "roof",
+            "id": 82000010
+          },
+          {
+            "type": "decoration",
+            "id": 82000062
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000014,
+        "name": "Stone League I"
+      }
+    },
+    {
       "tag": "#QQCPQ80RY",
       "name": "R31GT0M4T3",
       "role": "member",
@@ -1504,7 +1557,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 1645,
-      "clanRank": 29,
+      "clanRank": 30,
       "previousClanRank": 29,
       "donations": 0,
       "donationsReceived": 0,
@@ -1535,9 +1588,9 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/CoTrW7nhyiNIDCI4WHUK-0BuhOxibwd_tfASdtmMWFE.png"
         }
       },
-      "trophies": 40,
+      "trophies": 69,
       "builderBaseTrophies": 1929,
-      "clanRank": 30,
+      "clanRank": 31,
       "previousClanRank": 30,
       "donations": 35,
       "donationsReceived": 0,
@@ -1590,7 +1643,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 2890,
-      "clanRank": 31,
+      "clanRank": 32,
       "previousClanRank": 31,
       "donations": 0,
       "donationsReceived": 0,
@@ -1643,7 +1696,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 2863,
-      "clanRank": 32,
+      "clanRank": 33,
       "previousClanRank": 32,
       "donations": 0,
       "donationsReceived": 0,
@@ -1696,7 +1749,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 2770,
-      "clanRank": 33,
+      "clanRank": 34,
       "previousClanRank": 33,
       "donations": 58,
       "donationsReceived": 0,
@@ -1749,7 +1802,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 3006,
-      "clanRank": 34,
+      "clanRank": 35,
       "previousClanRank": 34,
       "donations": 0,
       "donationsReceived": 83,
@@ -1802,7 +1855,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 2822,
-      "clanRank": 35,
+      "clanRank": 36,
       "previousClanRank": 35,
       "donations": 0,
       "donationsReceived": 0,
@@ -1855,7 +1908,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 2557,
-      "clanRank": 36,
+      "clanRank": 37,
       "previousClanRank": 36,
       "donations": 0,
       "donationsReceived": 0,
@@ -1908,7 +1961,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 2558,
-      "clanRank": 37,
+      "clanRank": 38,
       "previousClanRank": 37,
       "donations": 0,
       "donationsReceived": 83,
@@ -1961,7 +2014,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 2258,
-      "clanRank": 38,
+      "clanRank": 39,
       "previousClanRank": 38,
       "donations": 311,
       "donationsReceived": 0,
@@ -2014,7 +2067,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 3440,
-      "clanRank": 39,
+      "clanRank": 40,
       "previousClanRank": 39,
       "donations": 0,
       "donationsReceived": 0,
@@ -2067,7 +2120,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 3262,
-      "clanRank": 40,
+      "clanRank": 41,
       "previousClanRank": 40,
       "donations": 0,
       "donationsReceived": 0,
@@ -2189,5 +2242,5 @@
     "name": "Português",
     "languageCode": "PT"
   },
-  "_coletado_em": "2026-12-26T03:04:58.687877+00:00"
+  "_coletado_em": "2026-12-26T10:07:50.391092+00:00"
 }

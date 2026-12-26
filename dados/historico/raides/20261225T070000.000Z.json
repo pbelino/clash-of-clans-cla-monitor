@@ -2,10 +2,10 @@
   "state": "ongoing",
   "startTime": "20261225T070000.000Z",
   "endTime": "20261228T070000.000Z",
-  "capitalTotalLoot": 204270,
+  "capitalTotalLoot": 221868,
   "raidsCompleted": 3,
-  "totalAttacks": 63,
-  "enemyDistrictsDestroyed": 21,
+  "totalAttacks": 69,
+  "enemyDistrictsDestroyed": 24,
   "offensiveReward": 0,
   "defensiveReward": 0,
   "members": [
@@ -88,6 +88,14 @@
       "attackLimit": 5,
       "bonusAttackLimit": 1,
       "capitalResourcesLooted": 16966
+    },
+    {
+      "tag": "#QJ8RV0JQV",
+      "name": "BILLY",
+      "attacks": 6,
+      "attackLimit": 5,
+      "bonusAttackLimit": 1,
+      "capitalResourcesLooted": 17598
     },
     {
       "tag": "#GYGCV0922",
@@ -758,9 +766,9 @@
           "medium": "https://api-assets.clashofclans.com/badges/200/ISyB5wAm2v7B_rm-LJS360ga-83IFL8MABcjxft1RkA.png"
         }
       },
-      "attackCount": 12,
+      "attackCount": 18,
       "districtCount": 9,
-      "districtsDestroyed": 3,
+      "districtsDestroyed": 6,
       "districts": [
         {
           "id": 70000000,
@@ -775,20 +783,62 @@
           "id": 70000001,
           "name": "Barbarian Camp",
           "districtHallLevel": 5,
-          "destructionPercent": 0,
-          "stars": 0,
-          "attackCount": 0,
-          "totalLooted": 0
+          "destructionPercent": 100,
+          "stars": 3,
+          "attackCount": 4,
+          "totalLooted": 10597,
+          "attacks": [
+            {
+              "attacker": {
+                "tag": "#QJ8RV0JQV",
+                "name": "BILLY"
+              },
+              "destructionPercent": 100,
+              "stars": 3
+            },
+            {
+              "attacker": {
+                "tag": "#QJ8RV0JQV",
+                "name": "BILLY"
+              },
+              "destructionPercent": 75,
+              "stars": 1
+            },
+            {
+              "attacker": {
+                "tag": "#QJ8RV0JQV",
+                "name": "BILLY"
+              },
+              "destructionPercent": 54,
+              "stars": 1
+            },
+            {
+              "attacker": {
+                "tag": "#QJ8RV0JQV",
+                "name": "BILLY"
+              },
+              "destructionPercent": 32,
+              "stars": 0
+            }
+          ]
         },
         {
           "id": 70000002,
           "name": "Wizard Valley",
           "districtHallLevel": 4,
-          "destructionPercent": 51,
-          "stars": 1,
-          "attackCount": 1,
-          "totalLooted": 4105,
+          "destructionPercent": 100,
+          "stars": 3,
+          "attackCount": 2,
+          "totalLooted": 8781,
           "attacks": [
+            {
+              "attacker": {
+                "tag": "#QJ8RV0JQV",
+                "name": "BILLY"
+              },
+              "destructionPercent": 100,
+              "stars": 3
+            },
             {
               "attacker": {
                 "tag": "#L82LPLG20",
@@ -936,11 +986,19 @@
           "id": 70000008,
           "name": "Goblin Mines",
           "districtHallLevel": 2,
-          "destructionPercent": 75,
-          "stars": 1,
-          "attackCount": 1,
-          "totalLooted": 3565,
+          "destructionPercent": 100,
+          "stars": 3,
+          "attackCount": 2,
+          "totalLooted": 5890,
           "attacks": [
+            {
+              "attacker": {
+                "tag": "#QJ8RV0JQV",
+                "name": "BILLY"
+              },
+              "destructionPercent": 100,
+              "stars": 3
+            },
             {
               "attacker": {
                 "tag": "#L82LPLG20",
