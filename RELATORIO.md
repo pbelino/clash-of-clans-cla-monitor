@@ -1,10 +1,10 @@
 # Relatório do clã
 
-_Atualizado em 26/12 07:07 (UTC-3)_
+_Atualizado em 26/12 13:27 (UTC-3)_
 
 ## Seinão? (#2C829YRCP)
 
-- Nível 13 · 41/50 membros
+- Nível 13 · 44/50 membros
 - Liga de guerra: Cristal II · Liga da capital: Cristal I
 - Guerras: 73 vitórias, sequência atual 0
 
@@ -14,7 +14,7 @@ _Atualizado em 26/12 07:07 (UTC-3)_
 |---|---|
 | Mais estrelas na guerra | Ed1984 (6), PrEtInHO (6), Flávio Cactos (6) |
 | 3 estrelas acima da posição | PrEtInHO (1x) |
-| Maiores doadores | Belinoide (2688), Sóquesei! (2531), Ed1984 (1112) |
+| Maiores doadores | Belinoide (2733), Sóquesei! (2531), Ed1984 (1112) |
 | Maior saque no Raide | Leo e teca ⚔️ (25172), 777J0KER (24315), 6657ty56 (23146) |
 | Fiéis (em dia e participaram) | 777J0KER, Belinoide, Caraxes, Ed1984, Flávio Cactos, Kaus, PrEtInHO, rodrigues25 |
 
@@ -27,7 +27,7 @@ Atenção a partir de 2 pt · conversar a partir de 5 pt
 | 🟡 Atenção | BILLY | 2 | guerra sem ataque |
 | 🟡 Atenção | Sóquesei! | 2 | guerra sem ataque |
 
-39 membro(s) em dia.
+42 membro(s) em dia.
 
 ## Guerra atual — Dia de preparação
 
@@ -51,7 +51,7 @@ _O clã não está numa Liga agora._
 
 ## Capital do clã / Raide
 
-**Em andamento** até 28/12 04:00: 13 de 41 já atacaram · 221.868 de ouro da capital
+**Em andamento** até 28/12 04:00: 13 de 44 já atacaram · 227.490 de ouro da capital
 
 
 ## Doações da temporada
@@ -90,4 +90,7 @@ _Precisa de 30 dias de histórico (desde 2026-12-25)._
 
 | Data | Membro | Movimento |
 |---|---|---|
+| 2026-12-26 | HelyTKD | entrou |
+| 2026-12-26 | PEDRO _RT | entrou |
 | 2026-12-26 | joaojed23 | entrou |
+| 2026-12-26 | TOMAZZO_RT | entrou |
