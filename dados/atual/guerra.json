@@ -15,9 +15,9 @@
       "medium": "https://api-assets.clashofclans.com/badges/200/5bgx_6g9BSjpL36LA9DSN2XJX7neEQJk0f04MrAh50E.png"
     },
     "clanLevel": 13,
-    "attacks": 4,
-    "stars": 8,
-    "destructionPercentage": 35.1,
+    "attacks": 8,
+    "stars": 14,
+    "destructionPercentage": 52.5,
     "members": [
       {
         "tag": "#GJ2CUVV8Y",
@@ -56,6 +56,16 @@
         "name": "Marcos",
         "townhallLevel": 16,
         "mapPosition": 5,
+        "attacks": [
+          {
+            "attackerTag": "#G2VUR8Y02",
+            "defenderTag": "#2Q2UG0VQ2",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 8,
+            "duration": 97
+          }
+        ],
         "opponentAttacks": 0
       },
       {
@@ -63,6 +73,16 @@
         "name": "Sr.Smith",
         "townhallLevel": 16,
         "mapPosition": 6,
+        "attacks": [
+          {
+            "attackerTag": "#89VGPR88U",
+            "defenderTag": "#LU89PVG9C",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 6,
+            "duration": 128
+          }
+        ],
         "opponentAttacks": 0
       },
       {
@@ -77,6 +97,24 @@
         "name": "MAGIOLO",
         "townhallLevel": 16,
         "mapPosition": 9,
+        "attacks": [
+          {
+            "attackerTag": "#2JYC9C2GC",
+            "defenderTag": "#LG90RQLYJ",
+            "stars": 1,
+            "destructionPercentage": 50,
+            "order": 7,
+            "duration": 97
+          },
+          {
+            "attackerTag": "#2JYC9C2GC",
+            "defenderTag": "#82JLLU9Y",
+            "stars": 1,
+            "destructionPercentage": 56,
+            "order": 9,
+            "duration": 76
+          }
+        ],
         "opponentAttacks": 0
       },
       {
@@ -160,7 +198,15 @@
         "name": "Xxs1m0n",
         "townhallLevel": 16,
         "mapPosition": 6,
-        "opponentAttacks": 0
+        "opponentAttacks": 1,
+        "bestOpponentAttack": {
+          "attackerTag": "#89VGPR88U",
+          "defenderTag": "#LU89PVG9C",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 6,
+          "duration": 128
+        }
       },
       {
         "tag": "#82JLLU9Y",
@@ -177,21 +223,29 @@
             "duration": 93
           }
         ],
-        "opponentAttacks": 0
+        "opponentAttacks": 1,
+        "bestOpponentAttack": {
+          "attackerTag": "#2JYC9C2GC",
+          "defenderTag": "#82JLLU9Y",
+          "stars": 1,
+          "destructionPercentage": 56,
+          "order": 9,
+          "duration": 76
+        }
       },
       {
         "tag": "#2Q2UG0VQ2",
         "name": "Seninjia",
         "townhallLevel": 15,
         "mapPosition": 10,
-        "opponentAttacks": 1,
+        "opponentAttacks": 2,
         "bestOpponentAttack": {
-          "attackerTag": "#G9Y9U22VP",
+          "attackerTag": "#G2VUR8Y02",
           "defenderTag": "#2Q2UG0VQ2",
-          "stars": 1,
-          "destructionPercentage": 82,
-          "order": 1,
-          "duration": 87
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 8,
+          "duration": 97
         }
       },
       {
@@ -228,7 +282,7 @@
         "name": "cobra",
         "townhallLevel": 16,
         "mapPosition": 9,
-        "opponentAttacks": 1,
+        "opponentAttacks": 2,
         "bestOpponentAttack": {
           "attackerTag": "#G9Y9U22VP",
           "defenderTag": "#LG90RQLYJ",

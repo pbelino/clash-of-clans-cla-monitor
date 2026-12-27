@@ -4,10 +4,10 @@
       "state": "ongoing",
       "startTime": "20261225T070000.000Z",
       "endTime": "20261228T070000.000Z",
-      "capitalTotalLoot": 243717,
+      "capitalTotalLoot": 294424,
       "raidsCompleted": 4,
-      "totalAttacks": 79,
-      "enemyDistrictsDestroyed": 27,
+      "totalAttacks": 93,
+      "enemyDistrictsDestroyed": 32,
       "offensiveReward": 0,
       "defensiveReward": 0,
       "members": [
@@ -38,10 +38,10 @@
         {
           "tag": "#PJPP9UQGQ",
           "name": "Dupla DoBarulho",
-          "attacks": 1,
+          "attacks": 2,
           "attackLimit": 5,
-          "bonusAttackLimit": 0,
-          "capitalResourcesLooted": 2625
+          "bonusAttackLimit": 1,
+          "capitalResourcesLooted": 8061
         },
         {
           "tag": "#LG9LLJPRQ",
@@ -100,12 +100,28 @@
           "capitalResourcesLooted": 16966
         },
         {
+          "tag": "#YGJRPCURU",
+          "name": "Caraxes",
+          "attacks": 6,
+          "attackLimit": 5,
+          "bonusAttackLimit": 1,
+          "capitalResourcesLooted": 19240
+        },
+        {
           "tag": "#QJ8RV0JQV",
           "name": "BILLY",
           "attacks": 6,
           "attackLimit": 5,
           "bonusAttackLimit": 1,
           "capitalResourcesLooted": 17598
+        },
+        {
+          "tag": "#8VG228V8",
+          "name": "NARDO",
+          "attacks": 4,
+          "attackLimit": 5,
+          "bonusAttackLimit": 1,
+          "capitalResourcesLooted": 13319
         },
         {
           "tag": "#GYGCV0922",
@@ -122,6 +138,14 @@
           "attackLimit": 5,
           "bonusAttackLimit": 1,
           "capitalResourcesLooted": 16276
+        },
+        {
+          "tag": "#G80ULGCYG",
+          "name": "Sóquesei!",
+          "attacks": 3,
+          "attackLimit": 5,
+          "bonusAttackLimit": 1,
+          "capitalResourcesLooted": 12712
         }
       ],
       "attackLog": [
@@ -1116,9 +1140,9 @@
               "medium": "https://api-assets.clashofclans.com/badges/200/AIhVDptkUgkdvka3iqYmE95ZTpVxfna9c4OmQEdHqok.png"
             }
           },
-          "attackCount": 0,
+          "attackCount": 14,
           "districtCount": 9,
-          "districtsDestroyed": 0,
+          "districtsDestroyed": 5,
           "districts": [
             {
               "id": 70000000,
@@ -1133,19 +1157,71 @@
               "id": 70000001,
               "name": "Barbarian Camp",
               "districtHallLevel": 5,
-              "destructionPercent": 0,
-              "stars": 0,
-              "attackCount": 0,
-              "totalLooted": 0
+              "destructionPercent": 100,
+              "stars": 3,
+              "attackCount": 4,
+              "totalLooted": 10966,
+              "attacks": [
+                {
+                  "attacker": {
+                    "tag": "#YGJRPCURU",
+                    "name": "Caraxes"
+                  },
+                  "destructionPercent": 100,
+                  "stars": 3
+                },
+                {
+                  "attacker": {
+                    "tag": "#YGJRPCURU",
+                    "name": "Caraxes"
+                  },
+                  "destructionPercent": 97,
+                  "stars": 2
+                },
+                {
+                  "attacker": {
+                    "tag": "#YGJRPCURU",
+                    "name": "Caraxes"
+                  },
+                  "destructionPercent": 64,
+                  "stars": 2
+                },
+                {
+                  "attacker": {
+                    "tag": "#YGJRPCURU",
+                    "name": "Caraxes"
+                  },
+                  "destructionPercent": 42,
+                  "stars": 0
+                }
+              ]
             },
             {
               "id": 70000002,
               "name": "Wizard Valley",
               "districtHallLevel": 4,
-              "destructionPercent": 0,
-              "stars": 0,
-              "attackCount": 0,
-              "totalLooted": 0
+              "destructionPercent": 100,
+              "stars": 3,
+              "attackCount": 2,
+              "totalLooted": 8274,
+              "attacks": [
+                {
+                  "attacker": {
+                    "tag": "#YGJRPCURU",
+                    "name": "Caraxes"
+                  },
+                  "destructionPercent": 100,
+                  "stars": 3
+                },
+                {
+                  "attacker": {
+                    "tag": "#YGJRPCURU",
+                    "name": "Caraxes"
+                  },
+                  "destructionPercent": 57,
+                  "stars": 2
+                }
+              ]
             },
             {
               "id": 70000003,
@@ -1160,10 +1236,28 @@
               "id": 70000004,
               "name": "Builder's Workshop",
               "districtHallLevel": 4,
-              "destructionPercent": 0,
-              "stars": 0,
-              "attackCount": 0,
-              "totalLooted": 0
+              "destructionPercent": 94,
+              "stars": 2,
+              "attackCount": 2,
+              "totalLooted": 8215,
+              "attacks": [
+                {
+                  "attacker": {
+                    "tag": "#8VG228V8",
+                    "name": "NARDO"
+                  },
+                  "destructionPercent": 94,
+                  "stars": 2
+                },
+                {
+                  "attacker": {
+                    "tag": "#G80ULGCYG",
+                    "name": "Sóquesei!"
+                  },
+                  "destructionPercent": 50,
+                  "stars": 2
+                }
+              ]
             },
             {
               "id": 70000005,
@@ -1178,28 +1272,82 @@
               "id": 70000006,
               "name": "Golem Quarry",
               "districtHallLevel": 4,
-              "destructionPercent": 0,
-              "stars": 0,
-              "attackCount": 0,
-              "totalLooted": 0
+              "destructionPercent": 100,
+              "stars": 3,
+              "attackCount": 3,
+              "totalLooted": 9054,
+              "attacks": [
+                {
+                  "attacker": {
+                    "tag": "#8VG228V8",
+                    "name": "NARDO"
+                  },
+                  "destructionPercent": 100,
+                  "stars": 3
+                },
+                {
+                  "attacker": {
+                    "tag": "#8VG228V8",
+                    "name": "NARDO"
+                  },
+                  "destructionPercent": 83,
+                  "stars": 2
+                },
+                {
+                  "attacker": {
+                    "tag": "#8VG228V8",
+                    "name": "NARDO"
+                  },
+                  "destructionPercent": 35,
+                  "stars": 1
+                }
+              ]
             },
             {
               "id": 70000007,
               "name": "Skeleton Park",
               "districtHallLevel": 3,
-              "destructionPercent": 0,
-              "stars": 0,
-              "attackCount": 0,
-              "totalLooted": 0
+              "destructionPercent": 100,
+              "stars": 3,
+              "attackCount": 2,
+              "totalLooted": 8762,
+              "attacks": [
+                {
+                  "attacker": {
+                    "tag": "#G80ULGCYG",
+                    "name": "Sóquesei!"
+                  },
+                  "destructionPercent": 100,
+                  "stars": 3
+                },
+                {
+                  "attacker": {
+                    "tag": "#G80ULGCYG",
+                    "name": "Sóquesei!"
+                  },
+                  "destructionPercent": 52,
+                  "stars": 2
+                }
+              ]
             },
             {
               "id": 70000008,
               "name": "Goblin Mines",
               "districtHallLevel": 2,
-              "destructionPercent": 0,
-              "stars": 0,
-              "attackCount": 0,
-              "totalLooted": 0
+              "destructionPercent": 100,
+              "stars": 3,
+              "attackCount": 1,
+              "totalLooted": 5436,
+              "attacks": [
+                {
+                  "attacker": {
+                    "tag": "#PJPP9UQGQ",
+                    "name": "Dupla DoBarulho"
+                  },
+                  "destructionPercent": 100,
+                  "stars": 3
+                }
+              ]
             }
           ]
         }
