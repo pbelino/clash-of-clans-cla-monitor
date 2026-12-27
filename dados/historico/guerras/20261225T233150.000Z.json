@@ -42,14 +42,14 @@
             "duration": 115
           }
         ],
-        "opponentAttacks": 1,
+        "opponentAttacks": 2,
         "bestOpponentAttack": {
-          "attackerTag": "#GRYJCY2V2",
+          "attackerTag": "#8Y8CCJGRU",
           "defenderTag": "#GJ2CUVV8Y",
-          "stars": 2,
-          "destructionPercentage": 86,
-          "order": 19,
-          "duration": 115
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 27,
+          "duration": 135
         }
       },
       {
@@ -57,7 +57,7 @@
         "name": "Ed1984",
         "townhallLevel": 19,
         "mapPosition": 1,
-        "opponentAttacks": 1,
+        "opponentAttacks": 3,
         "bestOpponentAttack": {
           "attackerTag": "#R9RLQGRQ",
           "defenderTag": "#GQGUP9UGG",
@@ -115,14 +115,14 @@
             "duration": 129
           }
         ],
-        "opponentAttacks": 1,
+        "opponentAttacks": 3,
         "bestOpponentAttack": {
-          "attackerTag": "#RGQR9GJ2",
+          "attackerTag": "#8Y8CCJGRU",
           "defenderTag": "#89VGPR88U",
-          "stars": 1,
-          "destructionPercentage": 89,
-          "order": 21,
-          "duration": 150
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 28,
+          "duration": 112
         }
       },
       {
@@ -181,7 +181,15 @@
             "duration": 76
           }
         ],
-        "opponentAttacks": 0
+        "opponentAttacks": 1,
+        "bestOpponentAttack": {
+          "attackerTag": "#LG90RQLYJ",
+          "defenderTag": "#2JYC9C2GC",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 25,
+          "duration": 65
+        }
       },
       {
         "tag": "#LCY88UJYU",
@@ -239,7 +247,15 @@
             "duration": 128
           }
         ],
-        "opponentAttacks": 0
+        "opponentAttacks": 2,
+        "bestOpponentAttack": {
+          "attackerTag": "#LU89PVG9C",
+          "defenderTag": "#9V0JVRCJ",
+          "stars": 2,
+          "destructionPercentage": 94,
+          "order": 31,
+          "duration": 180
+        }
       },
       {
         "tag": "#2CCVJVGQ",
@@ -297,7 +313,15 @@
             "duration": 81
           }
         ],
-        "opponentAttacks": 0
+        "opponentAttacks": 1,
+        "bestOpponentAttack": {
+          "attackerTag": "#2Q2UG0VQ2",
+          "defenderTag": "#G9Y9U22VP",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 29,
+          "duration": 130
+        }
       }
     ]
   },
@@ -310,9 +334,9 @@
       "medium": "https://api-assets.clashofclans.com/badges/200/-oqOIY73JWAhHJpwnh_R_OOmxSJ0o54MkHsiH7C6IE8.png"
     },
     "clanLevel": 15,
-    "attacks": 7,
-    "stars": 17,
-    "destructionPercentage": 67.2,
+    "attacks": 16,
+    "stars": 28,
+    "destructionPercentage": 99.1,
     "members": [
       {
         "tag": "#RGQR9GJ2",
@@ -352,6 +376,24 @@
         "name": "Xxs1m0n",
         "townhallLevel": 16,
         "mapPosition": 6,
+        "attacks": [
+          {
+            "attackerTag": "#LU89PVG9C",
+            "defenderTag": "#9V0JVRCJ",
+            "stars": 2,
+            "destructionPercentage": 94,
+            "order": 31,
+            "duration": 180
+          },
+          {
+            "attackerTag": "#LU89PVG9C",
+            "defenderTag": "#GQGUP9UGG",
+            "stars": 2,
+            "destructionPercentage": 96,
+            "order": 32,
+            "duration": 180
+          }
+        ],
         "opponentAttacks": 1,
         "bestOpponentAttack": {
           "attackerTag": "#89VGPR88U",
@@ -375,6 +417,14 @@
             "destructionPercentage": 100,
             "order": 3,
             "duration": 93
+          },
+          {
+            "attackerTag": "#82JLLU9Y",
+            "defenderTag": "#89VGPR88U",
+            "stars": 1,
+            "destructionPercentage": 80,
+            "order": 26,
+            "duration": 104
           }
         ],
         "opponentAttacks": 2,
@@ -392,6 +442,24 @@
         "name": "Seninjia",
         "townhallLevel": 15,
         "mapPosition": 10,
+        "attacks": [
+          {
+            "attackerTag": "#2Q2UG0VQ2",
+            "defenderTag": "#G9Y9U22VP",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 29,
+            "duration": 130
+          },
+          {
+            "attackerTag": "#2Q2UG0VQ2",
+            "defenderTag": "#GQGUP9UGG",
+            "stars": 1,
+            "destructionPercentage": 70,
+            "order": 30,
+            "duration": 164
+          }
+        ],
         "opponentAttacks": 2,
         "bestOpponentAttack": {
           "attackerTag": "#G2VUR8Y02",
@@ -422,6 +490,24 @@
         "name": "JOKER77",
         "townhallLevel": 17,
         "mapPosition": 3,
+        "attacks": [
+          {
+            "attackerTag": "#8Y8CCJGRU",
+            "defenderTag": "#GJ2CUVV8Y",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 27,
+            "duration": 135
+          },
+          {
+            "attackerTag": "#8Y8CCJGRU",
+            "defenderTag": "#89VGPR88U",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 28,
+            "duration": 112
+          }
+        ],
         "opponentAttacks": 1,
         "bestOpponentAttack": {
           "attackerTag": "#GJ2CUVV8Y",
@@ -462,6 +548,24 @@
         "name": "cobra",
         "townhallLevel": 16,
         "mapPosition": 9,
+        "attacks": [
+          {
+            "attackerTag": "#LG90RQLYJ",
+            "defenderTag": "#2JYC9C2GC",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 25,
+            "duration": 65
+          },
+          {
+            "attackerTag": "#LG90RQLYJ",
+            "defenderTag": "#9V0JVRCJ",
+            "stars": 1,
+            "destructionPercentage": 58,
+            "order": 33,
+            "duration": 64
+          }
+        ],
         "opponentAttacks": 3,
         "bestOpponentAttack": {
           "attackerTag": "#LCY88UJYU",
