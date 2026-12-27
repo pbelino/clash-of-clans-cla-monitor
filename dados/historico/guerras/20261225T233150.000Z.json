@@ -1,5 +1,5 @@
 {
-  "state": "inWar",
+  "state": "warEnded",
   "teamSize": 10,
   "attacksPerMember": 2,
   "battleModifier": "none",
@@ -247,14 +247,14 @@
             "duration": 128
           }
         ],
-        "opponentAttacks": 2,
+        "opponentAttacks": 3,
         "bestOpponentAttack": {
-          "attackerTag": "#LU89PVG9C",
+          "attackerTag": "#R9RLQGRQ",
           "defenderTag": "#9V0JVRCJ",
-          "stars": 2,
-          "destructionPercentage": 94,
-          "order": 31,
-          "duration": 180
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 34,
+          "duration": 123
         }
       },
       {
@@ -334,9 +334,9 @@
       "medium": "https://api-assets.clashofclans.com/badges/200/-oqOIY73JWAhHJpwnh_R_OOmxSJ0o54MkHsiH7C6IE8.png"
     },
     "clanLevel": 15,
-    "attacks": 16,
-    "stars": 28,
-    "destructionPercentage": 99.1,
+    "attacks": 17,
+    "stars": 29,
+    "destructionPercentage": 99.7,
     "members": [
       {
         "tag": "#RGQR9GJ2",
@@ -531,6 +531,14 @@
             "destructionPercentage": 97,
             "order": 17,
             "duration": 180
+          },
+          {
+            "attackerTag": "#R9RLQGRQ",
+            "defenderTag": "#9V0JVRCJ",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 34,
+            "duration": 123
           }
         ],
         "opponentAttacks": 1,
