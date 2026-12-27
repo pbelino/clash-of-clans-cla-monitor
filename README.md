@@ -3,7 +3,7 @@
 Acompanha um clã pela [API oficial da Supercell](https://developer.clashofclans.com) e mostra
 quem está devendo ataque na guerra, na Liga, no Raide, doações e possível inatividade em:
 
-- **[Painel](https://pbelino.github.io/clash-of-clans-cla-monitor/)** (GitHub Pages), com botão para enviar no WhatsApp
+- **[Painel](https://pbelino.github.io/clash-of-clans-cla-monitor/)** (GitHub Pages), com botão para enviar no WhatsApp o resumo geral ou cada bloco separado
 - [`WHATSAPP.txt`](WHATSAPP.txt): a mesma mensagem, para copiar e colar no grupo
 - [`RELATORIO.md`](RELATORIO.md): versão com tabelas
 
@@ -23,7 +23,6 @@ quem está devendo ataque na guerra, na Liga, no Raide, doações e possível in
    Depois ele roda sozinho de hora em hora e salva tudo no próprio repositório.
 5. Painel: **Settings → Pages → Build and deployment → Source: Deploy from a branch**,
    branch `main`, pasta `/docs`. No plano gratuito o repositório precisa ser público.
-   Ajuste `url_painel` no `config.json` se o endereço for outro.
 
 ## Rodando no seu PC
 
@@ -42,7 +41,8 @@ Comandos: `coletar` (só API), `relatorio` (só gera as saídas com os dados sal
 | `clan_tag` | Tag do clã (pode ser sobrescrita pela variável `CLAN_TAG`) |
 | `fuso_horario_utc` | Fuso para exibir horários (Brasília = `-3`) |
 | `nome_chave` | Nome das chaves que o script cria no portal |
-| `url_painel` | Link do painel, colocado no fim da mensagem do WhatsApp |
+| `url_atualizar` | Link do botão "Atualizar dados agora" (página do workflow) |
+| `regras.jogos_meta_pontos` | Meta de pontos nos Jogos do Clã |
 | `regras.guerra_prazo_primeiro_ataque_horas` | Prazo para o 1º ataque na guerra |
 | `regras.doacao_alerta_recebeu_acima` / `doacao_alerta_doou_abaixo` | Quando alertar quem só recebe |
 | `regras.dias_inatividade` | Dias sem mudança para marcar como possível inativo |
@@ -54,9 +54,22 @@ Comandos: `coletar` (só API), `relatorio` (só gera as saídas com os dados sal
 
 O registro de guerra do clã precisa estar **público** (configurações do clã no jogo).
 
+## Jogos do Clã (manual)
+
+A API não informa os pontos. Durante os jogos, edite [`manual/jogos_do_cla.json`](manual/jogos_do_cla.json)
+pelo próprio GitHub (ícone de lápis) com os pontos da tela **Jogos do Clã → Clã**. Quem não estiver
+na lista conta como 0. Ao final, mude `"encerrado"` para `true` (ou deixe a data `fim` passar):
+só então quem ficou abaixo de `regras.jogos_meta_pontos` leva falta.
+
+## Atualizar na hora
+
+O painel tem o link **🔄 Atualizar dados agora**, que abre a página do workflow: clique em
+**Run workflow**. Só funciona para quem administra o repositório. O agendamento de hora em hora
+do GitHub não é pontual e às vezes atrasa algumas horas.
+
 ## Limitações da API
 
-- Não informa **pontos dos Jogos do Clã** nem **último login** (inatividade é estimada).
+- Não informa **pontos dos Jogos do Clã** (ver acima) nem **último login** (inatividade é estimada).
 - Não informa a **hora** de cada ataque: o prazo de 12h é checado a cada coleta.
 - É só leitura: não envia mensagens nem altera nada no jogo.
 

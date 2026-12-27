@@ -5,8 +5,8 @@ Gera docs/index.html: um painel de uma página só, para o GitHub Pages.
 - Pensado primeiro para celular.
 - Ordem: destaques do mês -> situação de cada membro -> guerra/Liga/Raide
   -> sugestões para a liderança.
-- Botões para copiar a mensagem do WhatsApp ou abrir o WhatsApp já com
-  o texto pronto para escolher o grupo.
+- Botões para copiar o resumo geral ou abrir o WhatsApp já com o texto
+  pronto; cada bloco também tem o seu botão "Enviar" com só aquele assunto.
 
 Todo texto vindo da API (nomes de membros, clãs) passa por html.escape,
 porque nomes de jogadores podem ter qualquer caractere.
@@ -58,6 +58,9 @@ li.x .m{color:var(--verm)}li.w .m{color:var(--lar)}li.g .m{color:var(--ouro);fon
 .membro{border-top:1px solid var(--line);padding:9px 0}
 .membro .topo{display:flex;justify-content:space-between;gap:10px;font-weight:600}
 .membro .faltas{color:var(--sub);font-size:13px;margin-top:2px}
+.dir{display:flex;gap:6px;align-items:center}
+.wa-mini{font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px;background:#25d366;color:#08210f;text-decoration:none;white-space:nowrap}
+h3.grupo{display:flex;justify-content:space-between;align-items:center}
 details{margin-top:10px}summary{cursor:pointer;color:var(--sub);font-size:14px}
 footer{color:var(--sub);font-size:12px;text-align:center;margin-top:18px}
 """
@@ -95,9 +98,22 @@ def _barra(feito: int, total: int) -> str:
     return f'<div class="barra"><i style="width:{pct}%"></i></div>'
 
 
-def _secao(titulo: str, etiqueta: str, classe: str, corpo: str) -> str:
+def _link_wa(texto: str) -> str:
+    return "https://wa.me/?text=" + quote(texto)
+
+
+def _botao_wa(texto: str | None) -> str:
+    """Botãozinho verde "Enviar" que abre o WhatsApp com a mensagem daquele bloco."""
+    if not texto:
+        return ""
+    return (f'<a class="wa-mini" href="{_e(_link_wa(texto))}" target="_blank" rel="noopener" '
+            f'title="Enviar este bloco no WhatsApp">Enviar ↗</a>')
+
+
+def _secao(titulo: str, etiqueta: str, classe: str, corpo: str, wa: str | None = None) -> str:
     tag = f'<span class="tag {classe}">{_e(etiqueta)}</span>' if etiqueta else ""
-    return f'<section><h2>{_e(titulo)} {tag}</h2>{corpo}</section>'
+    return (f'<section><h2><span>{_e(titulo)}</span><span class="dir">{tag}{_botao_wa(wa)}</span></h2>'
+            f'{corpo}</section>')
 
 
 def _pendencias_guerra(pendencias: list[dict]) -> list[tuple[str, str, str]]:
@@ -113,7 +129,7 @@ def _milhar(n: int) -> str:
 # Blocos
 # ---------------------------------------------------------------------------
 
-def _bloco_destaques(a: dict) -> str:
+def _bloco_destaques(a: dict, wa: dict) -> str:
     d = a["destaques"]
     cards = [
         _secao("⭐ Mais estrelas", "guerra", "",
@@ -125,6 +141,9 @@ def _bloco_destaques(a: dict) -> str:
         _secao("🏰 Maior saque", "raide", "",
                _lista([(r["nome"], _milhar(r["saque"]), "g") for r in d["saque_raide"]], "Sem dados de Raide")),
     ]
+    if d["jogos"]:
+        cards.append(_secao("🎯 Jogos do clã", "", "",
+                            _lista([(m["nome"], _milhar(m["pontos"]), "g") for m in d["jogos"]])))
     if a["liga"]:
         cards.append(_secao("🏅 Medalhas bônus", "sugestão", "vivo",
                             _lista([(f["nome"], f"{f['estrelas_liga']} ⭐", "g") for f in d["liga_bonus"]],
@@ -137,11 +156,11 @@ def _bloco_destaques(a: dict) -> str:
         corpo_fieis += ("<details><summary>Ver nomes</summary>"
                         + _lista([(f["nome"], "", "g") for f in fieis]) + "</details>")
     cards.append(_secao("💎 Fiéis", "", "ok", corpo_fieis))
-    return (f'<h3 class="grupo">Destaques de {_e(a["temporada"]["mes"])}</h3>'
+    return (f'<h3 class="grupo"><span>Destaques de {_e(a["temporada"]["mes"])}</span>{_botao_wa(wa.get("destaques"))}</h3>'
             f'<div class="grade">{"".join(cards)}</div>')
 
 
-def _bloco_situacao(a: dict) -> str:
+def _bloco_situacao(a: dict, wa: dict) -> str:
     sit = a["situacao"]
     pen = a["regras"]["penalidades"]
     cont = {s: sum(1 for f in sit if f["status"] == s) for s in STATUS}
@@ -169,10 +188,10 @@ def _bloco_situacao(a: dict) -> str:
     if not a["inatividade"]["suficiente"]:
         regra += f' Inatividade passa a contar após {a["inatividade"]["dias"]} dias de histórico.'
     corpo += f'<p class="nota">{_e(regra)}</p>'
-    return '<h3 class="grupo">Situação dos membros</h3>' + _secao("Faltas do mês", a["temporada"]["mes"], "", corpo)
+    return '<h3 class="grupo">Situação dos membros</h3>' + _secao("Faltas do mês", a["temporada"]["mes"], "", corpo, wa.get("situacao"))
 
 
-def _bloco_eventos(a: dict) -> str:
+def _bloco_eventos(a: dict, wa: dict) -> str:
     fuso = a["fuso"]
     blocos = []
 
@@ -184,7 +203,7 @@ def _bloco_eventos(a: dict) -> str:
                  + _barra(g["ataques_feitos"], g["ataques_total"]))
         corpo += (_lista(_pendencias_guerra(g["pendencias"])) if g["estado"] == "inWar"
                   else '<p class="nota">Preparação: encham o castelo de guerra.</p>')
-        blocos.append(_secao("Guerra", g["estado_txt"], "vivo", corpo))
+        blocos.append(_secao("Guerra", g["estado_txt"], "vivo", corpo, wa.get("guerra")))
 
     u = a["ultima_guerra"]
     if u:
@@ -192,19 +211,21 @@ def _bloco_eventos(a: dict) -> str:
                  f'<small>contra {_e(u["adversario"])} · {fmt_data(u["fim"], fuso, "%d/%m")}</small></div>'
                  + _lista(_pendencias_guerra(u["pendencias"])))
         classe = {"vitoria": "ok", "derrota": "ruim", "empate": ""}[u["resultado"]]
-        blocos.append(_secao("Última guerra", RESULTADO_TXT[u["resultado"]], classe, corpo))
+        # O bloco "guerra" do WhatsApp fala da última guerra só quando não há guerra ativa
+        blocos.append(_secao("Última guerra", RESULTADO_TXT[u["resultado"]], classe, corpo,
+                             None if g["ativa"] else wa.get("guerra")))
 
     liga = a["liga"]
     if liga:
         itens = [(m["nome"], f"{m['faltas']} falta(s) · {m['estrelas']} ⭐", "x") for m in liga["membros"] if m["faltas"]]
-        blocos.append(_secao(f"Liga {liga['temporada']}", liga["estado"], "vivo", _lista(itens)))
+        blocos.append(_secao(f"Liga {liga['temporada']}", liga["estado"], "vivo", _lista(itens), wa.get("liga")))
 
     r = a["raide_atual"]
     if r:
         corpo = (f'<div class="sub">{r["participantes"]} de {r["total_membros"]} já atacaram · '
                  f'{_milhar(r["saque"])} de ouro · até {fmt_data(r["fim"], fuso)}</div>'
                  + _barra(r["participantes"], r["total_membros"]))
-        blocos.append(_secao("Raide", "Em andamento", "vivo", corpo))
+        blocos.append(_secao("Raide", "Em andamento", "vivo", corpo, wa.get("raide")))
 
     r = a["raide_encerrado"]
     if r:
@@ -212,10 +233,24 @@ def _bloco_eventos(a: dict) -> str:
         itens += [(i["nome"], f"{i['feitos']}/{i['limite']} ataques", "w") for i in r["incompletos"]]
         corpo = (f'<div class="sub">{fmt_data(r["inicio"], fuso, "%d/%m")} a {fmt_data(r["fim"], fuso, "%d/%m")} · '
                  f'{r["participantes"]} participantes · {_milhar(r["saque"])} de ouro</div>' + _lista(itens))
-        blocos.append(_secao("Último raide", "Encerrado", "", corpo))
+        blocos.append(_secao("Último raide", "Encerrado", "", corpo, None if a["raide_atual"] else wa.get("raide")))
 
-    blocos.append(_secao("Jogos do clã", "Manual", "",
-                         '<p class="nota">A API oficial não informa os pontos. Confiram no jogo.</p>'))
+    j = a["jogos"]
+    if j:
+        n = len(j["membros"])
+        corpo = (f'<div class="sub">{j["bateram_meta"]} de {n} bateram a meta de {_milhar(j["meta"])} pts'
+                 + (f' · total do clã {_milhar(j["total"])}' if j["total"] else "")
+                 + (f' · termina {fmt_data(j["fim"], fuso)}' if not j["encerrado"] else "") + "</div>"
+                 + _barra(j["bateram_meta"], n)
+                 + _lista([(m["nome"], f'{_milhar(m["pontos"])} pts', "x" if m["pontos"] == 0 else "w")
+                           for m in j["abaixo_meta"]], "✓ Todos bateram a meta")
+                 + f'<p class="nota">Pontos lançados à mão (a API não informa), atualizados em '
+                 f'{fmt_data(j["atualizado_em"], fuso)}.</p>')
+        blocos.append(_secao("Jogos do clã", "Encerrado" if j["encerrado"] else "Em andamento",
+                             "" if j["encerrado"] else "vivo", corpo, wa.get("jogos")))
+    else:
+        blocos.append(_secao("Jogos do clã", "Manual", "",
+                             '<p class="nota">A API oficial não informa os pontos. Confiram no jogo.</p>'))
     return '<h3 class="grupo">Guerra, Liga e Raide</h3>' + "".join(blocos)
 
 
@@ -242,14 +277,27 @@ def _bloco_lideranca(a: dict) -> str:
     return '<h3 class="grupo">Para a liderança</h3>' + "".join(blocos)
 
 
+def _botao_atualizar(a: dict) -> str:
+    """
+    Uma página estática não consegue disparar o GitHub Actions sozinha (precisaria
+    de um token, que ficaria exposto). O botão leva à página do workflow, onde
+    quem administra o repositório clica em "Run workflow".
+    """
+    if not a.get("url_atualizar"):
+        return ""
+    return (f'<p class="nota" style="text-align:center;margin:-8px 0 14px">'
+            f'<a href="{_e(a["url_atualizar"])}" target="_blank" rel="noopener" style="color:var(--azul)">'
+            f'🔄 Atualizar dados agora</a> (só administradores do repositório)</p>')
+
+
 # ---------------------------------------------------------------------------
 # Página
 # ---------------------------------------------------------------------------
 
-def gerar_html(a: dict, texto_whatsapp: str) -> str:
+def gerar_html(a: dict, texto_whatsapp: str, blocos_whatsapp: dict[str, str]) -> str:
     fuso, c = a["fuso"], a["cla"]
     escudo = f'<img src="{_e(c["escudo"])}" alt="" onerror="this.remove()">' if c["escudo"] else ""
-    link_wa = "https://wa.me/?text=" + quote(texto_whatsapp)
+    link_wa = _link_wa(texto_whatsapp)
     # JSON dentro de <script> precisa escapar "</" para não fechar a tag
     texto_json = json.dumps(texto_whatsapp, ensure_ascii=False).replace("</", "<\\/")
 
@@ -260,17 +308,18 @@ def gerar_html(a: dict, texto_whatsapp: str) -> str:
 <title>{_e(c['nome'])} · Painel do clã</title>
 <style>{CSS}</style></head><body><main>
 <header>{escudo}<div><h1>{_e(c['nome'])}</h1>
-<div class="sub">{_e(c['tag'])} · nível {c['nivel']} · atualizado {fmt_data(a['agora'], fuso)}</div></div></header>
+<div class="sub">{_e(c['tag'])} · nível {c['nivel']} · dados de {fmt_data(a['coletado_em'], fuso)}</div></div></header>
 <div class="kpis">
 <div class="kpi"><b>{c['membros']}/50</b><span>membros</span></div>
 <div class="kpi"><b>{_e(c['liga_guerra'])}</b><span>liga de guerra</span></div>
 <div class="kpi"><b>{c['sequencia']}</b><span>vitórias seguidas</span></div>
 </div>
-<div class="acoes"><a class="btn wa" href="{_e(link_wa)}" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+<div class="acoes"><a class="btn wa" href="{_e(link_wa)}" target="_blank" rel="noopener">Enviar resumo geral</a>
 <button class="btn cp" id="copiar">Copiar mensagem</button></div>
-{_bloco_destaques(a)}
-{_bloco_situacao(a)}
-{_bloco_eventos(a)}
+{_botao_atualizar(a)}
+{_bloco_destaques(a, blocos_whatsapp)}
+{_bloco_situacao(a, blocos_whatsapp)}
+{_bloco_eventos(a, blocos_whatsapp)}
 {_bloco_lideranca(a)}
 <footer>Dados da API oficial do Clash of Clans · atualiza de hora em hora</footer>
 </main>

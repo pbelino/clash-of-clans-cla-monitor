@@ -22,6 +22,8 @@ saídas apontando quem descumpriu as regras do clã:
 - **Credenciais nunca no repositório.** Só via variáveis de ambiente / `.env` (ignorado)
   / Secrets do GitHub. Nunca imprima chave, e-mail ou senha em logs.
 - **Não edite à mão** `dados/`, `RELATORIO.md`, `WHATSAPP.txt` nem `docs/`: são gerados pela automação.
+  O que a API não fornece fica em `manual/` e **é** editado à mão (ex.: `manual/jogos_do_cla.json`,
+  preenchido a partir da tela do jogo; casar os nomes com as tags de `dados/atual/cla.json`).
 - Código e comentários em **português**, bem comentados (o dono está aprendendo Python
   e vem de C#/.NET).
 
@@ -36,6 +38,7 @@ saídas apontando quem descumpriu as regras do clã:
 | `cocmon/analise.py` | Lê `dados/` (offline) e aplica as regras; devolve um dict usado por todas as saídas |
 | `cocmon/relatorio.py` | Gera `RELATORIO.md` e `WHATSAPP.txt` a partir do dict da análise |
 | `cocmon/painel.py` | Gera `docs/index.html` (HTML/CSS/JS num arquivo, sem bibliotecas) |
+| `manual/` | Dados digitados à mão (pontos dos Jogos do Clã) |
 | `.github/workflows/monitor.yml` | Roda de hora em hora e comita os dados |
 
 ## Autenticação
@@ -57,7 +60,7 @@ saídas apontando quem descumpriu as regras do clã:
 | Raide: participar e usar todos os ataques | Sim, cobrado no último encerrado (*) | `_raides` |
 | Doações | Sim (por temporada) | `_doacoes` |
 | Inatividade | Aproximado (sem mudança em troféus/doações; a API não dá último login) | `_inatividade` |
-| Pontos dos Jogos do Clã | **Não** (a API não expõe) | — |
+| Pontos dos Jogos do Clã | Manual: `manual/jogos_do_cla.json` (a API não expõe) | `_jogos` |
 | 2º ataque conforme direcionamento | **Não** (direcionamento é combinado no chat) | — |
 | Rushado | Ainda não (dá para fazer com `/players/{tag}`: heróis × CV) | — |
 

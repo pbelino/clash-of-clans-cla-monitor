@@ -1,0 +1,161 @@
+{
+  "_como_usar": "Preencha a partir da tela Jogos do Clã > Clã. Membros do clã que não estiverem na lista contam como 0. Ao terminar os jogos, mude 'encerrado' para true.",
+  "nome": "Jogos do Clã de dezembro/2026",
+  "fim": "2026-12-28T08:00:00Z",
+  "encerrado": false,
+  "pontos_maximos_por_membro": 10000,
+  "total_do_cla": 127150,
+  "atualizado_em": "2026-12-27T22:48:00Z",
+  "pontos": [
+    {
+      "tag": "#GJ2CUVV8Y",
+      "nome": "rodrigues25",
+      "pontos": 10000
+    },
+    {
+      "tag": "#G2VUR8Y02",
+      "nome": "Marcos",
+      "pontos": 10000
+    },
+    {
+      "tag": "#L82Q9Q9G9",
+      "nome": "THE FURIOS",
+      "pontos": 10000
+    },
+    {
+      "tag": "#89VGPR88U",
+      "nome": "Sr.Smith",
+      "pontos": 10000
+    },
+    {
+      "tag": "#R9L9JRUY9",
+      "nome": "Wallace Lima",
+      "pontos": 10000
+    },
+    {
+      "tag": "#L82LPLG20",
+      "nome": "Leo e teca ⚔️",
+      "pontos": 10000
+    },
+    {
+      "tag": "#2J9GJ980Y",
+      "nome": "Rony",
+      "pontos": 10000
+    },
+    {
+      "tag": "#9V0JVRCJ",
+      "nome": "Belinoide",
+      "pontos": 6000
+    },
+    {
+      "tag": "#LCY88UJYU",
+      "nome": "Kaus",
+      "pontos": 5400
+    },
+    {
+      "tag": "#R2JUYLCVQ",
+      "nome": "pimentinha",
+      "pontos": 4450
+    },
+    {
+      "tag": "#GG8CCRUUG",
+      "nome": "Leobr",
+      "pontos": 4250
+    },
+    {
+      "tag": "#GQGUP9UGG",
+      "nome": "Ed1984",
+      "pontos": 4200
+    },
+    {
+      "tag": "#GJGCL08RJ",
+      "nome": "Ganhabread",
+      "pontos": 4000
+    },
+    {
+      "tag": "#R9J2GUYQC",
+      "nome": "OGEID",
+      "pontos": 4000
+    },
+    {
+      "tag": "#YGJRPCURU",
+      "nome": "Caraxes",
+      "pontos": 3100
+    },
+    {
+      "tag": "#PRJQYJRY",
+      "nome": "Flávio Cactos",
+      "pontos": 2700
+    },
+    {
+      "tag": "#8VG228V8",
+      "nome": "NARDO",
+      "pontos": 2700
+    },
+    {
+      "tag": "#G80ULGCYG",
+      "nome": "Sóquesei!",
+      "pontos": 2400
+    },
+    {
+      "tag": "#LU02LJL99",
+      "nome": "777J0KER",
+      "pontos": 2300
+    },
+    {
+      "tag": "#PJPP9UQGQ",
+      "nome": "Dupla DoBarulho",
+      "pontos": 1250
+    },
+    {
+      "tag": "#QJJV2YGRQ",
+      "nome": "BAGULA",
+      "pontos": 1250
+    },
+    {
+      "tag": "#PGUCJC02V",
+      "nome": "victor",
+      "pontos": 1100
+    },
+    {
+      "tag": "#G9Y9U22VP",
+      "nome": "LES69",
+      "pontos": 1050
+    },
+    {
+      "tag": "#L90YYRU90",
+      "nome": "Flø$t@67",
+      "pontos": 750
+    },
+    {
+      "tag": null,
+      "nome": "jusbins",
+      "pontos": 600
+    },
+    {
+      "tag": "#2CCVJVGQ",
+      "nome": "PrEtInHO",
+      "pontos": 450
+    },
+    {
+      "tag": "#2JYC9C2GC",
+      "nome": "MAGIOLO",
+      "pontos": 350
+    },
+    {
+      "tag": "#QJVCVUUVR",
+      "nome": "GOOD OF WAR",
+      "pontos": 150
+    },
+    {
+      "tag": "#Q9U2RCP8Y",
+      "nome": "FX MARCÃO",
+      "pontos": 150
+    },
+    {
+      "tag": "#Q8GQ9QUVY",
+      "nome": "VWB",
+      "pontos": 0
+    }
+  ]
+}

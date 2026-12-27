@@ -51,6 +51,7 @@ def gerar_markdown(a: dict) -> str:
         ["3 estrelas acima da posição", ", ".join(f"{f['nome']} ({f['tres_acima']}x)" for f in d["tres_acima"]) or "-"],
         ["Maiores doadores", ", ".join(f"{f['nome']} ({f['doou']})" for f in d["doadores"]) or "-"],
         ["Maior saque no Raide", ", ".join(f"{r['nome']} ({r['saque']})" for r in d["saque_raide"]) or "-"],
+        ["Mais pontos nos Jogos do Clã", ", ".join(f"{m['nome']} ({m['pontos']})" for m in d["jogos"]) or "-"],
         ["Fiéis (em dia e participaram)", ", ".join(f["nome"] for f in d["fieis"]) or "-"],
     ] + ([["Medalhas bônus da Liga (sugestão)",
            ", ".join(f"{f['nome']} ({f['estrelas_liga']})" for f in d["liga_bonus"]) or "-"]] if a["liga"] else []))
@@ -131,8 +132,16 @@ def gerar_markdown(a: dict) -> str:
         texto += f"_Histórico insuficiente (primeiro registro: {i['primeiro']})._\n"
     partes.append(texto)
 
-    partes.append("## Jogos do clã\n\n_A API oficial não informa pontos dos Jogos do Clã: "
-                  "essa cobrança continua manual._\n")
+    j = a["jogos"]
+    texto = "## Jogos do clã\n\n"
+    if j:
+        texto += (f"{j['nome']} · {'encerrado' if j['encerrado'] else 'termina ' + fmt_data(j['fim'], fuso)} · "
+                  f"total do clã {j['total'] or '-'} · {j['bateram_meta']} bateram a meta de {j['meta']} · "
+                  f"pontos atualizados à mão em {fmt_data(j['atualizado_em'], fuso)}\n\n")
+        texto += _tabela(["Membro", "Pontos"], [[m["nome"], m["pontos"]] for m in j["abaixo_meta"]])
+    else:
+        texto += "_Sem pontos lançados. A API não informa: preencha manual/jogos_do_cla.json._\n"
+    partes.append(texto)
 
     l = a["lideranca"]
     p = l["promocao"]
@@ -157,17 +166,11 @@ def _nomes(lista: list[str]) -> str:
     return ", ".join(lista)
 
 
-def gerar_whatsapp(a: dict, url_painel: str | None = None) -> str:
-    """
-    Texto curto para o grupo. Regras do WhatsApp: *negrito*, _itálico_,
-    sem tabelas. Seções sem pendência são omitidas para não poluir.
-    """
-    fuso, c = a["fuso"], a["cla"]
-    linhas = [f"🛡️ *{c['nome'].upper()}* — resumo de {fmt_data(a['agora'], fuso, '%d/%m %H:%M')}", ""]
-
-    g = a["guerra_atual"]
+def _bloco_guerra(a: dict) -> list[str]:
+    fuso, g, u = a["fuso"], a["guerra_atual"], a["ultima_guerra"]
+    linhas = []
     if g["ativa"] and g["estado"] == "preparation":
-        linhas += [f"⚔️ *GUERRA* contra {g['adversario']}", "Preparação: encham o castelo de guerra!", ""]
+        linhas += [f"⚔️ *GUERRA* contra {g['adversario']}", "Preparação: encham o castelo de guerra!"]
     elif g["ativa"]:
         linhas.append(f"⚔️ *GUERRA* contra {g['adversario']} — {g['estrelas_nos']} x {g['estrelas_eles']} ⭐")
         linhas.append(f"Termina {fmt_data(g['fim'], fuso)} · ataques {g['ataques_feitos']}/{g['ataques_total']}")
@@ -180,10 +183,7 @@ def gerar_whatsapp(a: dict, url_painel: str | None = None) -> str:
             linhas.append(f"⚠️ *Falta 1 ataque:* {_nomes(falta)}")
         if espelho:
             linhas.append(f"🎯 *1º fora do espelho:* {_nomes(espelho)}")
-        linhas.append("")
-
-    u = a["ultima_guerra"]
-    if u and not g["ativa"]:
+    elif u:
         emoji = {"vitoria": "🏆", "derrota": "💀", "empate": "🤝"}[u["resultado"]]
         linhas.append(f"{emoji} *ÚLTIMA GUERRA:* {RESULTADO_TXT[u['resultado']]} contra {u['adversario']} "
                       f"— {u['estrelas_nos']} x {u['estrelas_eles']} ⭐")
@@ -196,64 +196,121 @@ def gerar_whatsapp(a: dict, url_painel: str | None = None) -> str:
             linhas.append(f"⚠️ *Só 1 ataque:* {_nomes(falta)}")
         if espelho:
             linhas.append(f"🎯 *1º fora do espelho:* {_nomes(espelho)}")
-        linhas.append("")
+        if not (sem or falta or espelho):
+            linhas.append("✅ Todo mundo fez seus ataques")
+    return linhas
 
+
+def _bloco_liga(a: dict) -> list[str]:
     liga = a["liga"]
-    if liga:
-        faltosos = [f"{m['nome']} ({m['faltas']})" for m in liga["membros"] if m["faltas"]]
-        linhas.append(f"🏅 *LIGA* {liga['temporada']}")
-        linhas.append(f"❌ *Faltaram ataque:* {_nomes(faltosos)}" if faltosos else "✅ Ninguém faltou até agora")
-        linhas.append("")
+    if not liga:
+        return []
+    faltosos = [f"{m['nome']} ({m['faltas']})" for m in liga["membros"] if m["faltas"]]
+    return [f"🏅 *LIGA* {liga['temporada']}",
+            f"❌ *Faltaram ataque:* {_nomes(faltosos)}" if faltosos else "✅ Ninguém faltou até agora"]
 
+
+def _bloco_raide(a: dict) -> list[str]:
+    fuso, linhas = a["fuso"], []
     r = a["raide_atual"]
     if r:
         linhas += [f"🏰 *RAIDE* em andamento até {fmt_data(r['fim'], fuso, '%d/%m %H:%M')}",
-                   f"{r['participantes']} de {r['total_membros']} já atacaram. Bora usar os 6 ataques!", ""]
+                   f"{r['participantes']} de {r['total_membros']} já atacaram. Bora usar os 6 ataques!"]
     r = a["raide_encerrado"]
     if r and (r["nao_participou"] or r["incompletos"]):
+        if linhas:
+            linhas.append("")
         linhas.append(f"🏰 *ÚLTIMO RAIDE* ({fmt_data(r['inicio'], fuso, '%d/%m')} a {fmt_data(r['fim'], fuso, '%d/%m')})")
         if r["nao_participou"]:
             linhas.append(f"❌ *Não participou:* {_nomes(r['nao_participou'])}")
         if r["incompletos"]:
             linhas.append("⚠️ *Ataques incompletos:* "
                           + _nomes([f"{i['nome']} ({i['feitos']}/{i['limite']})" for i in r["incompletos"]]))
-        linhas.append("")
+    return linhas
 
+
+def _bloco_jogos(a: dict) -> list[str]:
+    fuso, j = a["fuso"], a["jogos"]
+    if not j:
+        return []
+    if not j["encerrado"]:
+        linhas = [f"🎯 *JOGOS DO CLÃ* até {fmt_data(j['fim'], fuso)} — meta {j['meta']} pts",
+                  f"{j['bateram_meta']} de {len(j['membros'])} já bateram a meta"]
+        if j["abaixo_meta"]:
+            linhas.append("⚠️ *Abaixo da meta:* "
+                          + _nomes([f"{m['nome']} ({m['pontos']})" for m in j["abaixo_meta"]]))
+        return linhas
+    linhas = [f"🎯 *JOGOS DO CLÃ* encerrados — {j['bateram_meta']} bateram a meta de {j['meta']}"]
+    if j["abaixo_meta"]:
+        linhas.append(f"❌ *Ficaram abaixo:* {_nomes([m['nome'] for m in j['abaixo_meta']])}")
+    return linhas
+
+
+def _bloco_destaques(a: dict) -> list[str]:
+    d = a["destaques"]
+    linhas = []
+    if d["estrelas_guerra"]:
+        f = d["estrelas_guerra"][0]
+        linhas.append(f"⭐ Mais estrelas: {f['nome']} ({f['estrelas_guerra']})")
+    if d["tres_acima"]:
+        linhas.append("🎯 3 estrelas acima da posição: " + _nomes([f["nome"] for f in d["tres_acima"]]))
+    if d["doadores"]:
+        f = d["doadores"][0]
+        linhas.append(f"🤝 Maior doador: {f['nome']} ({f['doou']})")
+    if d["saque_raide"]:
+        linhas.append(f"🏰 Maior saque no Raide: {d['saque_raide'][0]['nome']}")
+    if d["jogos"]:
+        topo = d["jogos"][0]["pontos"]
+        maximo = [m["nome"] for m in a["jogos"]["membros"] if m["pontos"] == topo]
+        linhas.append(f"🎮 Jogos do Clã ({topo} pts): {_nomes(maximo)}")
+    return [f"🏆 *DESTAQUES DE {a['temporada']['mes'].upper()}*"] + linhas if linhas else []
+
+
+def _bloco_situacao(a: dict) -> list[str]:
+    linhas = []
+    risco = [f["nome"] for f in a["situacao"] if f["status"] == "risco"]
+    atencao = [f["nome"] for f in a["situacao"] if f["status"] == "atencao"]
+    if risco:
+        linhas.append(f"🔴 *{STATUS['risco']['nome']}:* {_nomes(risco)}")
+    if atencao:
+        linhas.append(f"🟡 *{STATUS['atencao']['nome']}:* {_nomes(atencao)}")
     if a["doacoes"]:
-        linhas.append("🤝 *DOAÇÕES:* " + _nomes([f"{d['nome']} (doou {d['doou']}, recebeu {d['recebeu']})" for d in a["doacoes"]]))
-        linhas.append("")
-
+        linhas.append("🤝 *Só recebendo tropas:* "
+                      + _nomes([f"{d['nome']} (doou {d['doou']}, recebeu {d['recebeu']})" for d in a["doacoes"]]))
     i = a["inatividade"]
     if i["suficiente"] and i["membros"]:
         linhas.append(f"💤 *Sem atividade há {i['dias']}+ dias:* {_nomes([m['nome'] for m in i['membros']])}")
-        linhas.append("")
+    if not linhas:
+        return []
+    return [f"📋 *SITUAÇÃO DE {a['temporada']['mes'].upper()}*"] + linhas
 
-    d = a["destaques"]
-    destaques = []
-    if d["estrelas_guerra"]:
-        f = d["estrelas_guerra"][0]
-        destaques.append(f"⭐ Mais estrelas: {f['nome']} ({f['estrelas_guerra']})")
-    if d["doadores"]:
-        f = d["doadores"][0]
-        destaques.append(f"🤝 Maior doador: {f['nome']} ({f['doou']})")
-    if d["saque_raide"]:
-        r = d["saque_raide"][0]
-        destaques.append(f"🏰 Maior saque: {r['nome']}")
-    if destaques:
-        linhas += [f"🏆 *DESTAQUES DE {a['temporada']['mes'].upper()}*"] + destaques + [""]
 
-    # A lista de status pode ficar só no painel (config: whatsapp_mostrar_situacao)
+def gerar_blocos_whatsapp(a: dict) -> dict[str, str]:
+    """
+    Uma mensagem por assunto, cada uma com o cabeçalho do clã, para os
+    botões "Enviar" de cada bloco do painel. Blocos vazios ficam de fora.
+    """
+    cabecalho = f"🛡️ *{a['cla']['nome'].upper()}* — {fmt_data(a['agora'], a['fuso'], '%d/%m %H:%M')}"
+    partes = {
+        "guerra": _bloco_guerra(a), "liga": _bloco_liga(a), "raide": _bloco_raide(a),
+        "jogos": _bloco_jogos(a), "destaques": _bloco_destaques(a), "situacao": _bloco_situacao(a),
+    }
+    return {nome: "\n".join([cabecalho, ""] + linhas) + "\n" for nome, linhas in partes.items() if linhas}
+
+
+def gerar_whatsapp(a: dict) -> str:
+    """
+    Resumo geral para o grupo. Regras do WhatsApp: *negrito*, _itálico_,
+    sem tabelas. Junta os blocos; a situação dos membros só entra se
+    config.json -> regras.whatsapp_mostrar_situacao for true.
+    """
+    linhas = [f"🛡️ *{a['cla']['nome'].upper()}* — resumo de {fmt_data(a['agora'], a['fuso'], '%d/%m %H:%M')}"]
+    blocos = [_bloco_guerra(a), _bloco_liga(a), _bloco_raide(a), _bloco_jogos(a), _bloco_destaques(a)]
     if a["regras"]["whatsapp_mostrar_situacao"]:
-        risco = [f["nome"] for f in a["situacao"] if f["status"] == "risco"]
-        atencao = [f["nome"] for f in a["situacao"] if f["status"] == "atencao"]
-        if risco:
-            linhas.append(f"🔴 *{STATUS['risco']['nome']}:* {_nomes(risco)}")
-        if atencao:
-            linhas.append(f"🟡 *{STATUS['atencao']['nome']}:* {_nomes(atencao)}")
-        if risco or atencao:
-            linhas.append("")
-
-    linhas.append("_Jogos do Clã: confiram os pontos no jogo._")
-    if url_painel:
-        linhas.append(f"📊 Painel completo: {url_painel}")
+        blocos.append(_bloco_situacao(a))
+    for bloco in blocos:
+        if bloco:
+            linhas += [""] + bloco
+    if not a["jogos"]:
+        linhas += ["", "_Jogos do Clã: confiram os pontos no jogo._"]
     return "\n".join(linhas) + "\n"

@@ -23,6 +23,7 @@ REGRAS_PADRAO = {
     "promocao_dias_minimos_no_cla": 30,
     "rushado_percentual_herois": 70,
     "whatsapp_mostrar_situacao": True,
+    "jogos_meta_pontos": 2000,
     # Quanto vale cada tipo de falta e a partir de quantos pontos muda o status.
     "penalidades": {
         "provisorio": True,
@@ -31,7 +32,7 @@ REGRAS_PADRAO = {
         "pesos": {
             "guerra_sem_ataque": 1, "guerra_um_ataque": 1, "fora_espelho": 1,
             "liga_sem_ataque": 1, "raide_ausente": 1, "raide_incompleto": 1,
-            "doacao": 1, "inativo": 1,
+            "doacao": 1, "inativo": 1, "jogos_abaixo_meta": 1,
         },
     },
 }
@@ -46,6 +47,7 @@ FALTAS_TXT = {
     "raide_incompleto": "Raide incompleto",
     "doacao": "só recebe tropas",
     "inativo": "possível inatividade",
+    "jogos_abaixo_meta": "abaixo da meta nos Jogos do Clã",
 }
 
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho",
@@ -303,6 +305,35 @@ def _inatividade(pasta: Path, cla: dict, regras: dict, agora: datetime) -> dict:
     return {"dias": dias, "suficiente": True, "desde": antigos[-1].stem, "membros": parados}
 
 
+def _jogos(pasta_manual: Path, cla: dict, regras: dict, agora: datetime) -> dict | None:
+    """
+    Jogos do Clã. A API não informa os pontos, então eles vêm de um arquivo
+    preenchido à mão: manual/jogos_do_cla.json (a partir da tela do jogo).
+    Membros do clã que não estiverem no arquivo contam como 0 ponto.
+    """
+    dados = ler_json(pasta_manual / "jogos_do_cla.json")
+    if not dados:
+        return None
+    fim = datetime.fromisoformat(dados["fim"].replace("Z", "+00:00"))
+    encerrado = bool(dados.get("encerrado")) or agora >= fim
+    meta = regras["jogos_meta_pontos"]
+
+    por_tag = {p["tag"]: p["pontos"] for p in dados.get("pontos", []) if p.get("tag")}
+    membros = sorted(
+        ({"tag": m["tag"], "nome": m["name"], "pontos": por_tag.get(m["tag"], 0)} for m in cla.get("memberList", [])),
+        key=lambda x: (-x["pontos"], x["nome"].lower()),
+    )
+    return {
+        "nome": dados.get("nome", "Jogos do Clã"), "fim": fim, "encerrado": encerrado, "meta": meta,
+        "maximo": dados.get("pontos_maximos_por_membro"), "total": dados.get("total_do_cla"),
+        "atualizado_em": datetime.fromisoformat(dados["atualizado_em"].replace("Z", "+00:00"))
+        if dados.get("atualizado_em") else None,
+        "membros": membros,
+        "abaixo_meta": [m for m in membros if m["pontos"] < meta],
+        "bateram_meta": sum(1 for m in membros if m["pontos"] >= meta),
+    }
+
+
 # ---------------------------------------------------------------------------
 # Temporada: faltas, situação de cada membro, destaques e liderança
 # ---------------------------------------------------------------------------
@@ -330,7 +361,7 @@ def _guerras_encerradas_desde(pasta: Path, inicio: datetime) -> tuple[list[dict]
 
 
 def _fichas(pasta: Path, cla: dict, tag_cla: str, regras: dict, inicio: datetime,
-            doacoes: list[dict], inatividade: dict) -> dict[str, dict]:
+            doacoes: list[dict], inatividade: dict, jogos: dict | None) -> dict[str, dict]:
     """
     Uma "ficha" por membro atual com tudo da temporada: estrelas, ataques,
     se participou de algo e a lista de faltas. É a base do status
@@ -340,7 +371,7 @@ def _fichas(pasta: Path, cla: dict, tag_cla: str, regras: dict, inicio: datetime
         m["tag"]: {"tag": m["tag"], "nome": m["name"], "cargo": m.get("role"), "cv": m.get("townHallLevel"),
                    "doou": m.get("donations", 0), "estrelas_guerra": 0, "ataques_guerra": 0,
                    "tres_acima": 0, "estrelas_liga": 0, "ataques_liga": 0, "escalado_liga": 0,
-                   "participou": False, "faltas": []}
+                   "pontos_jogos": None, "participou": False, "faltas": []}
         for m in cla.get("memberList", [])
     }
 
@@ -396,6 +427,17 @@ def _fichas(pasta: Path, cla: dict, tag_cla: str, regras: dict, inicio: datetime
                 if p.get("attacks", 0) < p.get("attackLimit", 5) + p.get("bonusAttackLimit", 0):
                     falta(tag, "raide_incompleto", fim)
 
+    # Jogos do Clã (manual): pontos sempre aparecem; a falta só conta depois que acabam
+    if jogos:
+        for m in jogos["membros"]:
+            f = fichas.get(m["tag"])
+            if not f:
+                continue
+            f["pontos_jogos"] = m["pontos"]
+            f["participou"] = f["participou"] or m["pontos"] > 0
+            if jogos["encerrado"] and jogos["fim"] >= inicio and m["pontos"] < jogos["meta"]:
+                falta(m["tag"], "jogos_abaixo_meta", jogos["fim"])
+
     # Alertas que valem "agora" (não por evento)
     for d in doacoes:
         falta(d["tag"], "doacao", None)
@@ -416,7 +458,7 @@ def _top(itens: list[dict], chave: str, n: int) -> list[dict]:
     return [i for i in sorted(itens, key=lambda x: -x[chave]) if i[chave] > 0][:n]
 
 
-def _destaques(fichas: dict, raide_atual: dict | None, pasta: Path, regras: dict) -> dict:
+def _destaques(fichas: dict, raide_atual: dict | None, pasta: Path, regras: dict, jogos: dict | None) -> dict:
     n = regras["destaques_quantidade"]
     lista = list(fichas.values())
 
@@ -438,6 +480,7 @@ def _destaques(fichas: dict, raide_atual: dict | None, pasta: Path, regras: dict
         "tres_acima": _top(lista, "tres_acima", n),
         "doadores": _top(lista, "doou", n),
         "saque_raide": _top(saque, "saque", n),
+        "jogos": _top(jogos["membros"], "pontos", n) if jogos else [],
         "liga_bonus": sorted(elegiveis_liga, key=lambda f: -f["estrelas_liga"]),
         "fieis": sorted([f for f in lista if f["status"] == "em_dia" and f["participou"]],
                         key=lambda f: f["nome"].lower()),
@@ -466,13 +509,15 @@ def _entradas_saidas(pasta: Path, dias: int = 7) -> list[dict]:
     return sorted(eventos, key=lambda e: e["data"], reverse=True)
 
 
-def _possiveis_rushados(pasta: Path, regras: dict) -> list[dict]:
+def _possiveis_rushados(pasta: Path, regras: dict, tags_atuais: set[str]) -> list[dict]:
     """
     Critério provisório e relativo ao próprio clã: soma dos níveis dos
     heróis abaixo de X% da média dos outros membros do mesmo CV.
     (Assim não precisamos manter tabela de nível máximo por CV.)
     """
-    jogadores = ler_json(pasta / "atual" / "jogadores.json", {}).get("jogadores", [])
+    # jogadores.json é atualizado 1x por dia: ignora quem já saiu do clã
+    jogadores = [j for j in ler_json(pasta / "atual" / "jogadores.json", {}).get("jogadores", [])
+                 if j["tag"] in tags_atuais]
     pct = regras["rushado_percentual_herois"]
     soma = {j["tag"]: sum(h["nivel"] for h in j["herois"]) for j in jogadores}
     suspeitos = []
@@ -500,7 +545,7 @@ def _lideranca(pasta: Path, fichas: dict, regras: dict, agora: datetime) -> dict
     return {
         "promocao": {"dias": dias_min, "historico_ok": historico_ok, "primeiro_registro": primeiro_registro,
                      "membros": sorted(promover, key=lambda f: f["nome"].lower())},
-        "rushados": _possiveis_rushados(pasta, regras),
+        "rushados": _possiveis_rushados(pasta, regras, set(fichas)),
         "movimentacao": _entradas_saidas(pasta),
     }
 
@@ -530,7 +575,8 @@ def analisar(cfg) -> dict:
     doacoes = _doacoes(cla, regras)
     inatividade = _inatividade(pasta, cla, regras, agora)
     inicio = _inicio_temporada(agora, fuso)
-    fichas = _fichas(pasta, cla, cfg.clan_tag, regras, inicio, doacoes, inatividade)
+    jogos = _jogos(cfg.pasta_manual, cla, regras, agora)
+    fichas = _fichas(pasta, cla, cfg.clan_tag, regras, inicio, doacoes, inatividade, jogos)
     mes = MESES[inicio.astimezone(timezone(timedelta(hours=fuso))).month - 1]
 
     ordem_status = {"risco": 0, "atencao": 1, "em_dia": 2}
@@ -539,7 +585,9 @@ def analisar(cfg) -> dict:
     return {
         "temporada": {"inicio": inicio, "mes": mes},
         "situacao": situacao,
-        "destaques": _destaques(fichas, raide_atual, pasta, regras),
+        "destaques": _destaques(fichas, raide_atual, pasta, regras, jogos),
+        "jogos": jogos,
+        "url_atualizar": cfg.url_atualizar,
         "lideranca": _lideranca(pasta, fichas, regras, agora),
         "agora": agora,
         "coletado_em": datetime.fromisoformat(cla["_coletado_em"]),

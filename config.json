@@ -2,7 +2,7 @@
   "clan_tag": "#2C829YRCP",
   "fuso_horario_utc": -3,
   "nome_chave": "cla-monitor",
-  "url_painel": "https://pbelino.github.io/clash-of-clans-cla-monitor/",
+  "url_atualizar": "https://github.com/pbelino/clash-of-clans-cla-monitor/actions/workflows/monitor.yml",
   "regras": {
     "guerra_prazo_primeiro_ataque_horas": 12,
     "doacao_alerta_recebeu_acima": 500,
@@ -23,9 +23,11 @@
         "guerra_um_ataque": 1,
         "raide_incompleto": 0,
         "fora_espelho": 0,
-        "doacao": 0
+        "doacao": 0,
+        "jogos_abaixo_meta": 1
       }
     },
-    "whatsapp_mostrar_situacao": false
+    "whatsapp_mostrar_situacao": false,
+    "jogos_meta_pontos": 2000
   }
 }
