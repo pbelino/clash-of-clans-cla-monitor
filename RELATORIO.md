@@ -1,10 +1,10 @@
 # Relatório do clã
 
-_Atualizado em 26/12 17:56 (UTC-3)_
+_Atualizado em 26/12 21:53 (UTC-3)_
 
 ## Seinão? (#2C829YRCP)
 
-- Nível 13 · 45/50 membros
+- Nível 13 · 44/50 membros
 - Liga de guerra: Cristal II · Liga da capital: Cristal I
 - Guerras: 73 vitórias, sequência atual 0
 
@@ -14,7 +14,7 @@ _Atualizado em 26/12 17:56 (UTC-3)_
 |---|---|
 | Mais estrelas na guerra | Ed1984 (6), PrEtInHO (6), Flávio Cactos (6) |
 | 3 estrelas acima da posição | PrEtInHO (1x) |
-| Maiores doadores | Belinoide (2733), Sóquesei! (2531), Ed1984 (1112) |
+| Maiores doadores | Belinoide (2733), Sóquesei! (2531), Ed1984 (1170) |
 | Maior saque no Raide | Leo e teca ⚔️ (25172), 777J0KER (24315), 6657ty56 (23146) |
 | Fiéis (em dia e participaram) | 777J0KER, Belinoide, Caraxes, Ed1984, Flávio Cactos, Kaus, PrEtInHO, rodrigues25 |
 
@@ -27,13 +27,22 @@ Atenção a partir de 2 pt · conversar a partir de 5 pt
 | 🟡 Atenção | BILLY | 2 | guerra sem ataque |
 | 🟡 Atenção | Sóquesei! | 2 | guerra sem ataque |
 
-43 membro(s) em dia.
+42 membro(s) em dia.
 
-## Guerra atual — Dia de preparação
+## Guerra atual — Dia de batalha
 
-Contra **FIGLI DI ARES** · 0 x 0 estrelas · ataques 0/20 · termina 27/12 19:31
+Contra **FIGLI DI ARES** · 8 x 3 estrelas · ataques 4/20 · termina 27/12 19:31
 
-_Preparação: confira o castelo de guerra._
+| # | Membro | Ataques | Pendência |
+|---|---|---|---|
+| 1 | Ed1984 | 0/2 | ainda não atacou |
+| 2 | Belinoide | 0/2 | ainda não atacou |
+| 4 | PrEtInHO | 0/2 | ainda não atacou |
+| 5 | Marcos | 0/2 | ainda não atacou |
+| 6 | Sr.Smith | 0/2 | ainda não atacou |
+| 7 | Flávio Cactos | 0/2 | ainda não atacou |
+| 8 | Kaus | 0/2 | ainda não atacou |
+| 9 | MAGIOLO | 0/2 | ainda não atacou |
 
 ## Última guerra encerrada
 
@@ -51,7 +60,7 @@ _O clã não está numa Liga agora._
 
 ## Capital do clã / Raide
 
-**Em andamento** até 28/12 04:00: 13 de 45 já atacaram · 230.415 de ouro da capital
+**Em andamento** até 28/12 04:00: 14 de 44 já atacaram · 243.717 de ouro da capital
 
 
 ## Doações da temporada
@@ -78,11 +87,12 @@ _Precisa de 30 dias de histórico (desde 2026-12-25)._
 
 | Membro | CV | Soma dos heróis | Média do CV | % |
 |---|---|---|---|---|
-| LES69 | 16 | 149 | 301 | 50 |
-| FX MARCÃO | 16 | 155 | 300 | 52 |
+| Tigre | 11 | 32 | 93 | 34 |
+| LES69 | 16 | 152 | 301 | 51 |
+| FX MARCÃO | 16 | 155 | 301 | 52 |
 | 777J0KER | 15 | 212 | 320 | 66 |
 | Ragnar.07 | 16 | 199 | 298 | 67 |
-| VWB | 17 | 266 | 384 | 69 |
+| VWB | 17 | 267 | 384 | 69 |
 | 6657ty56 | 16 | 208 | 297 | 70 |
 | MAGIOLO | 16 | 207 | 297 | 70 |
 
@@ -90,8 +100,9 @@ _Precisa de 30 dias de histórico (desde 2026-12-25)._
 
 | Data | Membro | Movimento |
 |---|---|---|
-| 2026-12-26 | PEDRO _RT | entrou |
+| 2026-12-27 | joaojed23 | saiu |
 | 2026-12-26 | Tigre | entrou |
 | 2026-12-26 | joaojed23 | entrou |
-| 2026-12-26 | TOMAZZO_RT | entrou |
+| 2026-12-26 | PEDRO _RT | entrou |
 | 2026-12-26 | HelyTKD | entrou |
+| 2026-12-26 | TOMAZZO_RT | entrou |

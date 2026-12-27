@@ -1,5 +1,5 @@
 {
-  "state": "preparation",
+  "state": "inWar",
   "teamSize": 10,
   "attacksPerMember": 2,
   "battleModifier": "none",
@@ -15,15 +15,33 @@
       "medium": "https://api-assets.clashofclans.com/badges/200/5bgx_6g9BSjpL36LA9DSN2XJX7neEQJk0f04MrAh50E.png"
     },
     "clanLevel": 13,
-    "attacks": 0,
-    "stars": 0,
-    "destructionPercentage": 0.0,
+    "attacks": 4,
+    "stars": 8,
+    "destructionPercentage": 35.1,
     "members": [
       {
         "tag": "#GJ2CUVV8Y",
         "name": "rodrigues25",
         "townhallLevel": 17,
         "mapPosition": 3,
+        "attacks": [
+          {
+            "attackerTag": "#GJ2CUVV8Y",
+            "defenderTag": "#8Y8CCJGRU",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 4,
+            "duration": 129
+          },
+          {
+            "attackerTag": "#GJ2CUVV8Y",
+            "defenderTag": "#2PQCYRLRL",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 5,
+            "duration": 115
+          }
+        ],
         "opponentAttacks": 0
       },
       {
@@ -66,7 +84,15 @@
         "name": "Kaus",
         "townhallLevel": 16,
         "mapPosition": 8,
-        "opponentAttacks": 0
+        "opponentAttacks": 1,
+        "bestOpponentAttack": {
+          "attackerTag": "#82JLLU9Y",
+          "defenderTag": "#LCY88UJYU",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 3,
+          "duration": 93
+        }
       },
       {
         "tag": "#9V0JVRCJ",
@@ -87,6 +113,24 @@
         "name": "LES69",
         "townhallLevel": 16,
         "mapPosition": 10,
+        "attacks": [
+          {
+            "attackerTag": "#G9Y9U22VP",
+            "defenderTag": "#2Q2UG0VQ2",
+            "stars": 1,
+            "destructionPercentage": 82,
+            "order": 1,
+            "duration": 87
+          },
+          {
+            "attackerTag": "#G9Y9U22VP",
+            "defenderTag": "#LG90RQLYJ",
+            "stars": 1,
+            "destructionPercentage": 69,
+            "order": 2,
+            "duration": 81
+          }
+        ],
         "opponentAttacks": 0
       }
     ]
@@ -100,9 +144,9 @@
       "medium": "https://api-assets.clashofclans.com/badges/200/-oqOIY73JWAhHJpwnh_R_OOmxSJ0o54MkHsiH7C6IE8.png"
     },
     "clanLevel": 15,
-    "attacks": 0,
-    "stars": 0,
-    "destructionPercentage": 0.0,
+    "attacks": 1,
+    "stars": 3,
+    "destructionPercentage": 10.0,
     "members": [
       {
         "tag": "#RGQR9GJ2",
@@ -123,6 +167,16 @@
         "name": "keeganXCVll",
         "townhallLevel": 16,
         "mapPosition": 8,
+        "attacks": [
+          {
+            "attackerTag": "#82JLLU9Y",
+            "defenderTag": "#LCY88UJYU",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 3,
+            "duration": 93
+          }
+        ],
         "opponentAttacks": 0
       },
       {
@@ -130,7 +184,15 @@
         "name": "Seninjia",
         "townhallLevel": 15,
         "mapPosition": 10,
-        "opponentAttacks": 0
+        "opponentAttacks": 1,
+        "bestOpponentAttack": {
+          "attackerTag": "#G9Y9U22VP",
+          "defenderTag": "#2Q2UG0VQ2",
+          "stars": 1,
+          "destructionPercentage": 82,
+          "order": 1,
+          "duration": 87
+        }
       },
       {
         "tag": "#LUYUYR0JG",
@@ -144,7 +206,15 @@
         "name": "JOKER77",
         "townhallLevel": 17,
         "mapPosition": 3,
-        "opponentAttacks": 0
+        "opponentAttacks": 1,
+        "bestOpponentAttack": {
+          "attackerTag": "#GJ2CUVV8Y",
+          "defenderTag": "#8Y8CCJGRU",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 4,
+          "duration": 129
+        }
       },
       {
         "tag": "#R9RLQGRQ",
@@ -158,7 +228,15 @@
         "name": "cobra",
         "townhallLevel": 16,
         "mapPosition": 9,
-        "opponentAttacks": 0
+        "opponentAttacks": 1,
+        "bestOpponentAttack": {
+          "attackerTag": "#G9Y9U22VP",
+          "defenderTag": "#LG90RQLYJ",
+          "stars": 1,
+          "destructionPercentage": 69,
+          "order": 2,
+          "duration": 81
+        }
       },
       {
         "tag": "#GRYJCY2V2",
@@ -172,7 +250,15 @@
         "name": "Giovanni",
         "townhallLevel": 16,
         "mapPosition": 5,
-        "opponentAttacks": 0
+        "opponentAttacks": 1,
+        "bestOpponentAttack": {
+          "attackerTag": "#GJ2CUVV8Y",
+          "defenderTag": "#2PQCYRLRL",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 5,
+          "duration": 115
+        }
       }
     ]
   }
