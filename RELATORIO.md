@@ -1,10 +1,10 @@
 # Relatório do clã
 
-_Atualizado em 27/12 04:19 (UTC-3)_
+_Atualizado em 27/12 12:23 (UTC-3)_
 
 ## Seinão? (#2C829YRCP)
 
-- Nível 13 · 46/50 membros
+- Nível 13 · 47/50 membros
 - Liga de guerra: Cristal II · Liga da capital: Cristal I
 - Guerras: 73 vitórias, sequência atual 0
 
@@ -14,7 +14,7 @@ _Atualizado em 27/12 04:19 (UTC-3)_
 |---|---|
 | Mais estrelas na guerra | Ed1984 (6), PrEtInHO (6), Flávio Cactos (6) |
 | 3 estrelas acima da posição | PrEtInHO (1x) |
-| Maiores doadores | Belinoide (2786), Sóquesei! (2531), Ed1984 (1170) |
+| Maiores doadores | Belinoide (2910), Sóquesei! (2531), Ed1984 (1171) |
 | Maior saque no Raide | Leo e teca ⚔️ (25172), 777J0KER (24315), 6657ty56 (23146) |
 | Fiéis (em dia e participaram) | 777J0KER, Belinoide, Caraxes, Ed1984, Flávio Cactos, Kaus, PrEtInHO, rodrigues25 |
 
@@ -27,21 +27,18 @@ Atenção a partir de 2 pt · conversar a partir de 5 pt
 | 🟡 Atenção | BILLY | 2 | guerra sem ataque |
 | 🟡 Atenção | Sóquesei! | 2 | guerra sem ataque |
 
-44 membro(s) em dia.
+45 membro(s) em dia.
 
 ## Guerra atual — Dia de batalha
 
-Contra **FIGLI DI ARES** · 14 x 3 estrelas · ataques 8/20 · termina 27/12 19:31
+Contra **FIGLI DI ARES** · 28 x 17 estrelas · ataques 17/20 · termina 27/12 19:31
 
 | # | Membro | Ataques | Pendência |
 |---|---|---|---|
-| 1 | Ed1984 | 0/2 | ainda não atacou |
-| 2 | Belinoide | 0/2 | ainda não atacou |
-| 4 | PrEtInHO | 0/2 | ainda não atacou |
+| 1 | Ed1984 | 0/2 | passou das 12h sem atacar |
+| 4 | PrEtInHO | 2/2 | 1º ataque fora do espelho |
 | 5 | Marcos | 1/2 | falta ataque; 1º ataque fora do espelho |
-| 6 | Sr.Smith | 1/2 | falta ataque |
-| 7 | Flávio Cactos | 0/2 | ainda não atacou |
-| 8 | Kaus | 0/2 | ainda não atacou |
+| 8 | Kaus | 2/2 | 1º ataque fora do espelho |
 
 ## Última guerra encerrada
 
@@ -59,7 +56,7 @@ _O clã não está numa Liga agora._
 
 ## Capital do clã / Raide
 
-**Em andamento** até 28/12 04:00: 17 de 46 já atacaram · 294.424 de ouro da capital
+**Em andamento** até 28/12 04:00: 20 de 47 já atacaram · 333.085 de ouro da capital
 
 
 ## Doações da temporada
@@ -99,8 +96,9 @@ _Precisa de 30 dias de histórico (desde 2026-12-25)._
 
 | Data | Membro | Movimento |
 |---|---|---|
-| 2026-12-27 | wollverine | entrou |
+| 2026-12-27 | pimentinha | entrou |
 | 2026-12-27 | ErikVelho | entrou |
+| 2026-12-27 | wollverine | entrou |
 | 2026-12-27 | joaojed23 | saiu |
 | 2026-12-26 | joaojed23 | entrou |
 | 2026-12-26 | TOMAZZO_RT | entrou |

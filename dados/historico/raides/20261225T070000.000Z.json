@@ -2,10 +2,10 @@
   "state": "ongoing",
   "startTime": "20261225T070000.000Z",
   "endTime": "20261228T070000.000Z",
-  "capitalTotalLoot": 294424,
-  "raidsCompleted": 4,
-  "totalAttacks": 93,
-  "enemyDistrictsDestroyed": 32,
+  "capitalTotalLoot": 333085,
+  "raidsCompleted": 5,
+  "totalAttacks": 107,
+  "enemyDistrictsDestroyed": 36,
   "offensiveReward": 0,
   "defensiveReward": 0,
   "members": [
@@ -24,6 +24,14 @@
       "attackLimit": 5,
       "bonusAttackLimit": 1,
       "capitalResourcesLooted": 22566
+    },
+    {
+      "tag": "#2J9GJ980Y",
+      "name": "Rony",
+      "attacks": 1,
+      "attackLimit": 5,
+      "bonusAttackLimit": 0,
+      "capitalResourcesLooted": 2765
     },
     {
       "tag": "#G2VUR8Y02",
@@ -74,12 +82,28 @@
       "capitalResourcesLooted": 13399
     },
     {
+      "tag": "#PRJQYJRY",
+      "name": "Flávio Cactos",
+      "attacks": 6,
+      "attackLimit": 5,
+      "bonusAttackLimit": 1,
+      "capitalResourcesLooted": 17066
+    },
+    {
       "tag": "#LU02LJL99",
       "name": "777J0KER",
       "attacks": 6,
       "attackLimit": 5,
       "bonusAttackLimit": 1,
       "capitalResourcesLooted": 24315
+    },
+    {
+      "tag": "#LCY88UJYU",
+      "name": "Kaus",
+      "attacks": 6,
+      "attackLimit": 5,
+      "bonusAttackLimit": 1,
+      "capitalResourcesLooted": 15480
     },
     {
       "tag": "#L82LPLG20",
@@ -140,10 +164,10 @@
     {
       "tag": "#G80ULGCYG",
       "name": "Sóquesei!",
-      "attacks": 3,
+      "attacks": 4,
       "attackLimit": 5,
       "bonusAttackLimit": 1,
-      "capitalResourcesLooted": 12712
+      "capitalResourcesLooted": 16062
     }
   ],
   "attackLog": [
@@ -1138,18 +1162,52 @@
           "medium": "https://api-assets.clashofclans.com/badges/200/AIhVDptkUgkdvka3iqYmE95ZTpVxfna9c4OmQEdHqok.png"
         }
       },
-      "attackCount": 14,
+      "attackCount": 26,
       "districtCount": 9,
-      "districtsDestroyed": 5,
+      "districtsDestroyed": 9,
       "districts": [
         {
           "id": 70000000,
           "name": "Capital Peak",
           "districtHallLevel": 9,
-          "destructionPercent": 0,
-          "stars": 0,
-          "attackCount": 0,
-          "totalLooted": 0
+          "destructionPercent": 100,
+          "stars": 3,
+          "attackCount": 4,
+          "totalLooted": 12457,
+          "attacks": [
+            {
+              "attacker": {
+                "tag": "#LCY88UJYU",
+                "name": "Kaus"
+              },
+              "destructionPercent": 100,
+              "stars": 3
+            },
+            {
+              "attacker": {
+                "tag": "#LCY88UJYU",
+                "name": "Kaus"
+              },
+              "destructionPercent": 99,
+              "stars": 2
+            },
+            {
+              "attacker": {
+                "tag": "#LCY88UJYU",
+                "name": "Kaus"
+              },
+              "destructionPercent": 82,
+              "stars": 2
+            },
+            {
+              "attacker": {
+                "tag": "#LCY88UJYU",
+                "name": "Kaus"
+              },
+              "destructionPercent": 22,
+              "stars": 0
+            }
+          ]
         },
         {
           "id": 70000001,
@@ -1225,20 +1283,54 @@
           "id": 70000003,
           "name": "Balloon Lagoon",
           "districtHallLevel": 4,
-          "destructionPercent": 0,
-          "stars": 0,
-          "attackCount": 0,
-          "totalLooted": 0
+          "destructionPercent": 100,
+          "stars": 3,
+          "attackCount": 3,
+          "totalLooted": 9381,
+          "attacks": [
+            {
+              "attacker": {
+                "tag": "#PRJQYJRY",
+                "name": "Flávio Cactos"
+              },
+              "destructionPercent": 100,
+              "stars": 3
+            },
+            {
+              "attacker": {
+                "tag": "#PRJQYJRY",
+                "name": "Flávio Cactos"
+              },
+              "destructionPercent": 69,
+              "stars": 2
+            },
+            {
+              "attacker": {
+                "tag": "#PRJQYJRY",
+                "name": "Flávio Cactos"
+              },
+              "destructionPercent": 52,
+              "stars": 1
+            }
+          ]
         },
         {
           "id": 70000004,
           "name": "Builder's Workshop",
           "districtHallLevel": 4,
-          "destructionPercent": 94,
-          "stars": 2,
-          "attackCount": 2,
-          "totalLooted": 8215,
+          "destructionPercent": 100,
+          "stars": 3,
+          "attackCount": 3,
+          "totalLooted": 9543,
           "attacks": [
+            {
+              "attacker": {
+                "tag": "#LCY88UJYU",
+                "name": "Kaus"
+              },
+              "destructionPercent": 100,
+              "stars": 3
+            },
             {
               "attacker": {
                 "tag": "#8VG228V8",
@@ -1261,10 +1353,44 @@
           "id": 70000005,
           "name": "Dragon Cliffs",
           "districtHallLevel": 4,
-          "destructionPercent": 0,
-          "stars": 0,
-          "attackCount": 0,
-          "totalLooted": 0
+          "destructionPercent": 100,
+          "stars": 3,
+          "attackCount": 4,
+          "totalLooted": 9380,
+          "attacks": [
+            {
+              "attacker": {
+                "tag": "#LCY88UJYU",
+                "name": "Kaus"
+              },
+              "destructionPercent": 100,
+              "stars": 3
+            },
+            {
+              "attacker": {
+                "tag": "#PRJQYJRY",
+                "name": "Flávio Cactos"
+              },
+              "destructionPercent": 86,
+              "stars": 2
+            },
+            {
+              "attacker": {
+                "tag": "#PRJQYJRY",
+                "name": "Flávio Cactos"
+              },
+              "destructionPercent": 63,
+              "stars": 2
+            },
+            {
+              "attacker": {
+                "tag": "#PRJQYJRY",
+                "name": "Flávio Cactos"
+              },
+              "destructionPercent": 38,
+              "stars": 0
+            }
+          ]
         },
         {
           "id": 70000006,
@@ -1346,6 +1472,122 @@
               "stars": 3
             }
           ]
+        }
+      ]
+    },
+    {
+      "defender": {
+        "tag": "#2G2P0UUC2",
+        "name": "永无止境",
+        "level": 14,
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/GPi6bA0ML5bbuENmJJ4hAM4mlPzsGK56xDn005mfSHE.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/GPi6bA0ML5bbuENmJJ4hAM4mlPzsGK56xDn005mfSHE.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/GPi6bA0ML5bbuENmJJ4hAM4mlPzsGK56xDn005mfSHE.png"
+        }
+      },
+      "attackCount": 2,
+      "districtCount": 9,
+      "districtsDestroyed": 0,
+      "districts": [
+        {
+          "id": 70000000,
+          "name": "Capital Peak",
+          "districtHallLevel": 9,
+          "destructionPercent": 0,
+          "stars": 0,
+          "attackCount": 0,
+          "totalLooted": 0
+        },
+        {
+          "id": 70000001,
+          "name": "Barbarian Camp",
+          "districtHallLevel": 5,
+          "destructionPercent": 0,
+          "stars": 0,
+          "attackCount": 0,
+          "totalLooted": 0
+        },
+        {
+          "id": 70000002,
+          "name": "Wizard Valley",
+          "districtHallLevel": 4,
+          "destructionPercent": 0,
+          "stars": 0,
+          "attackCount": 0,
+          "totalLooted": 0
+        },
+        {
+          "id": 70000003,
+          "name": "Balloon Lagoon",
+          "districtHallLevel": 4,
+          "destructionPercent": 0,
+          "stars": 0,
+          "attackCount": 0,
+          "totalLooted": 0
+        },
+        {
+          "id": 70000004,
+          "name": "Builder's Workshop",
+          "districtHallLevel": 4,
+          "destructionPercent": 0,
+          "stars": 0,
+          "attackCount": 0,
+          "totalLooted": 0
+        },
+        {
+          "id": 70000005,
+          "name": "Dragon Cliffs",
+          "districtHallLevel": 4,
+          "destructionPercent": 0,
+          "stars": 0,
+          "attackCount": 0,
+          "totalLooted": 0
+        },
+        {
+          "id": 70000006,
+          "name": "Golem Quarry",
+          "districtHallLevel": 4,
+          "destructionPercent": 0,
+          "stars": 0,
+          "attackCount": 0,
+          "totalLooted": 0
+        },
+        {
+          "id": 70000007,
+          "name": "Skeleton Park",
+          "districtHallLevel": 3,
+          "destructionPercent": 68,
+          "stars": 2,
+          "attackCount": 2,
+          "totalLooted": 6115,
+          "attacks": [
+            {
+              "attacker": {
+                "tag": "#G80ULGCYG",
+                "name": "Sóquesei!"
+              },
+              "destructionPercent": 68,
+              "stars": 2
+            },
+            {
+              "attacker": {
+                "tag": "#2J9GJ980Y",
+                "name": "Rony"
+              },
+              "destructionPercent": 30,
+              "stars": 0
+            }
+          ]
+        },
+        {
+          "id": 70000008,
+          "name": "Goblin Mines",
+          "districtHallLevel": 2,
+          "destructionPercent": 0,
+          "stars": 0,
+          "attackCount": 0,
+          "totalLooted": 0
         }
       ]
     }
