@@ -1,6 +1,6 @@
 # Relatório do clã
 
-_Atualizado em 28/12 16:30 (UTC-3)_
+_Atualizado em 28/12 16:39 (UTC-3)_
 
 ## Seinão? (#2C829YRCP)
 
@@ -150,8 +150,8 @@ _Precisa de 15 dias de histórico (desde 2026-12-25)._
 | Membro | CV | Soma dos heróis | Média do CV | % |
 |---|---|---|---|---|
 | LES69 | 16 | 152 | 303 | 50 |
-| FX MARCÃO | 16 | 155 | 302 | 51 |
-| 777J0KER | 15 | 212 | 330 | 64 |
+| FX MARCÃO | 16 | 155 | 303 | 51 |
+| 777J0KER | 15 | 213 | 333 | 64 |
 | 6657ty56 | 16 | 208 | 298 | 70 |
 
 ### Faltas recorrentes (últimos 4 eventos, sem olhar o mês)
@@ -167,23 +167,23 @@ _Nada a apontar._
 | Data | Membro | Movimento |
 |---|---|---|
 | 2026-12-28 | Leo e teh | entrou |
-| 2026-12-28 | Jander | entrou |
 | 2026-12-28 | Peba Clash | entrou |
+| 2026-12-28 | Jander | entrou |
 | 2026-12-28 | Leobr | saiu |
-| 2026-12-27 | pimentinha | entrou |
-| 2026-12-27 | michel | entrou |
-| 2026-12-27 | jusbins | entrou |
-| 2026-12-27 | wollverine | entrou |
 | 2026-12-27 | ErikVelho | entrou |
+| 2026-12-27 | jusbins | entrou |
+| 2026-12-27 | michel | entrou |
+| 2026-12-27 | wollverine | entrou |
+| 2026-12-27 | pimentinha | entrou |
 | 2026-12-27 | Ragnar.07 | saiu |
-| 2026-12-27 | joaojed23 | saiu |
-| 2026-12-27 | Diogo | saiu |
-| 2026-12-27 | Night dream❤️ | saiu |
 | 2026-12-27 | rei Andre | saiu |
+| 2026-12-27 | joaojed23 | saiu |
+| 2026-12-27 | Night dream❤️ | saiu |
 | 2026-12-27 | #Rei Yuri | saiu |
+| 2026-12-27 | Diogo | saiu |
 | 2026-12-27 | Tigre | saiu |
-| 2026-12-26 | HelyTKD | entrou |
-| 2026-12-26 | PEDRO _RT | entrou |
 | 2026-12-26 | joaojed23 | entrou |
+| 2026-12-26 | HelyTKD | entrou |
 | 2026-12-26 | TOMAZZO_RT | entrou |
+| 2026-12-26 | PEDRO _RT | entrou |
 | 2026-12-26 | Tigre | entrou |
