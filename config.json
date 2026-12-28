@@ -9,7 +9,7 @@
     "doacao_alerta_doou_abaixo": 100,
     "dias_inatividade": 10,
     "destaques_quantidade": 3,
-    "promocao_dias_minimos_no_cla": 30,
+    "promocao_dias_minimos_no_cla": 15,
     "rushado_percentual_herois": 70,
     "penalidades": {
       "provisorio": false,
