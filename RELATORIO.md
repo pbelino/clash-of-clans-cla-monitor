@@ -1,6 +1,6 @@
 # Relatório do clã
 
-_Atualizado em 28/12 16:14 (UTC-3)_
+_Atualizado em 28/12 16:25 (UTC-3)_
 
 ## Seinão? (#2C829YRCP)
 
@@ -166,20 +166,20 @@ _Nada a apontar._
 | 2026-12-28 | Jander | entrou |
 | 2026-12-28 | Peba Clash | entrou |
 | 2026-12-28 | Leobr | saiu |
-| 2026-12-27 | pimentinha | entrou |
-| 2026-12-27 | wollverine | entrou |
-| 2026-12-27 | michel | entrou |
 | 2026-12-27 | ErikVelho | entrou |
+| 2026-12-27 | michel | entrou |
+| 2026-12-27 | pimentinha | entrou |
 | 2026-12-27 | jusbins | entrou |
+| 2026-12-27 | wollverine | entrou |
+| 2026-12-27 | Tigre | saiu |
 | 2026-12-27 | Ragnar.07 | saiu |
 | 2026-12-27 | Night dream❤️ | saiu |
-| 2026-12-27 | joaojed23 | saiu |
-| 2026-12-27 | Tigre | saiu |
 | 2026-12-27 | #Rei Yuri | saiu |
-| 2026-12-27 | rei Andre | saiu |
+| 2026-12-27 | joaojed23 | saiu |
 | 2026-12-27 | Diogo | saiu |
-| 2026-12-26 | TOMAZZO_RT | entrou |
+| 2026-12-27 | rei Andre | saiu |
+| 2026-12-26 | Tigre | entrou |
+| 2026-12-26 | HelyTKD | entrou |
 | 2026-12-26 | PEDRO _RT | entrou |
 | 2026-12-26 | joaojed23 | entrou |
-| 2026-12-26 | HelyTKD | entrou |
-| 2026-12-26 | Tigre | entrou |
+| 2026-12-26 | TOMAZZO_RT | entrou |

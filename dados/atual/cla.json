@@ -17,7 +17,7 @@
   },
   "clanLevel": 13,
   "clanPoints": 75200,
-  "clanBuilderBasePoints": 30849,
+  "clanBuilderBasePoints": 30845,
   "clanCapitalPoints": 2474,
   "capitalLeague": {
     "id": 85000012,
@@ -1026,7 +1026,7 @@
         }
       },
       "trophies": 0,
-      "builderBaseTrophies": 2785,
+      "builderBaseTrophies": 2757,
       "clanRank": 20,
       "previousClanRank": 19,
       "donations": 0,
@@ -1992,7 +1992,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/CoTrW7nhyiNIDCI4WHUK-0BuhOxibwd_tfASdtmMWFE.png"
         }
       },
-      "trophies": 0,
+      "trophies": 40,
       "builderBaseTrophies": 1566,
       "clanRank": 39,
       "previousClanRank": 37,
@@ -2414,5 +2414,5 @@
     "name": "Português",
     "languageCode": "PT"
   },
-  "_coletado_em": "2026-12-28T19:14:28.752752+00:00"
+  "_coletado_em": "2026-12-28T19:25:50.365111+00:00"
 }
