@@ -321,6 +321,7 @@ def _jogos(pasta_manual: Path, cla: dict, regras: dict, agora: datetime) -> dict
     if not dados:
         return None
     fim = datetime.fromisoformat(dados["fim"].replace("Z", "+00:00"))
+    inicio = datetime.fromisoformat(dados["inicio"].replace("Z", "+00:00")) if dados.get("inicio") else None
     encerrado = bool(dados.get("encerrado")) or agora >= fim
     meta = regras["jogos_meta_pontos"]
 
@@ -330,7 +331,7 @@ def _jogos(pasta_manual: Path, cla: dict, regras: dict, agora: datetime) -> dict
         key=lambda x: (-x["pontos"], x["nome"].lower()),
     )
     return {
-        "nome": dados.get("nome", "Jogos do Clã"), "fim": fim, "encerrado": encerrado, "meta": meta,
+        "nome": dados.get("nome", "Jogos do Clã"), "inicio": inicio, "fim": fim, "encerrado": encerrado, "meta": meta,
         "maximo": dados.get("pontos_maximos_por_membro"), "total": dados.get("total_do_cla"),
         "atualizado_em": datetime.fromisoformat(dados["atualizado_em"].replace("Z", "+00:00"))
         if dados.get("atualizado_em") else None,
@@ -385,6 +386,17 @@ def _fichas(pasta: Path, cla: dict, tag_cla: str, regras: dict, inicio: datetime
         if tag in fichas:
             fichas[tag]["faltas"].append({"tipo": tipo, "texto": FALTAS_TXT[tipo], "quando": quando})
 
+    # Quem entrou no clã depois que um Raide/Jogos começou não leva falta por ele.
+    # A data de entrada vem do primeiro registro diário em que a pessoa aparece.
+    primeira, primeiro_registro = _primeira_aparicao(pasta)
+
+    def entrou_depois(tag, inicio_evento):
+        # Quem aparece já no primeiro registro do histórico pode ter entrado antes:
+        # na dúvida, conta como presente.
+        if not inicio_evento or tag not in primeira or primeira[tag] == primeiro_registro:
+            return False
+        return primeira[tag] > inicio_evento.strftime("%Y-%m-%d")
+
     comuns, liga = _guerras_encerradas_desde(pasta, inicio)
     for g in comuns:
         quando = data_api(g.get("endTime"))
@@ -424,10 +436,12 @@ def _fichas(pasta: Path, cla: dict, tag_cla: str, regras: dict, inicio: datetime
         if r.get("state") != "ended" or not r.get("members") or not fim or fim < inicio:
             continue
         participantes = {m["tag"]: m for m in r["members"]}
+        inicio_raide = data_api(r.get("startTime"))
         for tag, f in fichas.items():
             p = participantes.get(tag)
             if not p:
-                falta(tag, "raide_ausente", fim)
+                if not entrou_depois(tag, inicio_raide):
+                    falta(tag, "raide_ausente", fim)
             else:
                 f["participou"] = True
                 if p.get("attacks", 0) < p.get("attackLimit", 5) + p.get("bonusAttackLimit", 0):
@@ -441,7 +455,8 @@ def _fichas(pasta: Path, cla: dict, tag_cla: str, regras: dict, inicio: datetime
                 continue
             f["pontos_jogos"] = m["pontos"]
             f["participou"] = f["participou"] or m["pontos"] > 0
-            if jogos["encerrado"] and jogos["fim"] >= inicio and m["pontos"] < jogos["meta"]:
+            if (jogos["encerrado"] and jogos["fim"] >= inicio and m["pontos"] < jogos["meta"]
+                    and not entrou_depois(m["tag"], jogos["inicio"])):
                 falta(m["tag"], "jogos_abaixo_meta", jogos["fim"])
 
     # Alertas que valem "agora" (não por evento)

@@ -1,11 +1,12 @@
 {
   "_como_usar": "Preencha a partir da tela Jogos do Clã > Clã. Membros do clã que não estiverem na lista contam como 0. Ao terminar os jogos, mude 'encerrado' para true.",
   "nome": "Jogos do Clã de dezembro/2026",
+  "inicio": "2026-12-22T08:00:00Z",
   "fim": "2026-12-28T08:00:00Z",
-  "encerrado": false,
+  "encerrado": true,
   "pontos_maximos_por_membro": 10000,
   "total_do_cla": 127150,
-  "atualizado_em": "2026-12-27T22:48:00Z",
+  "atualizado_em": "2026-12-28T12:07:00Z",
   "pontos": [
     {
       "tag": "#GJ2CUVV8Y",
@@ -80,7 +81,7 @@
     {
       "tag": "#YGJRPCURU",
       "nome": "Caraxes",
-      "pontos": 3100
+      "pontos": 4000
     },
     {
       "tag": "#PRJQYJRY",
@@ -150,12 +151,13 @@
     {
       "tag": "#Q9U2RCP8Y",
       "nome": "FX MARCÃO",
-      "pontos": 150
+      "pontos": 450
     },
     {
       "tag": "#Q8GQ9QUVY",
       "nome": "VWB",
       "pontos": 0
     }
-  ]
+  ],
+  "_observacao": "Final de 28/12. Faltou ver no print a posição 13 (alguém com 4000-4200) e as 30-33; os demais mantêm o valor de 27/12."
 }
