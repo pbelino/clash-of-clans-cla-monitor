@@ -325,14 +325,14 @@ def gerar_whatsapp(a: dict) -> str:
 # Cobranças (botões "Cobrar" do painel)
 # ---------------------------------------------------------------------------
 
-def _cobranca(titulo: str, itens: list[tuple[str, str, str]], fecho: str) -> dict | None:
+def _cobranca(titulo: str, itens: list[tuple[str, str, str]]) -> dict | None:
     """
     itens = [(nome, situação curta p/ a lista geral, mensagem individual)].
     Devolve {"todos": texto com todos os nomes, "por_nome": {nome: texto individual}}.
     """
     if not itens:
         return None
-    todos = [titulo] + [f"• *{nome}* — {situacao}" for nome, situacao, _ in itens] + ["", fecho]
+    todos = [titulo] + [f"• *{nome}* — {situacao}" for nome, situacao, _ in itens]
     return {"todos": "\n".join(todos) + "\n", "por_nome": {nome: texto + "\n" for nome, _, texto in itens}}
 
 
@@ -356,8 +356,7 @@ def gerar_cobrancas(a: dict) -> dict[str, dict]:
             itens.append((p["nome"], f"{p['feitos']}/{p['esperados']} ataques",
                           f"⚔️ *{p['nome']}*, falta {o_que} na guerra contra {g['adversario']}. "
                           f"Termina {fim}. Conto com você! 💪"))
-        cob["guerra"] = _cobranca(f"⚔️ *GUERRA contra {g['adversario']}* — termina {fim}", itens,
-                                  "Bora fechar essa! 💪")
+        cob["guerra"] = _cobranca(f"⚔️ *GUERRA contra {g['adversario']}* — termina {fim}", itens)
 
     liga = a["liga"]
     if liga and liga.get("hoje") and liga["hoje"]["pendentes"]:
@@ -366,8 +365,7 @@ def gerar_cobrancas(a: dict) -> dict[str, dict]:
         itens = [(n, "ainda não atacou",
                   f"🏅 *{n}*, falta seu ataque de hoje na Liga contra {h['adversario']}. Termina {fim}. "
                   "Cada estrela conta! 💪") for n in h["pendentes"]]
-        cob["liga"] = _cobranca(f"🏅 *LIGA* — ataque de hoje contra {h['adversario']}, termina {fim}", itens,
-                                "Cada estrela conta! 💪")
+        cob["liga"] = _cobranca(f"🏅 *LIGA* — ataque de hoje contra {h['adversario']}, termina {fim}", itens)
 
     r = a["raide_atual"]
     if r:
@@ -378,7 +376,7 @@ def gerar_cobrancas(a: dict) -> dict[str, dict]:
         itens += [(i["nome"], f"{i['feitos']}/{i['limite']} ataques",
                    f"🏰 *{i['nome']}*, você usou {i['feitos']} de {i['limite']} ataques no Raide. "
                    f"Termina {fim}, dá tempo de usar o resto! 💪") for i in r["incompletos"]]
-        cob["raide"] = _cobranca(f"🏰 *RAIDE* — termina {fim}", itens, "Cada ataque ajuda o clã! 💪")
+        cob["raide"] = _cobranca(f"🏰 *RAIDE* — termina {fim}", itens)
 
     j = a["jogos"]
     if j and not j["encerrado"]:
@@ -386,7 +384,6 @@ def gerar_cobrancas(a: dict) -> dict[str, dict]:
         itens = [(m["nome"], f"{m['pontos']} pts",
                   f"🎯 *{m['nome']}*, você está com {m['pontos']} pts nos Jogos do Clã. A meta é {j['meta']} "
                   f"e termina {fim}. Dá tempo! 💪") for m in j["abaixo_meta"]]
-        cob["jogos"] = _cobranca(f"🎯 *JOGOS DO CLÃ* — meta {j['meta']} pts, termina {fim}", itens,
-                                 "Bora bater a meta! 💪")
+        cob["jogos"] = _cobranca(f"🎯 *JOGOS DO CLÃ* — meta {j['meta']} pts, termina {fim}", itens)
 
     return {k: v for k, v in cob.items() if v}
