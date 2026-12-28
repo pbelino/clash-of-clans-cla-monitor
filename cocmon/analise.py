@@ -557,6 +557,67 @@ def _lideranca(pasta: Path, fichas: dict, regras: dict, agora: datetime) -> dict
 
 
 # ---------------------------------------------------------------------------
+# Histórico da situação (para não perder reincidência quando as faltas zeram)
+# ---------------------------------------------------------------------------
+
+def _nome_mes(chave: str) -> str:
+    """'2026-12' -> 'dez/26'."""
+    ano, mes = chave.split("-")
+    return f"{MESES[int(mes) - 1][:3]}/{ano[2:]}"
+
+
+def _reincidentes(pasta: Path, situacao: list[dict], chave_mes: str) -> list[dict]:
+    """
+    Quem já ficou em "Conversar" (status 'risco') em algum mês, incluindo o atual.
+    Os meses anteriores vêm de dados/historico/situacao/AAAA-MM.json, gravado por
+    registrar_situacao(); o mês atual vem da análise de agora.
+    Mostra só quem ainda está no clã, mas o registro guarda todo mundo pela tag.
+    """
+    ocorrencias: dict[str, list[dict]] = {}
+    for arquivo in sorted((pasta / "historico" / "situacao").glob("*.json")):
+        if arquivo.stem == chave_mes:
+            continue  # o mês atual vem da análise ao vivo, mais atualizada
+        for m in ler_json(arquivo, {}).get("membros", []):
+            if m["status"] == "risco":
+                ocorrencias.setdefault(m["tag"], []).append(
+                    {"mes": arquivo.stem, "pontos": m["pontos"], "motivos": m["faltas"]})
+    for f in situacao:
+        if f["status"] == "risco":
+            ocorrencias.setdefault(f["tag"], []).append(
+                {"mes": chave_mes, "pontos": f["pontos"], "motivos": [x["texto"] for x in f["faltas"]]})
+
+    nomes_atuais = {f["tag"]: f["nome"] for f in situacao}
+    resultado = []
+    for tag, lista in ocorrencias.items():
+        if tag not in nomes_atuais:
+            continue
+        resultado.append({
+            "tag": tag, "nome": nomes_atuais[tag], "vezes": len(lista),
+            "meses": [_nome_mes(o["mes"]) for o in lista],
+            "ultimo": lista[-1] | {"mes_txt": _nome_mes(lista[-1]["mes"])},
+        })
+    return sorted(resultado, key=lambda r: (-r["vezes"], r["nome"].lower()))
+
+
+def registrar_situacao(cfg, a: dict) -> Path:
+    """
+    Grava dados/historico/situacao/AAAA-MM.json com quem não está "em dia" no mês.
+    É sobrescrito a cada execução; o último do mês fica como registro final.
+    Guarda também 'atencao', caso a liderança queira olhar recorrência no futuro.
+    """
+    arquivo = cfg.pasta_dados / "historico" / "situacao" / f"{a['temporada']['chave']}.json"
+    arquivo.parent.mkdir(parents=True, exist_ok=True)
+    membros = [
+        {"tag": f["tag"], "nome": f["nome"], "status": f["status"], "pontos": f["pontos"],
+         "faltas": [x["texto"] for x in f["faltas"]]}
+        for f in a["situacao"] if f["status"] != "em_dia"
+    ]
+    arquivo.write_text(json.dumps({"atualizado_em": a["agora"].isoformat(), "membros": membros},
+                                  ensure_ascii=False, indent=2), encoding="utf-8")
+    return arquivo
+
+
+# ---------------------------------------------------------------------------
 # Ponto de entrada
 # ---------------------------------------------------------------------------
 
@@ -583,18 +644,21 @@ def analisar(cfg) -> dict:
     inicio = _inicio_temporada(agora, fuso)
     jogos = _jogos(cfg.pasta_manual, cla, regras, agora)
     fichas = _fichas(pasta, cla, cfg.clan_tag, regras, inicio, doacoes, inatividade, jogos)
-    mes = MESES[inicio.astimezone(timezone(timedelta(hours=fuso))).month - 1]
+    inicio_local = inicio.astimezone(timezone(timedelta(hours=fuso)))
+    mes = MESES[inicio_local.month - 1]
+    chave_mes = f"{inicio_local:%Y-%m}"
 
     ordem_status = {"risco": 0, "atencao": 1, "em_dia": 2}
     situacao = sorted(fichas.values(), key=lambda f: (ordem_status[f["status"]], -f["pontos"], f["nome"].lower()))
 
     return {
-        "temporada": {"inicio": inicio, "mes": mes},
+        "temporada": {"inicio": inicio, "mes": mes, "chave": chave_mes},
         "situacao": situacao,
         "destaques": _destaques(fichas, raide_atual, pasta, regras, jogos),
         "jogos": jogos,
         "url_atualizar": cfg.url_atualizar,
-        "lideranca": _lideranca(pasta, fichas, regras, agora),
+        "lideranca": {**_lideranca(pasta, fichas, regras, agora),
+                      "reincidentes": _reincidentes(pasta, situacao, chave_mes)},
         "agora": agora,
         "coletado_em": datetime.fromisoformat(cla["_coletado_em"]),
         "fuso": cfg.fuso_horario_utc,

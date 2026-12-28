@@ -152,6 +152,11 @@ def gerar_markdown(a: dict) -> str:
               "da média do mesmo CV)\n\n")
     texto += _tabela(["Membro", "CV", "Soma dos heróis", "Média do CV", "%"],
                      [[r["nome"], r["cv"], r["herois"], r["media_cv"], r["percentual"]] for r in l["rushados"]])
+    texto += f"\n### Histórico de quem precisou conversar ({STATUS['risco']['nome']})\n\n"
+    texto += _tabela(["Membro", "Vezes", "Meses", "Último motivo"],
+                     [[r["nome"], r["vezes"], ", ".join(r["meses"]),
+                       f"{r['ultimo']['mes_txt']}: {r['ultimo']['pontos']} pt — " + "; ".join(r["ultimo"]["motivos"])]
+                      for r in l["reincidentes"]])
     texto += "\n### Entradas e saídas (7 dias)\n\n"
     texto += _tabela(["Data", "Membro", "Movimento"], [[e["data"], e["nome"], e["tipo"]] for e in l["movimentacao"]])
     partes.append(texto)

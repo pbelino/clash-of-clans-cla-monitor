@@ -308,6 +308,18 @@ def _bloco_lideranca(a: dict) -> str:
               'da média dos outros membros do mesmo CV. Critério provisório.</p>')
     blocos.append(_secao("🧱 Possíveis rushados", "", "", corpo))
 
+    rein = l["reincidentes"]
+    corpo = "".join(
+        f'<div class="membro"><div class="topo"><span>{_e(r["nome"])}</span>'
+        f'<span class="st-risco">{r["vezes"]}x · {_e(", ".join(r["meses"]))}</span></div>'
+        f'<div class="faltas">Último ({_e(r["ultimo"]["mes_txt"])}, {r["ultimo"]["pontos"]} pt): '
+        f'{_e("; ".join(r["ultimo"]["motivos"]))}</div></div>'
+        for r in rein
+    ) if rein else '<p class="vazio">✓ Ninguém precisou conversar até agora</p>'
+    corpo += ('<p class="nota">Fica guardado mesmo depois que as faltas zeram no dia 1, '
+              'para enxergar quem repete.</p>')
+    blocos.append(_secao(f"📒 Histórico: {STATUS['risco']['nome']}", "", "", corpo))
+
     mov = l["movimentacao"]
     corpo = _lista([(e["nome"], f"{e['tipo']} em {e['data'][8:10]}/{e['data'][5:7]}", "g" if e["tipo"] == "entrou" else "x")
                     for e in mov], "Sem movimentação nos últimos 7 dias")
