@@ -1,6 +1,6 @@
 # Relatório do clã
 
-_Atualizado em 27/12 21:20 (UTC-3)_
+_Atualizado em 27/12 21:35 (UTC-3)_
 
 ## Seinão? (#2C829YRCP)
 
@@ -102,7 +102,7 @@ Jogos do Clã de dezembro/2026 · termina 28/12 05:00 · total do clã 127150 ·
 
 ### Sugestão: promover a Ancião
 
-_Precisa de 30 dias de histórico (desde 2026-12-25)._
+_Precisa de 15 dias de histórico (desde 2026-12-25)._
 
 ### Possíveis rushados (heróis abaixo de 70% da média do mesmo CV)
 
@@ -114,24 +114,28 @@ _Precisa de 30 dias de histórico (desde 2026-12-25)._
 | 777J0KER | 15 | 212 | 330 | 64 |
 | 6657ty56 | 16 | 208 | 298 | 70 |
 
+### Histórico de quem precisou conversar (Conversar)
+
+_Nada a apontar._
+
 ### Entradas e saídas (7 dias)
 
 | Data | Membro | Movimento |
 |---|---|---|
 | 2026-12-27 | wollverine | entrou |
-| 2026-12-27 | pimentinha | entrou |
-| 2026-12-27 | ErikVelho | entrou |
 | 2026-12-27 | jusbins | entrou |
 | 2026-12-27 | michel | entrou |
-| 2026-12-27 | #Rei Yuri | saiu |
-| 2026-12-27 | rei Andre | saiu |
-| 2026-12-27 | Ragnar.07 | saiu |
-| 2026-12-27 | joaojed23 | saiu |
-| 2026-12-27 | Tigre | saiu |
+| 2026-12-27 | ErikVelho | entrou |
+| 2026-12-27 | pimentinha | entrou |
 | 2026-12-27 | Diogo | saiu |
+| 2026-12-27 | Tigre | saiu |
+| 2026-12-27 | joaojed23 | saiu |
 | 2026-12-27 | Night dream❤️ | saiu |
-| 2026-12-26 | TOMAZZO_RT | entrou |
-| 2026-12-26 | HelyTKD | entrou |
-| 2026-12-26 | joaojed23 | entrou |
+| 2026-12-27 | #Rei Yuri | saiu |
+| 2026-12-27 | Ragnar.07 | saiu |
+| 2026-12-27 | rei Andre | saiu |
 | 2026-12-26 | PEDRO _RT | entrou |
 | 2026-12-26 | Tigre | entrou |
+| 2026-12-26 | joaojed23 | entrou |
+| 2026-12-26 | TOMAZZO_RT | entrou |
+| 2026-12-26 | HelyTKD | entrou |
