@@ -24,6 +24,9 @@ REGRAS_PADRAO = {
     "rushado_percentual_herois": 70,
     "whatsapp_mostrar_situacao": True,
     "jogos_meta_pontos": 2000,
+    # Faltas recorrentes: olha os últimos N eventos de cada tipo, sem olhar o mês
+    "recorrencia_ultimos_eventos": 4,
+    "recorrencia_minimo_faltas": 2,
     # Quanto vale cada tipo de falta e a partir de quantos pontos muda o status.
     "penalidades": {
         "provisorio": True,
@@ -581,37 +584,149 @@ def _nome_mes(chave: str) -> str:
     return f"{MESES[int(mes) - 1][:3]}/{ano[2:]}"
 
 
-def _reincidentes(pasta: Path, situacao: list[dict], chave_mes: str) -> list[dict]:
+def _historico_mensal(pasta: Path, situacao: list[dict], chave_mes: str) -> list[dict]:
     """
-    Quem já ficou em "Conversar" (status 'risco') em algum mês, incluindo o atual.
-    Os meses anteriores vêm de dados/historico/situacao/AAAA-MM.json, gravado por
-    registrar_situacao(); o mês atual vem da análise de agora.
-    Mostra só quem ainda está no clã, mas o registro guarda todo mundo pela tag.
+    Situação de cada mês (🟡 atenção / 🔴 conversar), lida de dados/historico/situacao/.
+    Entra quem já ficou em "Conversar" alguma vez ou ficou fora do "em dia" em 2+ meses.
+    O mês atual vem da análise de agora. Só membros que ainda estão no clã.
     """
-    ocorrencias: dict[str, list[dict]] = {}
+    meses: dict[str, list[dict]] = {}
     for arquivo in sorted((pasta / "historico" / "situacao").glob("*.json")):
         if arquivo.stem == chave_mes:
             continue  # o mês atual vem da análise ao vivo, mais atualizada
         for m in ler_json(arquivo, {}).get("membros", []):
-            if m["status"] == "risco":
-                ocorrencias.setdefault(m["tag"], []).append(
-                    {"mes": arquivo.stem, "pontos": m["pontos"], "motivos": m["faltas"]})
+            meses.setdefault(m["tag"], []).append(
+                {"mes": arquivo.stem, "status": m["status"], "pontos": m["pontos"], "motivos": m["faltas"]})
     for f in situacao:
-        if f["status"] == "risco":
-            ocorrencias.setdefault(f["tag"], []).append(
-                {"mes": chave_mes, "pontos": f["pontos"], "motivos": [x["texto"] for x in f["faltas"]]})
+        if f["status"] != "em_dia":
+            meses.setdefault(f["tag"], []).append(
+                {"mes": chave_mes, "status": f["status"], "pontos": f["pontos"],
+                 "motivos": [r["texto"] for r in f["faltas_resumo"]]})
 
     nomes_atuais = {f["tag"]: f["nome"] for f in situacao}
     resultado = []
-    for tag, lista in ocorrencias.items():
-        if tag not in nomes_atuais:
+    for tag, lista in meses.items():
+        conversar = sum(1 for m in lista if m["status"] == "risco")
+        if tag not in nomes_atuais or not (conversar or len(lista) >= 2):
             continue
         resultado.append({
-            "tag": tag, "nome": nomes_atuais[tag], "vezes": len(lista),
-            "meses": [_nome_mes(o["mes"]) for o in lista],
+            "tag": tag, "nome": nomes_atuais[tag], "meses_fora": len(lista), "vezes_conversar": conversar,
+            "linha": [{"mes": _nome_mes(m["mes"]), "status": m["status"]} for m in lista],
             "ultimo": lista[-1] | {"mes_txt": _nome_mes(lista[-1]["mes"])},
         })
-    return sorted(resultado, key=lambda r: (-r["vezes"], r["nome"].lower()))
+    return sorted(resultado, key=lambda r: (-r["vezes_conversar"], -r["meses_fora"], r["nome"].lower()))
+
+
+def _resumir_faltas(faltas: list[dict], fuso: int) -> list[dict]:
+    """
+    Junta faltas repetidas numa linha só, com as datas:
+    3x "não participou do Raide" -> {"texto": "não participou do Raide", "vezes": 3, "datas": "07, 14 e 21/12"}.
+    """
+    grupos: dict[str, dict] = {}
+    for f in faltas:
+        g = grupos.setdefault(f["tipo"], {"texto": f["texto"], "vezes": 0, "quando": []})
+        g["vezes"] += 1
+        if f["quando"]:
+            g["quando"].append(f["quando"])
+    resumo = []
+    for g in grupos.values():
+        datas = sorted(g.pop("quando"))
+        if datas:
+            dias = [fmt_data(d, fuso, "%d") for d in datas[:-1]] + [fmt_data(datas[-1], fuso, "%d/%m")]
+            g["datas"] = dias[0] if len(dias) == 1 else ", ".join(dias[:-1]) + " e " + dias[-1]
+        else:
+            g["datas"] = ""
+        g["linha"] = g["texto"] + (f" {g['vezes']}x" if g["vezes"] > 1 else "") + (f" ({g['datas']})" if g["datas"] else "")
+        resumo.append(g)
+    return resumo
+
+
+def _linhas_do_tempo(pasta: Path, pasta_manual: Path, fichas: dict, tag_cla: str, regras: dict) -> dict[str, dict]:
+    """
+    Para cada membro, os últimos N eventos de cada tipo, do mais antigo ao mais novo:
+    {"raide": [{"data": "21/12", "res": "ok"|"meio"|"falta"}], "guerra": [...], "liga": [...], "jogos": [...]}.
+    Ignora o mês: serve para enxergar quem falta de vez em quando, mas sempre.
+    Eventos que começaram antes de a pessoa entrar no clã não contam.
+    """
+    n = regras["recorrencia_ultimos_eventos"]
+    primeira, primeiro_registro = _primeira_aparicao(pasta)
+
+    def antes_de_entrar(tag, inicio_evento):
+        if not inicio_evento or tag not in primeira or primeira[tag] == primeiro_registro:
+            return False
+        return primeira[tag] > inicio_evento.strftime("%Y-%m-%d")
+
+    linhas = {tag: {"raide": [], "guerra": [], "liga": [], "jogos": []} for tag in fichas}
+    fuso = regras["_fuso"]
+
+    # Guerras comuns e da Liga encerradas (só conta quem foi escalado)
+    for tipo, padrao in (("guerra", "guerras/*.json"), ("liga", "liga/*/*.json")):
+        guerras = [g for g in (ler_json(a) for a in (pasta / "historico").glob(padrao)) if g.get("state") == "warEnded"]
+        for g in sorted(guerras, key=lambda x: x.get("endTime", "")):
+            por = g.get("attacksPerMember", 2) if tipo == "guerra" else 1
+            data = fmt_data(data_api(g.get("endTime")), fuso, "%d/%m")
+            for m in _membros_da_guerra(g, tag_cla, por):
+                if m["tag"] in linhas:
+                    res = "ok" if m["feitos"] >= m["esperados"] else "meio" if m["feitos"] else "falta"
+                    linhas[m["tag"]][tipo].append({"data": data, "res": res})
+
+    # Raides encerrados com a lista de quem atacou
+    raides = [r for r in (ler_json(a) for a in (pasta / "historico" / "raides").glob("*.json"))
+              if r.get("state") == "ended" and r.get("members")]
+    for r in sorted(raides, key=lambda x: x.get("startTime", "")):
+        part = {m["tag"]: m for m in r["members"]}
+        inicio, data = data_api(r.get("startTime")), fmt_data(data_api(r.get("endTime")), fuso, "%d/%m")
+        for tag in linhas:
+            if antes_de_entrar(tag, inicio):
+                continue
+            p = part.get(tag)
+            res = "falta" if not p else "ok" if p["attacks"] >= p.get("attackLimit", 5) + p.get("bonusAttackLimit", 0) else "meio"
+            linhas[tag]["raide"].append({"data": data, "res": res})
+
+    # Jogos do Clã encerrados (arquivados por registrar_jogos)
+    for arquivo in sorted((pasta / "historico" / "jogos").glob("*.json")):
+        j = ler_json(arquivo)
+        inicio = datetime.fromisoformat(j["inicio"]) if j.get("inicio") else None
+        data = fmt_data(datetime.fromisoformat(j["fim"]), fuso, "%d/%m")
+        pontos = {m["tag"]: m["pontos"] for m in j["membros"]}
+        for tag in linhas:
+            if tag in pontos and not antes_de_entrar(tag, inicio):
+                linhas[tag]["jogos"].append({"data": data, "res": "ok" if pontos[tag] >= j["meta"] else "falta"})
+
+    for tag in linhas:
+        for tipo in linhas[tag]:
+            linhas[tag][tipo] = linhas[tag][tipo][-n:]
+    return linhas
+
+
+def _recorrentes(fichas: dict, linhas: dict, regras: dict) -> list[dict]:
+    """Quem faltou em pelo menos X dos últimos N eventos de algum tipo (config: recorrencia_*)."""
+    minimo = regras["recorrencia_minimo_faltas"]
+    resultado = []
+    for tag, tipos in linhas.items():
+        motivos = {tipo: sum(1 for e in evs if e["res"] == "falta") for tipo, evs in tipos.items()}
+        if any(v >= minimo for v in motivos.values()):
+            resultado.append({"tag": tag, "nome": fichas[tag]["nome"], "linhas": tipos,
+                              "total": sum(motivos.values()), "por_tipo": motivos})
+    return sorted(resultado, key=lambda r: (-r["total"], r["nome"].lower()))
+
+
+def registrar_jogos(cfg, a: dict) -> Path | None:
+    """
+    Quando os Jogos do Clã terminam, arquiva o resultado em dados/historico/jogos/<fim>.json,
+    para a linha do tempo continuar funcionando depois que manual/jogos_do_cla.json for trocado.
+    """
+    j = a["jogos"]
+    if not j or not j["encerrado"]:
+        return None
+    arquivo = cfg.pasta_dados / "historico" / "jogos" / f"{j['fim']:%Y-%m-%d}.json"
+    arquivo.parent.mkdir(parents=True, exist_ok=True)
+    arquivo.write_text(json.dumps({
+        "nome": j["nome"], "inicio": j["inicio"].isoformat() if j["inicio"] else None,
+        "fim": j["fim"].isoformat(), "meta": j["meta"],
+        "membros": [{"tag": m["tag"], "nome": m["nome"], "pontos": m["pontos"]} for m in j["membros"]],
+    }, ensure_ascii=False, indent=2), encoding="utf-8")
+    return arquivo
 
 
 def registrar_situacao(cfg, a: dict) -> Path:
@@ -624,7 +739,7 @@ def registrar_situacao(cfg, a: dict) -> Path:
     arquivo.parent.mkdir(parents=True, exist_ok=True)
     membros = [
         {"tag": f["tag"], "nome": f["nome"], "status": f["status"], "pontos": f["pontos"],
-         "faltas": [x["texto"] for x in f["faltas"]]}
+         "faltas": [r["linha"] for r in f["faltas_resumo"]]}
         for f in a["situacao"] if f["status"] != "em_dia"
     ]
     arquivo.write_text(json.dumps({"atualizado_em": a["agora"].isoformat(), "membros": membros},
@@ -664,7 +779,13 @@ def analisar(cfg) -> dict:
     chave_mes = f"{inicio_local:%Y-%m}"
 
     ordem_status = {"risco": 0, "atencao": 1, "em_dia": 2}
+    for f in fichas.values():
+        f["faltas_resumo"] = _resumir_faltas(f["faltas"], fuso)
     situacao = sorted(fichas.values(), key=lambda f: (ordem_status[f["status"]], -f["pontos"], f["nome"].lower()))
+    regras["_fuso"] = fuso
+    linhas = _linhas_do_tempo(pasta, cfg.pasta_manual, fichas, cfg.clan_tag, regras)
+    for tag, f in fichas.items():
+        f["linhas"] = linhas[tag]
 
     return {
         "temporada": {"inicio": inicio, "mes": mes, "chave": chave_mes},
@@ -673,7 +794,8 @@ def analisar(cfg) -> dict:
         "jogos": jogos,
         "url_atualizar": cfg.url_atualizar,
         "lideranca": {**_lideranca(pasta, fichas, regras, agora),
-                      "reincidentes": _reincidentes(pasta, situacao, chave_mes)},
+                      "historico_mensal": _historico_mensal(pasta, situacao, chave_mes),
+                      "recorrentes": _recorrentes(fichas, linhas, regras)},
         "agora": agora,
         "coletado_em": datetime.fromisoformat(cla["_coletado_em"]),
         "fuso": cfg.fuso_horario_utc,

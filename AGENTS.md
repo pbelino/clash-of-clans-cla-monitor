@@ -71,8 +71,11 @@ Além das pendências por evento, `analise.py` monta uma **ficha por membro** da
 posição, doadores, saque no Raide, medalhas bônus da Liga, fiéis) e as **sugestões para a
 liderança** (promoção a Ancião, possíveis rushados via `/players/{tag}` coletado 1x por dia,
 entradas e saídas). Como as faltas zeram todo mês, `registrar_situacao` grava em
-`dados/historico/situacao/AAAA-MM.json` quem não estava em dia, e `_reincidentes` mostra quem
-já ficou em "Conversar" (status `risco`) em qualquer mês. Critérios marcados com `penalidades.provisorio: true` aparecem como
+`dados/historico/situacao/AAAA-MM.json` quem não estava em dia; `_historico_mensal` mostra quem
+repete mês a mês. `_linhas_do_tempo` monta os últimos N eventos de cada tipo por membro (bolinhas
+no painel) e `_recorrentes` lista quem faltou em vários deles, sem olhar o mês. Faltas repetidas
+no mês são agrupadas por `_resumir_faltas` ("não participou do Raide 3x (07, 14 e 28/12)").
+`registrar_jogos` arquiva os Jogos do Clã encerrados em `dados/historico/jogos/`. Critérios marcados com `penalidades.provisorio: true` aparecem como
 provisórios no painel.
 
 (*) Depois que o Raide acaba, a API deixa de mandar a lista `members`. A coleta guarda a

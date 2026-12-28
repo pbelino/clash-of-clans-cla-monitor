@@ -13,7 +13,7 @@ Requer Python 3.10+ e nada mais (só biblioteca padrão).
 
 import argparse
 
-from cocmon.analise import analisar, registrar_situacao
+from cocmon.analise import analisar, registrar_jogos, registrar_situacao
 from cocmon.api import criar_cliente
 from cocmon.coleta import coletar
 from cocmon.config import carregar_config
@@ -25,6 +25,8 @@ def gerar_saidas(cfg) -> None:
     """Analisa os dados uma vez e escreve as três saídas."""
     analise = analisar(cfg)
     registrar_situacao(cfg, analise)  # guarda quem não está em dia, mês a mês
+    if registrar_jogos(cfg, analise):  # arquiva os Jogos do Clã encerrados
+        analise = analisar(cfg)        # reanalisa para a linha do tempo já incluir esses Jogos
     texto_whatsapp = gerar_whatsapp(analise)
     blocos_whatsapp = gerar_blocos_whatsapp(analise)
 

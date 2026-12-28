@@ -19,7 +19,7 @@ from html import escape
 from urllib.parse import quote
 
 from .analise import fmt_data
-from .relatorio import RESULTADO_TXT, STATUS
+from .relatorio import NOMES_EVENTO, RESULTADO_TXT, STATUS
 
 CSS = """
 :root{--bg:#12141c;--card:#1c2030;--line:#2b3046;--txt:#e9ecf5;--sub:#9aa3bd;
@@ -66,6 +66,10 @@ h2 .cobrar{margin-left:0}
 li .m{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:4px}
 .wa-mini{font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px;background:#25d366;color:#08210f;text-decoration:none;white-space:nowrap}
 h3.grupo{display:flex;justify-content:space-between;align-items:center}
+.tl{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:5px;font-size:12px;color:var(--sub)}
+.tl b{font-weight:600;margin-right:3px}
+.tl i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:2px;vertical-align:-1px}
+.tl i.ok{background:var(--verde)}.tl i.meio{background:var(--lar)}.tl i.falta{background:var(--verm)}
 details{margin-top:10px}summary{cursor:pointer;color:var(--sub);font-size:14px}
 footer{color:var(--sub);font-size:12px;text-align:center;margin-top:18px}
 """
@@ -145,6 +149,19 @@ def _pendencias_guerra(pendencias: list[dict], cobranca: dict | None = None) -> 
              por_nome.get(p["nome"])) for p in pendencias]
 
 
+def _linha_do_tempo(linhas: dict) -> str:
+    """
+    Bolinhas dos últimos eventos de cada tipo, da mais antiga para a mais nova:
+    verde = cumpriu, laranja = parcial, vermelho = faltou. A data aparece ao tocar/passar o mouse.
+    """
+    partes = []
+    for tipo, eventos in linhas.items():
+        if eventos:
+            bolas = "".join(f'<i class="{e["res"]}" title="{_e(e["data"])}"></i>' for e in eventos)
+            partes.append(f"<span><b>{NOMES_EVENTO[tipo]}</b>{bolas}</span>")
+    return f'<div class="tl">{"".join(partes)}</div>' if partes else ""
+
+
 def _milhar(n: int) -> str:
     return f"{n:,}".replace(",", ".")
 
@@ -193,10 +210,10 @@ def _bloco_situacao(a: dict, wa: dict) -> str:
              + "</div>")
 
     def membro(f):
-        faltas = "; ".join(x["texto"] for x in f["faltas"])
+        faltas = "; ".join(r["linha"] for r in f["faltas_resumo"])
         return (f'<div class="membro"><div class="topo"><span>{_e(f["nome"])}</span>'
                 f'<span class="st-{f["status"]}">{STATUS[f["status"]]["emoji"]} {f["pontos"]} pt</span></div>'
-                f'<div class="faltas">{_e(faltas)}</div></div>')
+                f'<div class="faltas">{_e(faltas)}</div>{_linha_do_tempo(f["linhas"])}</div>')
 
     com_falta = [f for f in sit if f["status"] != "em_dia"]
     corpo += "".join(membro(f) for f in com_falta) if com_falta else '<p class="vazio">✓ Todo mundo em dia</p>'
@@ -308,17 +325,30 @@ def _bloco_lideranca(a: dict) -> str:
               'da média dos outros membros do mesmo CV. Critério provisório.</p>')
     blocos.append(_secao("🧱 Possíveis rushados", "", "", corpo))
 
-    rein = l["reincidentes"]
+    reg = a["regras"]
+    rec = l["recorrentes"]
     corpo = "".join(
         f'<div class="membro"><div class="topo"><span>{_e(r["nome"])}</span>'
-        f'<span class="st-risco">{r["vezes"]}x · {_e(", ".join(r["meses"]))}</span></div>'
+        f'<span class="st-atencao">{r["total"]} falta(s)</span></div>{_linha_do_tempo(r["linhas"])}</div>'
+        for r in rec
+    ) if rec else '<p class="vazio">✓ Ninguém faltando com frequência</p>'
+    corpo += (f'<p class="nota">Quem faltou em {reg["recorrencia_minimo_faltas"]}+ dos últimos '
+              f'{reg["recorrencia_ultimos_eventos"]} eventos de algum tipo, mesmo virando o mês. '
+              '🟢 cumpriu · 🟠 parcial · 🔴 faltou (toque na bolinha para ver a data).</p>')
+    blocos.append(_secao("🔁 Faltas recorrentes", f"últimos {reg['recorrencia_ultimos_eventos']}", "", corpo))
+
+    hist = l["historico_mensal"]
+    corpo = "".join(
+        f'<div class="membro"><div class="topo"><span>{_e(r["nome"])}</span>'
+        f'<span>{" ".join(_e(m["mes"]) + " " + STATUS[m["status"]]["emoji"] for m in r["linha"])}</span></div>'
         f'<div class="faltas">Último ({_e(r["ultimo"]["mes_txt"])}, {r["ultimo"]["pontos"]} pt): '
         f'{_e("; ".join(r["ultimo"]["motivos"]))}</div></div>'
-        for r in rein
-    ) if rein else '<p class="vazio">✓ Ninguém precisou conversar até agora</p>'
-    corpo += ('<p class="nota">Fica guardado mesmo depois que as faltas zeram no dia 1, '
-              'para enxergar quem repete.</p>')
-    blocos.append(_secao(f"📒 Histórico: {STATUS['risco']['nome']}", "", "", corpo))
+        for r in hist
+    ) if hist else '<p class="vazio">✓ Ninguém repetindo mês a mês</p>'
+    corpo += ('<p class="nota">Meses em que a pessoa não ficou em dia (🟡 atenção, 🔴 conversar). Aparece quem '
+              'já chegou em "conversar" ou ficou fora do em dia em 2+ meses. Fica guardado mesmo depois '
+              'que as faltas zeram no dia 1.</p>')
+    blocos.append(_secao("📒 Histórico mensal", "", "", corpo))
 
     mov = l["movimentacao"]
     corpo = _lista([(e["nome"], f"{e['tipo']} em {e['data'][8:10]}/{e['data'][5:7]}", "g" if e["tipo"] == "entrou" else "x")

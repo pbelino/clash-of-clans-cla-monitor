@@ -19,7 +19,18 @@ STATUS = {
 
 
 def _faltas_txt(ficha: dict) -> str:
-    return "; ".join(f["texto"] for f in ficha["faltas"])
+    """Faltas agrupadas: "não participou do Raide 2x (21 e 28/12); guerra sem ataque (24/12)"."""
+    return "; ".join(r["linha"] for r in ficha["faltas_resumo"])
+
+
+ICONES_EVENTO = {"ok": "✓", "meio": "½", "falta": "✗"}
+NOMES_EVENTO = {"guerra": "Guerra", "liga": "Liga", "raide": "Raide", "jogos": "Jogos"}
+
+
+def linha_do_tempo_txt(linhas: dict) -> str:
+    """{"raide": [ok, falta, ok]} -> "Raide ✓✗✓" (do mais antigo ao mais novo)."""
+    return " · ".join(f"{NOMES_EVENTO[t]} " + "".join(ICONES_EVENTO[e["res"]] for e in evs)
+                      for t, evs in linhas.items() if evs)
 
 
 # ---------------------------------------------------------------------------
@@ -152,11 +163,15 @@ def gerar_markdown(a: dict) -> str:
               "da média do mesmo CV)\n\n")
     texto += _tabela(["Membro", "CV", "Soma dos heróis", "Média do CV", "%"],
                      [[r["nome"], r["cv"], r["herois"], r["media_cv"], r["percentual"]] for r in l["rushados"]])
-    texto += f"\n### Histórico de quem precisou conversar ({STATUS['risco']['nome']})\n\n"
-    texto += _tabela(["Membro", "Vezes", "Meses", "Último motivo"],
-                     [[r["nome"], r["vezes"], ", ".join(r["meses"]),
+    n = a["regras"]["recorrencia_ultimos_eventos"]
+    texto += f"\n### Faltas recorrentes (últimos {n} eventos, sem olhar o mês)\n\n"
+    texto += _tabela(["Membro", "Últimos eventos (✓ ok · ½ parcial · ✗ faltou)"],
+                     [[r["nome"], linha_do_tempo_txt(r["linhas"])] for r in l["recorrentes"]])
+    texto += "\n### Histórico mensal (🟡 atenção · 🔴 conversar)\n\n"
+    texto += _tabela(["Membro", "Meses", "Último motivo"],
+                     [[r["nome"], " · ".join(f"{m['mes']} {STATUS[m['status']]['emoji']}" for m in r["linha"]),
                        f"{r['ultimo']['mes_txt']}: {r['ultimo']['pontos']} pt — " + "; ".join(r["ultimo"]["motivos"])]
-                      for r in l["reincidentes"]])
+                      for r in l["historico_mensal"]])
     texto += "\n### Entradas e saídas (7 dias)\n\n"
     texto += _tabela(["Data", "Membro", "Movimento"], [[e["data"], e["nome"], e["tipo"]] for e in l["movimentacao"]])
     partes.append(texto)
