@@ -1,10 +1,10 @@
 # Relatório do clã
 
-_Atualizado em 28/12 05:16 (UTC-3)_
+_Atualizado em 28/12 09:08 (UTC-3)_
 
 ## Seinão? (#2C829YRCP)
 
-- Nível 13 · 44/50 membros
+- Nível 13 · 45/50 membros
 - Liga de guerra: Cristal II · Liga da capital: Cristal I
 - Guerras: 73 vitórias, sequência atual 0
 
@@ -28,26 +28,18 @@ Atenção a partir de 2 pt · conversar a partir de 5 pt
 | 🟡 Atenção | BILLY | 3 | guerra sem ataque; abaixo da meta nos Jogos do Clã |
 | 🟡 Atenção | BAGULA | 2 | não participou do Raide; abaixo da meta nos Jogos do Clã |
 | 🟡 Atenção | Ed1984 | 2 | guerra sem ataque |
-| 🟡 Atenção | ErikVelho | 2 | não participou do Raide; abaixo da meta nos Jogos do Clã |
 | 🟡 Atenção | Flø$t@67 | 2 | não participou do Raide; abaixo da meta nos Jogos do Clã |
 | 🟡 Atenção | GOOD OF WAR | 2 | não participou do Raide; abaixo da meta nos Jogos do Clã |
 | 🟡 Atenção | GUIND.IGLIO | 2 | não participou do Raide; abaixo da meta nos Jogos do Clã |
-| 🟡 Atenção | HelyTKD | 2 | não participou do Raide; abaixo da meta nos Jogos do Clã |
-| 🟡 Atenção | jusbins | 2 | não participou do Raide; abaixo da meta nos Jogos do Clã |
-| 🟡 Atenção | Leo e teh | 2 | não participou do Raide; abaixo da meta nos Jogos do Clã |
 | 🟡 Atenção | MAGIOLO | 2 | não participou do Raide; abaixo da meta nos Jogos do Clã |
-| 🟡 Atenção | michel | 2 | não participou do Raide; abaixo da meta nos Jogos do Clã |
-| 🟡 Atenção | PEDRO _RT | 2 | não participou do Raide; abaixo da meta nos Jogos do Clã |
 | 🟡 Atenção | R31GT0M4T3 | 2 | não participou do Raide; abaixo da meta nos Jogos do Clã |
 | 🟡 Atenção | Rei macaco | 2 | não participou do Raide; abaixo da meta nos Jogos do Clã |
 | 🟡 Atenção | Soap | 2 | não participou do Raide; abaixo da meta nos Jogos do Clã |
 | 🟡 Atenção | Sóquesei! | 2 | guerra sem ataque |
-| 🟡 Atenção | TOMAZZO_RT | 2 | não participou do Raide; abaixo da meta nos Jogos do Clã |
 | 🟡 Atenção | victor | 2 | não participou do Raide; abaixo da meta nos Jogos do Clã |
 | 🟡 Atenção | VWB | 2 | não participou do Raide; abaixo da meta nos Jogos do Clã |
-| 🟡 Atenção | wollverine | 2 | não participou do Raide; abaixo da meta nos Jogos do Clã |
 
-23 membro(s) em dia.
+32 membro(s) em dia.
 
 ## Guerra atual — Dia de preparação
 
@@ -90,6 +82,7 @@ _O clã não está numa Liga agora._
 | PEDRO _RT | 0 | não participou |
 | michel | 0 | não participou |
 | R31GT0M4T3 | 0 | não participou |
+| Jand BR | 0 | não participou |
 | ErikVelho | 0 | não participou |
 | pimentinha | 0 | não participou |
 | BAGULA | 0 | não participou |
@@ -113,7 +106,7 @@ _Histórico insuficiente (primeiro registro: 2026-12-25)._
 
 ## Jogos do clã
 
-Jogos do Clã de dezembro/2026 · encerrado · total do clã 127150 · 19 bateram a meta de 2000 · pontos atualizados à mão em 27/12 19:48
+Jogos do Clã de dezembro/2026 · encerrado · total do clã 127150 · 19 bateram a meta de 2000 · pontos atualizados à mão em 28/12 09:07
 
 | Membro | Pontos |
 |---|---|
@@ -122,15 +115,16 @@ Jogos do Clã de dezembro/2026 · encerrado · total do clã 127150 · 19 batera
 | victor | 1100 |
 | LES69 | 1050 |
 | Flø$t@67 | 750 |
+| FX MARCÃO | 450 |
 | PrEtInHO | 450 |
 | MAGIOLO | 350 |
-| FX MARCÃO | 150 |
 | GOOD OF WAR | 150 |
 | 6657ty56 | 0 |
 | BILLY | 0 |
 | ErikVelho | 0 |
 | GUIND.IGLIO | 0 |
 | HelyTKD | 0 |
+| Jand BR | 0 |
 | jusbins | 0 |
 | Leo e teh | 0 |
 | michel | 0 |
@@ -168,20 +162,21 @@ _Nada a apontar._
 | Data | Membro | Movimento |
 |---|---|---|
 | 2026-12-28 | Leo e teh | entrou |
-| 2026-12-27 | wollverine | entrou |
-| 2026-12-27 | jusbins | entrou |
-| 2026-12-27 | ErikVelho | entrou |
+| 2026-12-28 | Jand BR | entrou |
 | 2026-12-27 | michel | entrou |
+| 2026-12-27 | ErikVelho | entrou |
 | 2026-12-27 | pimentinha | entrou |
-| 2026-12-27 | Diogo | saiu |
-| 2026-12-27 | Night dream❤️ | saiu |
-| 2026-12-27 | rei Andre | saiu |
-| 2026-12-27 | Ragnar.07 | saiu |
-| 2026-12-27 | joaojed23 | saiu |
-| 2026-12-27 | Tigre | saiu |
+| 2026-12-27 | jusbins | entrou |
+| 2026-12-27 | wollverine | entrou |
 | 2026-12-27 | #Rei Yuri | saiu |
-| 2026-12-26 | joaojed23 | entrou |
-| 2026-12-26 | TOMAZZO_RT | entrou |
-| 2026-12-26 | HelyTKD | entrou |
-| 2026-12-26 | Tigre | entrou |
+| 2026-12-27 | Diogo | saiu |
+| 2026-12-27 | joaojed23 | saiu |
+| 2026-12-27 | Ragnar.07 | saiu |
+| 2026-12-27 | rei Andre | saiu |
+| 2026-12-27 | Tigre | saiu |
+| 2026-12-27 | Night dream❤️ | saiu |
 | 2026-12-26 | PEDRO _RT | entrou |
+| 2026-12-26 | joaojed23 | entrou |
+| 2026-12-26 | Tigre | entrou |
+| 2026-12-26 | HelyTKD | entrou |
+| 2026-12-26 | TOMAZZO_RT | entrou |
