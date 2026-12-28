@@ -1,6 +1,6 @@
 # Relatório do clã
 
-_Atualizado em 28/12 09:08 (UTC-3)_
+_Atualizado em 28/12 16:14 (UTC-3)_
 
 ## Seinão? (#2C829YRCP)
 
@@ -14,10 +14,10 @@ _Atualizado em 28/12 09:08 (UTC-3)_
 |---|---|
 | Mais estrelas na guerra | Flávio Cactos (11), Kaus (11), PrEtInHO (10) |
 | 3 estrelas acima da posição | PrEtInHO (2x), Sr.Smith (1x) |
-| Maiores doadores | - |
+| Maiores doadores | michel (66), TOMAZZO_RT (58), Sóquesei! (53) |
 | Maior saque no Raide | PrEtInHO (27023), Leo e teca ⚔️ (25172), 777J0KER (24315) |
 | Mais pontos nos Jogos do Clã | Leo e teca ⚔️ (10000), Marcos (10000), rodrigues25 (10000) |
-| Fiéis (em dia e participaram) | 6657ty56, 777J0KER, Belinoide, Caraxes, Dupla DoBarulho, Flávio Cactos, FX MARCÃO, Ganhabread, Kaus, Leo e teca ⚔️, Leobr, LES69, Marcos, NARDO, OGEID, pimentinha, PrEtInHO, rodrigues25, Rony, Sr.Smith, THE FURIOS, Wallace Lima, 亗KingPhantom亗 |
+| Fiéis (em dia e participaram) | 6657ty56, 777J0KER, Belinoide, Caraxes, Dupla DoBarulho, Flávio Cactos, FX MARCÃO, Ganhabread, Kaus, Leo e teca ⚔️, LES69, Marcos, NARDO, OGEID, pimentinha, PrEtInHO, rodrigues25, Rony, Sr.Smith, THE FURIOS, Wallace Lima, 亗KingPhantom亗 |
 
 ## Situação dos membros (dezembro)
 
@@ -71,8 +71,8 @@ _O clã não está numa Liga agora._
 | wollverine | 0 | não participou |
 | GUIND.IGLIO | 0 | não participou |
 | Flø$t@67 | 0 | não participou |
-| jusbins | 0 | não participou |
 | VWB | 0 | não participou |
+| jusbins | 0 | não participou |
 | Soap | 0 | não participou |
 | Rei macaco | 0 | não participou |
 | victor | 0 | não participou |
@@ -82,9 +82,10 @@ _O clã não está numa Liga agora._
 | PEDRO _RT | 0 | não participou |
 | michel | 0 | não participou |
 | R31GT0M4T3 | 0 | não participou |
-| Jand BR | 0 | não participou |
-| ErikVelho | 0 | não participou |
+| Jander | 0 | não participou |
 | pimentinha | 0 | não participou |
+| Peba Clash | 0 | não participou |
+| ErikVelho | 0 | não participou |
 | BAGULA | 0 | não participou |
 | Leo e teh | 0 | não participou |
 | MAGIOLO | 0 | não participou |
@@ -106,7 +107,7 @@ _Histórico insuficiente (primeiro registro: 2026-12-25)._
 
 ## Jogos do clã
 
-Jogos do Clã de dezembro/2026 · encerrado · total do clã 127150 · 19 bateram a meta de 2000 · pontos atualizados à mão em 28/12 09:07
+Jogos do Clã de dezembro/2026 · encerrado · total do clã 127150 · 18 bateram a meta de 2000 · pontos atualizados à mão em 28/12 09:07
 
 | Membro | Pontos |
 |---|---|
@@ -124,10 +125,11 @@ Jogos do Clã de dezembro/2026 · encerrado · total do clã 127150 · 19 batera
 | ErikVelho | 0 |
 | GUIND.IGLIO | 0 |
 | HelyTKD | 0 |
-| Jand BR | 0 |
+| Jander | 0 |
 | jusbins | 0 |
 | Leo e teh | 0 |
 | michel | 0 |
+| Peba Clash | 0 |
 | PEDRO _RT | 0 |
 | R31GT0M4T3 | 0 |
 | Rei macaco | 0 |
@@ -149,7 +151,6 @@ _Precisa de 15 dias de histórico (desde 2026-12-25)._
 |---|---|---|---|---|
 | LES69 | 16 | 152 | 303 | 50 |
 | FX MARCÃO | 16 | 155 | 302 | 51 |
-| Leobr | 12 | 96 | 173 | 55 |
 | 777J0KER | 15 | 212 | 330 | 64 |
 | 6657ty56 | 16 | 208 | 298 | 70 |
 
@@ -162,21 +163,23 @@ _Nada a apontar._
 | Data | Membro | Movimento |
 |---|---|---|
 | 2026-12-28 | Leo e teh | entrou |
-| 2026-12-28 | Jand BR | entrou |
+| 2026-12-28 | Jander | entrou |
+| 2026-12-28 | Peba Clash | entrou |
+| 2026-12-28 | Leobr | saiu |
+| 2026-12-27 | pimentinha | entrou |
+| 2026-12-27 | wollverine | entrou |
 | 2026-12-27 | michel | entrou |
 | 2026-12-27 | ErikVelho | entrou |
-| 2026-12-27 | pimentinha | entrou |
 | 2026-12-27 | jusbins | entrou |
-| 2026-12-27 | wollverine | entrou |
-| 2026-12-27 | #Rei Yuri | saiu |
-| 2026-12-27 | Diogo | saiu |
-| 2026-12-27 | joaojed23 | saiu |
 | 2026-12-27 | Ragnar.07 | saiu |
-| 2026-12-27 | rei Andre | saiu |
-| 2026-12-27 | Tigre | saiu |
 | 2026-12-27 | Night dream❤️ | saiu |
+| 2026-12-27 | joaojed23 | saiu |
+| 2026-12-27 | Tigre | saiu |
+| 2026-12-27 | #Rei Yuri | saiu |
+| 2026-12-27 | rei Andre | saiu |
+| 2026-12-27 | Diogo | saiu |
+| 2026-12-26 | TOMAZZO_RT | entrou |
 | 2026-12-26 | PEDRO _RT | entrou |
 | 2026-12-26 | joaojed23 | entrou |
-| 2026-12-26 | Tigre | entrou |
 | 2026-12-26 | HelyTKD | entrou |
-| 2026-12-26 | TOMAZZO_RT | entrou |
+| 2026-12-26 | Tigre | entrou |
