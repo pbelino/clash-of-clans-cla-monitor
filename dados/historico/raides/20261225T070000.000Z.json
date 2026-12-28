@@ -1,14 +1,22 @@
 {
-  "state": "ongoing",
+  "state": "ended",
   "startTime": "20261225T070000.000Z",
   "endTime": "20261228T070000.000Z",
-  "capitalTotalLoot": 364843,
+  "capitalTotalLoot": 399077,
   "raidsCompleted": 5,
-  "totalAttacks": 115,
-  "enemyDistrictsDestroyed": 40,
-  "offensiveReward": 0,
-  "defensiveReward": 0,
+  "totalAttacks": 130,
+  "enemyDistrictsDestroyed": 44,
+  "offensiveReward": 158,
+  "defensiveReward": 128,
   "members": [
+    {
+      "tag": "#Q9U2RCP8Y",
+      "name": "FX MARCÃO",
+      "attacks": 6,
+      "attackLimit": 5,
+      "bonusAttackLimit": 1,
+      "capitalResourcesLooted": 10434
+    },
     {
       "tag": "#GJ2CUVV8Y",
       "name": "rodrigues25",
@@ -122,6 +130,14 @@
       "capitalResourcesLooted": 16966
     },
     {
+      "tag": "#R9J2GUYQC",
+      "name": "OGEID",
+      "attacks": 6,
+      "attackLimit": 5,
+      "bonusAttackLimit": 1,
+      "capitalResourcesLooted": 18090
+    },
+    {
       "tag": "#YGJRPCURU",
       "name": "Caraxes",
       "attacks": 6,
@@ -160,6 +176,14 @@
       "attackLimit": 5,
       "bonusAttackLimit": 1,
       "capitalResourcesLooted": 15417
+    },
+    {
+      "tag": "#G9Y9U22VP",
+      "name": "LES69",
+      "attacks": 3,
+      "attackLimit": 5,
+      "bonusAttackLimit": 0,
+      "capitalResourcesLooted": 5710
     },
     {
       "tag": "#L82Q9Q9G9",
@@ -1494,36 +1518,114 @@
           "medium": "https://api-assets.clashofclans.com/badges/200/GPi6bA0ML5bbuENmJJ4hAM4mlPzsGK56xDn005mfSHE.png"
         }
       },
-      "attackCount": 10,
+      "attackCount": 25,
       "districtCount": 9,
-      "districtsDestroyed": 4,
+      "districtsDestroyed": 8,
       "districts": [
         {
           "id": 70000000,
           "name": "Capital Peak",
           "districtHallLevel": 9,
-          "destructionPercent": 0,
+          "destructionPercent": 23,
           "stars": 0,
-          "attackCount": 0,
-          "totalLooted": 0
+          "attackCount": 2,
+          "totalLooted": 1800,
+          "attacks": [
+            {
+              "attacker": {
+                "tag": "#Q9U2RCP8Y",
+                "name": "FX MARCÃO"
+              },
+              "destructionPercent": 23,
+              "stars": 0
+            },
+            {
+              "attacker": {
+                "tag": "#Q9U2RCP8Y",
+                "name": "FX MARCÃO"
+              },
+              "destructionPercent": 19,
+              "stars": 0
+            }
+          ]
         },
         {
           "id": 70000001,
           "name": "Barbarian Camp",
           "districtHallLevel": 5,
-          "destructionPercent": 0,
-          "stars": 0,
-          "attackCount": 0,
-          "totalLooted": 0
+          "destructionPercent": 100,
+          "stars": 3,
+          "attackCount": 4,
+          "totalLooted": 11045,
+          "attacks": [
+            {
+              "attacker": {
+                "tag": "#Q9U2RCP8Y",
+                "name": "FX MARCÃO"
+              },
+              "destructionPercent": 100,
+              "stars": 3
+            },
+            {
+              "attacker": {
+                "tag": "#Q9U2RCP8Y",
+                "name": "FX MARCÃO"
+              },
+              "destructionPercent": 98,
+              "stars": 2
+            },
+            {
+              "attacker": {
+                "tag": "#R9J2GUYQC",
+                "name": "OGEID"
+              },
+              "destructionPercent": 60,
+              "stars": 2
+            },
+            {
+              "attacker": {
+                "tag": "#R9J2GUYQC",
+                "name": "OGEID"
+              },
+              "destructionPercent": 19,
+              "stars": 0
+            }
+          ]
         },
         {
           "id": 70000002,
           "name": "Wizard Valley",
           "districtHallLevel": 4,
-          "destructionPercent": 0,
-          "stars": 0,
-          "attackCount": 0,
-          "totalLooted": 0
+          "destructionPercent": 100,
+          "stars": 3,
+          "attackCount": 3,
+          "totalLooted": 8670,
+          "attacks": [
+            {
+              "attacker": {
+                "tag": "#R9J2GUYQC",
+                "name": "OGEID"
+              },
+              "destructionPercent": 100,
+              "stars": 3
+            },
+            {
+              "attacker": {
+                "tag": "#R9J2GUYQC",
+                "name": "OGEID"
+              },
+              "destructionPercent": 80,
+              "stars": 2
+            },
+            {
+              "attacker": {
+                "tag": "#R9J2GUYQC",
+                "name": "OGEID"
+              },
+              "destructionPercent": 31,
+              "stars": 0
+            }
+          ]
         },
         {
           "id": 70000003,
@@ -1583,20 +1685,70 @@
           "id": 70000005,
           "name": "Dragon Cliffs",
           "districtHallLevel": 4,
-          "destructionPercent": 0,
-          "stars": 0,
-          "attackCount": 0,
-          "totalLooted": 0
+          "destructionPercent": 100,
+          "stars": 3,
+          "attackCount": 4,
+          "totalLooted": 8235,
+          "attacks": [
+            {
+              "attacker": {
+                "tag": "#R9J2GUYQC",
+                "name": "OGEID"
+              },
+              "destructionPercent": 100,
+              "stars": 3
+            },
+            {
+              "attacker": {
+                "tag": "#G9Y9U22VP",
+                "name": "LES69"
+              },
+              "destructionPercent": 69,
+              "stars": 2
+            },
+            {
+              "attacker": {
+                "tag": "#G9Y9U22VP",
+                "name": "LES69"
+              },
+              "destructionPercent": 50,
+              "stars": 2
+            },
+            {
+              "attacker": {
+                "tag": "#G9Y9U22VP",
+                "name": "LES69"
+              },
+              "destructionPercent": 25,
+              "stars": 0
+            }
+          ]
         },
         {
           "id": 70000006,
           "name": "Golem Quarry",
           "districtHallLevel": 4,
-          "destructionPercent": 53,
-          "stars": 2,
-          "attackCount": 2,
-          "totalLooted": 4735,
+          "destructionPercent": 100,
+          "stars": 3,
+          "attackCount": 4,
+          "totalLooted": 9219,
           "attacks": [
+            {
+              "attacker": {
+                "tag": "#Q9U2RCP8Y",
+                "name": "FX MARCÃO"
+              },
+              "destructionPercent": 100,
+              "stars": 3
+            },
+            {
+              "attacker": {
+                "tag": "#Q9U2RCP8Y",
+                "name": "FX MARCÃO"
+              },
+              "destructionPercent": 82,
+              "stars": 2
+            },
             {
               "attacker": {
                 "tag": "#G80ULGCYG",

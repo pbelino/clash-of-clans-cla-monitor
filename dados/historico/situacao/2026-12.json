@@ -1,13 +1,24 @@
 {
-  "atualizado_em": "2026-12-28T01:13:13.624185+00:00",
+  "atualizado_em": "2026-12-28T08:16:15.366366+00:00",
   "membros": [
     {
       "tag": "#QJ8RV0JQV",
       "nome": "BILLY",
       "status": "atencao",
+      "pontos": 3,
+      "faltas": [
+        "guerra sem ataque",
+        "abaixo da meta nos Jogos do Clã"
+      ]
+    },
+    {
+      "tag": "#QJJV2YGRQ",
+      "nome": "BAGULA",
+      "status": "atencao",
       "pontos": 2,
       "faltas": [
-        "guerra sem ataque"
+        "não participou do Raide",
+        "abaixo da meta nos Jogos do Clã"
       ]
     },
     {
@@ -20,12 +31,182 @@
       ]
     },
     {
+      "tag": "#GCGVLLC9C",
+      "nome": "ErikVelho",
+      "status": "atencao",
+      "pontos": 2,
+      "faltas": [
+        "não participou do Raide",
+        "abaixo da meta nos Jogos do Clã"
+      ]
+    },
+    {
+      "tag": "#L90YYRU90",
+      "nome": "Flø$t@67",
+      "status": "atencao",
+      "pontos": 2,
+      "faltas": [
+        "não participou do Raide",
+        "abaixo da meta nos Jogos do Clã"
+      ]
+    },
+    {
+      "tag": "#QJVCVUUVR",
+      "nome": "GOOD OF WAR",
+      "status": "atencao",
+      "pontos": 2,
+      "faltas": [
+        "não participou do Raide",
+        "abaixo da meta nos Jogos do Clã"
+      ]
+    },
+    {
+      "tag": "#8JRRJJYRP",
+      "nome": "GUIND.IGLIO",
+      "status": "atencao",
+      "pontos": 2,
+      "faltas": [
+        "não participou do Raide",
+        "abaixo da meta nos Jogos do Clã"
+      ]
+    },
+    {
+      "tag": "#2R9L0G9UU",
+      "nome": "HelyTKD",
+      "status": "atencao",
+      "pontos": 2,
+      "faltas": [
+        "não participou do Raide",
+        "abaixo da meta nos Jogos do Clã"
+      ]
+    },
+    {
+      "tag": "#Y8PU9VP28",
+      "nome": "jusbins",
+      "status": "atencao",
+      "pontos": 2,
+      "faltas": [
+        "não participou do Raide",
+        "abaixo da meta nos Jogos do Clã"
+      ]
+    },
+    {
+      "tag": "#Q28VC8CY9",
+      "nome": "Leo e teh",
+      "status": "atencao",
+      "pontos": 2,
+      "faltas": [
+        "não participou do Raide",
+        "abaixo da meta nos Jogos do Clã"
+      ]
+    },
+    {
+      "tag": "#2JYC9C2GC",
+      "nome": "MAGIOLO",
+      "status": "atencao",
+      "pontos": 2,
+      "faltas": [
+        "não participou do Raide",
+        "abaixo da meta nos Jogos do Clã"
+      ]
+    },
+    {
+      "tag": "#898CUJCJ",
+      "nome": "michel",
+      "status": "atencao",
+      "pontos": 2,
+      "faltas": [
+        "não participou do Raide",
+        "abaixo da meta nos Jogos do Clã"
+      ]
+    },
+    {
+      "tag": "#G0J990J2Q",
+      "nome": "PEDRO _RT",
+      "status": "atencao",
+      "pontos": 2,
+      "faltas": [
+        "não participou do Raide",
+        "abaixo da meta nos Jogos do Clã"
+      ]
+    },
+    {
+      "tag": "#QQCPQ80RY",
+      "nome": "R31GT0M4T3",
+      "status": "atencao",
+      "pontos": 2,
+      "faltas": [
+        "não participou do Raide",
+        "abaixo da meta nos Jogos do Clã"
+      ]
+    },
+    {
+      "tag": "#G89LJL2RU",
+      "nome": "Rei macaco",
+      "status": "atencao",
+      "pontos": 2,
+      "faltas": [
+        "não participou do Raide",
+        "abaixo da meta nos Jogos do Clã"
+      ]
+    },
+    {
+      "tag": "#9P0UL92GV",
+      "nome": "Soap",
+      "status": "atencao",
+      "pontos": 2,
+      "faltas": [
+        "não participou do Raide",
+        "abaixo da meta nos Jogos do Clã"
+      ]
+    },
+    {
       "tag": "#G80ULGCYG",
       "nome": "Sóquesei!",
       "status": "atencao",
       "pontos": 2,
       "faltas": [
         "guerra sem ataque"
+      ]
+    },
+    {
+      "tag": "#QUJ0PPL02",
+      "nome": "TOMAZZO_RT",
+      "status": "atencao",
+      "pontos": 2,
+      "faltas": [
+        "não participou do Raide",
+        "abaixo da meta nos Jogos do Clã"
+      ]
+    },
+    {
+      "tag": "#PGUCJC02V",
+      "nome": "victor",
+      "status": "atencao",
+      "pontos": 2,
+      "faltas": [
+        "não participou do Raide",
+        "abaixo da meta nos Jogos do Clã"
+      ]
+    },
+    {
+      "tag": "#Q8GQ9QUVY",
+      "nome": "VWB",
+      "status": "atencao",
+      "pontos": 2,
+      "faltas": [
+        "não participou do Raide",
+        "abaixo da meta nos Jogos do Clã"
+      ]
+    },
+    {
+      "tag": "#9GQC0G9UP",
+      "nome": "wollverine",
+      "status": "atencao",
+      "pontos": 2,
+      "faltas": [
+        "não participou do Raide",
+        "abaixo da meta nos Jogos do Clã"
       ]
     }
   ]

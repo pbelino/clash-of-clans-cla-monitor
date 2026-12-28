@@ -1,35 +1,25 @@
 {
-  "coletado_em": "2026-12-28T01:13:13.094452+00:00",
+  "coletado_em": "2026-12-28T08:16:13.479128+00:00",
   "membros": [
     {
       "tag": "#GQGUP9UGG",
       "nome": "Ed1984",
       "cargo": "coLeader",
       "cv": 19,
-      "trofeus": 833,
+      "trofeus": 0,
       "trofeus_construtor": 4494,
-      "doou": 1171,
-      "recebeu": 2801
-    },
-    {
-      "tag": "#G80ULGCYG",
-      "nome": "Sóquesei!",
-      "cargo": "leader",
-      "cv": 18,
-      "trofeus": 455,
-      "trofeus_construtor": 3377,
-      "doou": 2662,
-      "recebeu": 355
+      "doou": 0,
+      "recebeu": 0
     },
     {
       "tag": "#9V0JVRCJ",
       "nome": "Belinoide",
       "cargo": "coLeader",
       "cv": 19,
-      "trofeus": 601,
+      "trofeus": 0,
       "trofeus_construtor": 4798,
-      "doou": 2910,
-      "recebeu": 256
+      "doou": 0,
+      "recebeu": 0
     },
     {
       "tag": "#2CCVJVGQ",
@@ -38,7 +28,17 @@
       "cv": 17,
       "trofeus": 0,
       "trofeus_construtor": 3702,
-      "doou": 741,
+      "doou": 0,
+      "recebeu": 0
+    },
+    {
+      "tag": "#G80ULGCYG",
+      "nome": "Sóquesei!",
+      "cargo": "leader",
+      "cv": 18,
+      "trofeus": 0,
+      "trofeus_construtor": 3377,
+      "doou": 0,
       "recebeu": 0
     },
     {
@@ -46,9 +46,9 @@
       "nome": "Flávio Cactos",
       "cargo": "coLeader",
       "cv": 16,
-      "trofeus": 407,
+      "trofeus": 0,
       "trofeus_construtor": 2985,
-      "doou": 65,
+      "doou": 0,
       "recebeu": 0
     },
     {
@@ -56,19 +56,19 @@
       "nome": "rodrigues25",
       "cargo": "admin",
       "cv": 17,
-      "trofeus": 545,
+      "trofeus": 0,
       "trofeus_construtor": 2784,
-      "doou": 729,
-      "recebeu": 3657
+      "doou": 0,
+      "recebeu": 0
     },
     {
       "tag": "#LCY88UJYU",
       "nome": "Kaus",
       "cargo": "coLeader",
       "cv": 16,
-      "trofeus": 322,
+      "trofeus": 0,
       "trofeus_construtor": 3088,
-      "doou": 122,
+      "doou": 0,
       "recebeu": 0
     },
     {
@@ -76,9 +76,9 @@
       "nome": "Leo e teca ⚔️",
       "cargo": "coLeader",
       "cv": 17,
-      "trofeus": 479,
+      "trofeus": 0,
       "trofeus_construtor": 2374,
-      "doou": 50,
+      "doou": 0,
       "recebeu": 0
     },
     {
@@ -86,7 +86,7 @@
       "nome": "wollverine",
       "cargo": "member",
       "cv": 16,
-      "trofeus": 361,
+      "trofeus": 0,
       "trofeus_construtor": 3741,
       "doou": 0,
       "recebeu": 0
@@ -98,18 +98,18 @@
       "cv": 15,
       "trofeus": 0,
       "trofeus_construtor": 3424,
-      "doou": 133,
-      "recebeu": 1091
+      "doou": 0,
+      "recebeu": 0
     },
     {
       "tag": "#89VGPR88U",
       "nome": "Sr.Smith",
       "cargo": "admin",
       "cv": 16,
-      "trofeus": 558,
+      "trofeus": 0,
       "trofeus_construtor": 1878,
-      "doou": 630,
-      "recebeu": 347
+      "doou": 0,
+      "recebeu": 0
     },
     {
       "tag": "#L90YYRU90",
@@ -118,8 +118,8 @@
       "cv": 15,
       "trofeus": 0,
       "trofeus_construtor": 2839,
-      "doou": 88,
-      "recebeu": 246
+      "doou": 0,
+      "recebeu": 0
     },
     {
       "tag": "#Y8PU9VP28",
@@ -138,7 +138,7 @@
       "cv": 17,
       "trofeus": 0,
       "trofeus_construtor": 2604,
-      "doou": 53,
+      "doou": 0,
       "recebeu": 0
     },
     {
@@ -146,10 +146,20 @@
       "nome": "777J0KER",
       "cargo": "member",
       "cv": 15,
-      "trofeus": 315,
+      "trofeus": 0,
       "trofeus_construtor": 2827,
-      "doou": 718,
-      "recebeu": 960
+      "doou": 0,
+      "recebeu": 0
+    },
+    {
+      "tag": "#G2VUR8Y02",
+      "nome": "Marcos",
+      "cargo": "admin",
+      "cv": 16,
+      "trofeus": 0,
+      "trofeus_construtor": 3088,
+      "doou": 0,
+      "recebeu": 0
     },
     {
       "tag": "#9P0UL92GV",
@@ -162,23 +172,13 @@
       "recebeu": 0
     },
     {
-      "tag": "#G2VUR8Y02",
-      "nome": "Marcos",
-      "cargo": "admin",
-      "cv": 16,
-      "trofeus": 567,
-      "trofeus_construtor": 3088,
-      "doou": 364,
-      "recebeu": 1802
-    },
-    {
       "tag": "#G9Y9U22VP",
       "nome": "LES69",
       "cargo": "member",
       "cv": 16,
-      "trofeus": 336,
-      "trofeus_construtor": 2031,
-      "doou": 60,
+      "trofeus": 0,
+      "trofeus_construtor": 2081,
+      "doou": 0,
       "recebeu": 0
     },
     {
@@ -186,7 +186,7 @@
       "nome": "FX MARCÃO",
       "cargo": "member",
       "cv": 16,
-      "trofeus": 128,
+      "trofeus": 0,
       "trofeus_construtor": 1543,
       "doou": 0,
       "recebeu": 0
@@ -198,8 +198,8 @@
       "cv": 16,
       "trofeus": 0,
       "trofeus_construtor": 2771,
-      "doou": 58,
-      "recebeu": 45
+      "doou": 0,
+      "recebeu": 0
     },
     {
       "tag": "#G89LJL2RU",
@@ -209,7 +209,7 @@
       "trofeus": 0,
       "trofeus_construtor": 2225,
       "doou": 0,
-      "recebeu": 45
+      "recebeu": 0
     },
     {
       "tag": "#PGUCJC02V",
@@ -218,7 +218,7 @@
       "cv": 16,
       "trofeus": 0,
       "trofeus_construtor": 3218,
-      "doou": 64,
+      "doou": 0,
       "recebeu": 0
     },
     {
@@ -228,8 +228,8 @@
       "cv": 16,
       "trofeus": 0,
       "trofeus_construtor": 3102,
-      "doou": 709,
-      "recebeu": 741
+      "doou": 0,
+      "recebeu": 0
     },
     {
       "tag": "#R9J2GUYQC",
@@ -237,16 +237,16 @@
       "cargo": "admin",
       "cv": 13,
       "trofeus": 0,
-      "trofeus_construtor": 2443,
-      "doou": 595,
-      "recebeu": 841
+      "trofeus_construtor": 2702,
+      "doou": 0,
+      "recebeu": 0
     },
     {
       "tag": "#QJ8RV0JQV",
       "nome": "BILLY",
       "cargo": "admin",
       "cv": 14,
-      "trofeus": 346,
+      "trofeus": 0,
       "trofeus_construtor": 2413,
       "doou": 0,
       "recebeu": 0
@@ -258,7 +258,7 @@
       "cv": 15,
       "trofeus": 0,
       "trofeus_construtor": 2164,
-      "doou": 282,
+      "doou": 0,
       "recebeu": 0
     },
     {
@@ -272,12 +272,12 @@
       "recebeu": 0
     },
     {
-      "tag": "#2R9L0G9UU",
-      "nome": "HelyTKD",
-      "cargo": "member",
+      "tag": "#GJGCL08RJ",
+      "nome": "Ganhabread",
+      "cargo": "admin",
       "cv": 12,
-      "trofeus": 223,
-      "trofeus_construtor": 1863,
+      "trofeus": 0,
+      "trofeus_construtor": 1720,
       "doou": 0,
       "recebeu": 0
     },
@@ -286,20 +286,20 @@
       "nome": "TOMAZZO_RT",
       "cargo": "member",
       "cv": 12,
-      "trofeus": 290,
+      "trofeus": 0,
       "trofeus_construtor": 2051,
-      "doou": 65,
+      "doou": 0,
       "recebeu": 0
     },
     {
-      "tag": "#GJGCL08RJ",
-      "nome": "Ganhabread",
-      "cargo": "admin",
+      "tag": "#2R9L0G9UU",
+      "nome": "HelyTKD",
+      "cargo": "member",
       "cv": 12,
-      "trofeus": 226,
-      "trofeus_construtor": 1720,
-      "doou": 199,
-      "recebeu": 65
+      "trofeus": 0,
+      "trofeus_construtor": 1863,
+      "doou": 0,
+      "recebeu": 0
     },
     {
       "tag": "#YGJRPCURU",
@@ -308,7 +308,7 @@
       "cv": 12,
       "trofeus": 0,
       "trofeus_construtor": 1283,
-      "doou": 361,
+      "doou": 0,
       "recebeu": 0
     },
     {
@@ -316,10 +316,10 @@
       "nome": "PEDRO _RT",
       "cargo": "member",
       "cv": 11,
-      "trofeus": 271,
+      "trofeus": 0,
       "trofeus_construtor": 2436,
       "doou": 0,
-      "recebeu": 66
+      "recebeu": 0
     },
     {
       "tag": "#898CUJCJ",
@@ -332,13 +332,23 @@
       "recebeu": 0
     },
     {
+      "tag": "#GG8CCRUUG",
+      "nome": "Leobr",
+      "cargo": "member",
+      "cv": 12,
+      "trofeus": 0,
+      "trofeus_construtor": 1906,
+      "doou": 0,
+      "recebeu": 0
+    },
+    {
       "tag": "#R9L9JRUY9",
       "nome": "Wallace Lima",
       "cargo": "member",
       "cv": 10,
-      "trofeus": 192,
+      "trofeus": 0,
       "trofeus_construtor": 2532,
-      "doou": 224,
+      "doou": 0,
       "recebeu": 0
     },
     {
@@ -348,17 +358,7 @@
       "cv": 10,
       "trofeus": 0,
       "trofeus_construtor": 1645,
-      "doou": 26,
-      "recebeu": 0
-    },
-    {
-      "tag": "#GG8CCRUUG",
-      "nome": "Leobr",
-      "cargo": "member",
-      "cv": 12,
-      "trofeus": 309,
-      "trofeus_construtor": 1906,
-      "doou": 35,
+      "doou": 0,
       "recebeu": 0
     },
     {
@@ -399,7 +399,17 @@
       "trofeus": 0,
       "trofeus_construtor": 3006,
       "doou": 0,
-      "recebeu": 83
+      "recebeu": 0
+    },
+    {
+      "tag": "#Q28VC8CY9",
+      "nome": "Leo e teh",
+      "cargo": "member",
+      "cv": 15,
+      "trofeus": 0,
+      "trofeus_construtor": 2443,
+      "doou": 0,
+      "recebeu": 0
     },
     {
       "tag": "#2JYC9C2GC",
@@ -419,7 +429,7 @@
       "trofeus": 0,
       "trofeus_construtor": 2557,
       "doou": 0,
-      "recebeu": 53
+      "recebeu": 0
     },
     {
       "tag": "#L82Q9Q9G9",
@@ -428,7 +438,7 @@
       "cv": 17,
       "trofeus": 0,
       "trofeus_construtor": 2336,
-      "doou": 311,
+      "doou": 0,
       "recebeu": 0
     }
   ]
