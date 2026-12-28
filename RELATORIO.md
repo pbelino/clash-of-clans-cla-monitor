@@ -1,6 +1,6 @@
 # Relatório do clã
 
-_Atualizado em 27/12 19:51 (UTC-3)_
+_Atualizado em 27/12 21:20 (UTC-3)_
 
 ## Seinão? (#2C829YRCP)
 
@@ -14,7 +14,7 @@ _Atualizado em 27/12 19:51 (UTC-3)_
 |---|---|
 | Mais estrelas na guerra | Flávio Cactos (11), Kaus (11), PrEtInHO (10) |
 | 3 estrelas acima da posição | PrEtInHO (2x), Sr.Smith (1x) |
-| Maiores doadores | Belinoide (2910), Sóquesei! (2584), Ed1984 (1171) |
+| Maiores doadores | Belinoide (2910), Sóquesei! (2662), Ed1984 (1171) |
 | Maior saque no Raide | PrEtInHO (27023), Leo e teca ⚔️ (25172), 777J0KER (24315) |
 | Mais pontos nos Jogos do Clã | Leo e teca ⚔️ (10000), Marcos (10000), rodrigues25 (10000) |
 | Fiéis (em dia e participaram) | 777J0KER, BAGULA, Belinoide, Caraxes, Dupla DoBarulho, Flávio Cactos, Flø$t@67, FX MARCÃO, Ganhabread, GOOD OF WAR, Kaus, Leo e teca ⚔️, Leobr, LES69, MAGIOLO, Marcos, NARDO, OGEID, pimentinha, PrEtInHO, rodrigues25, Rony, Sr.Smith, THE FURIOS, victor, Wallace Lima |
@@ -31,9 +31,11 @@ Atenção a partir de 2 pt · conversar a partir de 5 pt
 
 40 membro(s) em dia.
 
-## Guerra atual — Guerra encerrada
+## Guerra atual — Dia de preparação
 
-_Sem guerra em andamento._
+Contra **Troublemaker||** · 0 x 0 estrelas · ataques 0/20 · termina 29/12 19:16
+
+_Preparação: confira o castelo de guerra._
 
 ## Última guerra encerrada
 
@@ -106,29 +108,30 @@ _Precisa de 30 dias de histórico (desde 2026-12-25)._
 
 | Membro | CV | Soma dos heróis | Média do CV | % |
 |---|---|---|---|---|
-| LES69 | 16 | 152 | 295 | 51 |
-| FX MARCÃO | 16 | 155 | 295 | 53 |
+| LES69 | 16 | 152 | 303 | 50 |
+| FX MARCÃO | 16 | 155 | 302 | 51 |
+| Leobr | 12 | 96 | 173 | 55 |
 | 777J0KER | 15 | 212 | 330 | 64 |
-| VWB | 17 | 267 | 384 | 69 |
+| 6657ty56 | 16 | 208 | 298 | 70 |
 
 ### Entradas e saídas (7 dias)
 
 | Data | Membro | Movimento |
 |---|---|---|
-| 2026-12-27 | ErikVelho | entrou |
-| 2026-12-27 | michel | entrou |
 | 2026-12-27 | wollverine | entrou |
-| 2026-12-27 | jusbins | entrou |
 | 2026-12-27 | pimentinha | entrou |
-| 2026-12-27 | Tigre | saiu |
-| 2026-12-27 | Night dream❤️ | saiu |
+| 2026-12-27 | ErikVelho | entrou |
+| 2026-12-27 | jusbins | entrou |
+| 2026-12-27 | michel | entrou |
 | 2026-12-27 | #Rei Yuri | saiu |
-| 2026-12-27 | Ragnar.07 | saiu |
-| 2026-12-27 | Diogo | saiu |
-| 2026-12-27 | joaojed23 | saiu |
 | 2026-12-27 | rei Andre | saiu |
-| 2026-12-26 | Tigre | entrou |
-| 2026-12-26 | HelyTKD | entrou |
-| 2026-12-26 | PEDRO _RT | entrou |
-| 2026-12-26 | joaojed23 | entrou |
+| 2026-12-27 | Ragnar.07 | saiu |
+| 2026-12-27 | joaojed23 | saiu |
+| 2026-12-27 | Tigre | saiu |
+| 2026-12-27 | Diogo | saiu |
+| 2026-12-27 | Night dream❤️ | saiu |
 | 2026-12-26 | TOMAZZO_RT | entrou |
+| 2026-12-26 | HelyTKD | entrou |
+| 2026-12-26 | joaojed23 | entrou |
+| 2026-12-26 | PEDRO _RT | entrou |
+| 2026-12-26 | Tigre | entrou |

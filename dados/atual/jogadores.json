@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-27",
+  "data": "2026-12-28",
   "jogadores": [
     {
       "tag": "#GQGUP9UGG",
@@ -81,7 +81,7 @@
       "tag": "#9V0JVRCJ",
       "nome": "Belinoide",
       "cv": 19,
-      "estrelas_guerra_total": 2812,
+      "estrelas_guerra_total": 2817,
       "herois": [
         {
           "nome": "Barbarian King",
@@ -110,7 +110,7 @@
         },
         {
           "nome": "Dragon Duke",
-          "nivel": 25,
+          "nivel": 26,
           "max": 30
         }
       ]
@@ -119,7 +119,7 @@
       "tag": "#2CCVJVGQ",
       "nome": "PrEtInHO",
       "cv": 17,
-      "estrelas_guerra_total": 926,
+      "estrelas_guerra_total": 927,
       "herois": [
         {
           "nome": "Barbarian King",
@@ -157,7 +157,7 @@
       "tag": "#PRJQYJRY",
       "nome": "Flávio Cactos",
       "cv": 16,
-      "estrelas_guerra_total": 1627,
+      "estrelas_guerra_total": 1630,
       "herois": [
         {
           "nome": "Barbarian King",
@@ -233,11 +233,11 @@
       "tag": "#LCY88UJYU",
       "nome": "Kaus",
       "cv": 16,
-      "estrelas_guerra_total": 627,
+      "estrelas_guerra_total": 633,
       "herois": [
         {
           "nome": "Barbarian King",
-          "nivel": 90,
+          "nivel": 91,
           "max": 115
         },
         {
@@ -306,6 +306,44 @@
       ]
     },
     {
+      "tag": "#9GQC0G9UP",
+      "nome": "wollverine",
+      "cv": 16,
+      "estrelas_guerra_total": 1584,
+      "herois": [
+        {
+          "nome": "Barbarian King",
+          "nivel": 95,
+          "max": 115
+        },
+        {
+          "nome": "Archer Queen",
+          "nivel": 95,
+          "max": 115
+        },
+        {
+          "nome": "Grand Warden",
+          "nivel": 70,
+          "max": 90
+        },
+        {
+          "nome": "Royal Champion",
+          "nivel": 45,
+          "max": 60
+        },
+        {
+          "nome": "Minion Prince",
+          "nivel": 78,
+          "max": 100
+        },
+        {
+          "nome": "Dragon Duke",
+          "nivel": 14,
+          "max": 30
+        }
+      ]
+    },
+    {
       "tag": "#8JRRJJYRP",
       "nome": "GUIND.IGLIO",
       "cv": 15,
@@ -347,7 +385,7 @@
       "tag": "#89VGPR88U",
       "nome": "Sr.Smith",
       "cv": 16,
-      "estrelas_guerra_total": 611,
+      "estrelas_guerra_total": 617,
       "herois": [
         {
           "nome": "Barbarian King",
@@ -371,7 +409,7 @@
         },
         {
           "nome": "Minion Prince",
-          "nivel": 71,
+          "nivel": 72,
           "max": 100
         },
         {
@@ -415,6 +453,44 @@
         {
           "nome": "Dragon Duke",
           "nivel": 10,
+          "max": 30
+        }
+      ]
+    },
+    {
+      "tag": "#Y8PU9VP28",
+      "nome": "jusbins",
+      "cv": 17,
+      "estrelas_guerra_total": 353,
+      "herois": [
+        {
+          "nome": "Barbarian King",
+          "nivel": 89,
+          "max": 115
+        },
+        {
+          "nome": "Archer Queen",
+          "nivel": 82,
+          "max": 115
+        },
+        {
+          "nome": "Grand Warden",
+          "nivel": 70,
+          "max": 90
+        },
+        {
+          "nome": "Royal Champion",
+          "nivel": 43,
+          "max": 60
+        },
+        {
+          "nome": "Minion Prince",
+          "nivel": 72,
+          "max": 100
+        },
+        {
+          "nome": "Dragon Duke",
+          "nivel": 13,
           "max": 30
         }
       ]
@@ -532,7 +608,7 @@
       "tag": "#G2VUR8Y02",
       "nome": "Marcos",
       "cv": 16,
-      "estrelas_guerra_total": 723,
+      "estrelas_guerra_total": 726,
       "herois": [
         {
           "nome": "Barbarian King",
@@ -556,7 +632,7 @@
         },
         {
           "nome": "Minion Prince",
-          "nivel": 78,
+          "nivel": 79,
           "max": 100
         },
         {
@@ -698,7 +774,7 @@
         },
         {
           "nome": "Grand Warden",
-          "nivel": 58,
+          "nivel": 59,
           "max": 90
         },
         {
@@ -708,7 +784,7 @@
         },
         {
           "nome": "Minion Prince",
-          "nivel": 58,
+          "nivel": 59,
           "max": 100
         }
       ]
@@ -785,44 +861,6 @@
         {
           "nome": "Dragon Duke",
           "nivel": 10,
-          "max": 30
-        }
-      ]
-    },
-    {
-      "tag": "#2Q22YVP0Y",
-      "nome": "Ragnar.07",
-      "cv": 16,
-      "estrelas_guerra_total": 173,
-      "herois": [
-        {
-          "nome": "Barbarian King",
-          "nivel": 60,
-          "max": 115
-        },
-        {
-          "nome": "Archer Queen",
-          "nivel": 44,
-          "max": 115
-        },
-        {
-          "nome": "Grand Warden",
-          "nivel": 24,
-          "max": 90
-        },
-        {
-          "nome": "Royal Champion",
-          "nivel": 21,
-          "max": 60
-        },
-        {
-          "nome": "Minion Prince",
-          "nivel": 48,
-          "max": 100
-        },
-        {
-          "nome": "Dragon Duke",
-          "nivel": 2,
           "max": 30
         }
       ]
@@ -993,6 +1031,34 @@
       ]
     },
     {
+      "tag": "#QUJ0PPL02",
+      "nome": "TOMAZZO_RT",
+      "cv": 12,
+      "estrelas_guerra_total": 122,
+      "herois": [
+        {
+          "nome": "Barbarian King",
+          "nivel": 51,
+          "max": 115
+        },
+        {
+          "nome": "Archer Queen",
+          "nivel": 56,
+          "max": 115
+        },
+        {
+          "nome": "Grand Warden",
+          "nivel": 23,
+          "max": 90
+        },
+        {
+          "nome": "Minion Prince",
+          "nivel": 35,
+          "max": 100
+        }
+      ]
+    },
+    {
       "tag": "#GJGCL08RJ",
       "nome": "Ganhabread",
       "cv": 12,
@@ -1016,34 +1082,6 @@
         {
           "nome": "Minion Prince",
           "nivel": 30,
-          "max": 100
-        }
-      ]
-    },
-    {
-      "tag": "#QUJ0PPL02",
-      "nome": "TOMAZZO_RT",
-      "cv": 12,
-      "estrelas_guerra_total": 122,
-      "herois": [
-        {
-          "nome": "Barbarian King",
-          "nivel": 51,
-          "max": 115
-        },
-        {
-          "nome": "Archer Queen",
-          "nivel": 56,
-          "max": 115
-        },
-        {
-          "nome": "Grand Warden",
-          "nivel": 23,
-          "max": 90
-        },
-        {
-          "nome": "Minion Prince",
-          "nivel": 34,
           "max": 100
         }
       ]
@@ -1105,6 +1143,34 @@
       ]
     },
     {
+      "tag": "#898CUJCJ",
+      "nome": "michel",
+      "cv": 12,
+      "estrelas_guerra_total": 611,
+      "herois": [
+        {
+          "nome": "Barbarian King",
+          "nivel": 58,
+          "max": 115
+        },
+        {
+          "nome": "Archer Queen",
+          "nivel": 64,
+          "max": 115
+        },
+        {
+          "nome": "Grand Warden",
+          "nivel": 34,
+          "max": 90
+        },
+        {
+          "nome": "Minion Prince",
+          "nivel": 37,
+          "max": 100
+        }
+      ]
+    },
+    {
       "tag": "#R9L9JRUY9",
       "nome": "Wallace Lima",
       "cv": 10,
@@ -1117,41 +1183,13 @@
         },
         {
           "nome": "Archer Queen",
-          "nivel": 34,
+          "nivel": 37,
           "max": 115
         },
         {
           "nome": "Minion Prince",
           "nivel": 17,
           "max": 100
-        }
-      ]
-    },
-    {
-      "tag": "#QJ8JU0JR8",
-      "nome": "Tigre",
-      "cv": 11,
-      "estrelas_guerra_total": 0,
-      "herois": [
-        {
-          "nome": "Barbarian King",
-          "nivel": 17,
-          "max": 115
-        },
-        {
-          "nome": "Archer Queen",
-          "nivel": 7,
-          "max": 115
-        },
-        {
-          "nome": "Minion Prince",
-          "nivel": 7,
-          "max": 100
-        },
-        {
-          "nome": "Grand Warden",
-          "nivel": 1,
-          "max": 90
         }
       ]
     },
@@ -1181,7 +1219,7 @@
     {
       "tag": "#GG8CCRUUG",
       "nome": "Leobr",
-      "cv": 11,
+      "cv": 12,
       "estrelas_guerra_total": 11,
       "herois": [
         {
@@ -1207,47 +1245,55 @@
       ]
     },
     {
-      "tag": "#YU0JVYJYC",
-      "nome": "Night dream❤️",
-      "cv": 16,
-      "estrelas_guerra_total": 466,
+      "tag": "#GCGVLLC9C",
+      "nome": "ErikVelho",
+      "cv": 10,
+      "estrelas_guerra_total": 0,
       "herois": [
         {
           "nome": "Barbarian King",
-          "nivel": 84,
+          "nivel": 40,
           "max": 115
         },
         {
           "nome": "Archer Queen",
-          "nivel": 90,
+          "nivel": 40,
           "max": 115
         },
         {
-          "nome": "Grand Warden",
-          "nivel": 70,
-          "max": 90
+          "nome": "Minion Prince",
+          "nivel": 20,
+          "max": 100
+        }
+      ]
+    },
+    {
+      "tag": "#R2JUYLCVQ",
+      "nome": "pimentinha",
+      "cv": 10,
+      "estrelas_guerra_total": 24,
+      "herois": [
+        {
+          "nome": "Barbarian King",
+          "nivel": 39,
+          "max": 115
         },
         {
-          "nome": "Royal Champion",
-          "nivel": 40,
-          "max": 60
+          "nome": "Archer Queen",
+          "nivel": 39,
+          "max": 115
         },
         {
           "nome": "Minion Prince",
-          "nivel": 71,
+          "nivel": 20,
           "max": 100
-        },
-        {
-          "nome": "Dragon Duke",
-          "nivel": 14,
-          "max": 30
         }
       ]
     },
     {
       "tag": "#PJPP9UQGQ",
       "nome": "Dupla DoBarulho",
-      "cv": 16,
+      "cv": 17,
       "estrelas_guerra_total": 340,
       "herois": [
         {
@@ -1324,7 +1370,7 @@
       "tag": "#2JYC9C2GC",
       "nome": "MAGIOLO",
       "cv": 16,
-      "estrelas_guerra_total": 1519,
+      "estrelas_guerra_total": 1520,
       "herois": [
         {
           "nome": "Barbarian King",
@@ -1333,17 +1379,17 @@
         },
         {
           "nome": "Archer Queen",
-          "nivel": 55,
+          "nivel": 56,
           "max": 115
         },
         {
           "nome": "Grand Warden",
-          "nivel": 33,
+          "nivel": 34,
           "max": 90
         },
         {
           "nome": "Royal Champion",
-          "nivel": 18,
+          "nivel": 19,
           "max": 60
         },
         {
@@ -1353,7 +1399,7 @@
         },
         {
           "nome": "Dragon Duke",
-          "nivel": 5,
+          "nivel": 6,
           "max": 30
         }
       ]
@@ -1397,44 +1443,6 @@
       ]
     },
     {
-      "tag": "#LUJ88PJQL",
-      "nome": "Diogo",
-      "cv": 15,
-      "estrelas_guerra_total": 142,
-      "herois": [
-        {
-          "nome": "Barbarian King",
-          "nivel": 69,
-          "max": 115
-        },
-        {
-          "nome": "Archer Queen",
-          "nivel": 70,
-          "max": 115
-        },
-        {
-          "nome": "Grand Warden",
-          "nivel": 44,
-          "max": 90
-        },
-        {
-          "nome": "Royal Champion",
-          "nivel": 40,
-          "max": 60
-        },
-        {
-          "nome": "Minion Prince",
-          "nivel": 49,
-          "max": 100
-        },
-        {
-          "nome": "Dragon Duke",
-          "nivel": 7,
-          "max": 30
-        }
-      ]
-    },
-    {
       "tag": "#L82Q9Q9G9",
       "nome": "THE FURIOS",
       "cv": 17,
@@ -1457,7 +1465,7 @@
         },
         {
           "nome": "Royal Champion",
-          "nivel": 42,
+          "nivel": 43,
           "max": 60
         },
         {
@@ -1468,82 +1476,6 @@
         {
           "nome": "Dragon Duke",
           "nivel": 3,
-          "max": 30
-        }
-      ]
-    },
-    {
-      "tag": "#YULGYLLCQ",
-      "nome": "rei Andre",
-      "cv": 16,
-      "estrelas_guerra_total": 63,
-      "herois": [
-        {
-          "nome": "Barbarian King",
-          "nivel": 94,
-          "max": 115
-        },
-        {
-          "nome": "Archer Queen",
-          "nivel": 95,
-          "max": 115
-        },
-        {
-          "nome": "Grand Warden",
-          "nivel": 63,
-          "max": 90
-        },
-        {
-          "nome": "Royal Champion",
-          "nivel": 36,
-          "max": 60
-        },
-        {
-          "nome": "Minion Prince",
-          "nivel": 64,
-          "max": 100
-        },
-        {
-          "nome": "Dragon Duke",
-          "nivel": 10,
-          "max": 30
-        }
-      ]
-    },
-    {
-      "tag": "#PYV9Q9U9C",
-      "nome": "#Rei Yuri",
-      "cv": 16,
-      "estrelas_guerra_total": 563,
-      "herois": [
-        {
-          "nome": "Barbarian King",
-          "nivel": 85,
-          "max": 115
-        },
-        {
-          "nome": "Archer Queen",
-          "nivel": 86,
-          "max": 115
-        },
-        {
-          "nome": "Grand Warden",
-          "nivel": 64,
-          "max": 90
-        },
-        {
-          "nome": "Royal Champion",
-          "nivel": 39,
-          "max": 60
-        },
-        {
-          "nome": "Minion Prince",
-          "nivel": 61,
-          "max": 100
-        },
-        {
-          "nome": "Dragon Duke",
-          "nivel": 5,
           "max": 30
         }
       ]

@@ -115,7 +115,7 @@
       "builderBaseTrophies": 3377,
       "clanRank": 2,
       "previousClanRank": 2,
-      "donations": 2584,
+      "donations": 2662,
       "donationsReceived": 355,
       "playerHouse": {
         "elements": [
@@ -785,7 +785,7 @@
       "clanRank": 15,
       "previousClanRank": 13,
       "donations": 718,
-      "donationsReceived": 882,
+      "donationsReceived": 960,
       "playerHouse": {
         "elements": [
           {
@@ -1449,7 +1449,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/A_ZoGbh1g8wYRWygsQ_wMgbVz8GXvvfavKwlSx8C8PQ.png"
         }
       },
-      "trophies": 205,
+      "trophies": 223,
       "builderBaseTrophies": 1863,
       "clanRank": 28,
       "previousClanRank": 27,
@@ -1922,7 +1922,7 @@
       "name": "pimentinha",
       "role": "member",
       "townHallLevel": 10,
-      "expLevel": 73,
+      "expLevel": 74,
       "league": {
         "id": 29000000,
         "name": "Unranked",
@@ -2308,5 +2308,5 @@
     "name": "Português",
     "languageCode": "PT"
   },
-  "_coletado_em": "2026-12-27T22:51:48.310551+00:00"
+  "_coletado_em": "2026-12-28T00:20:36.605881+00:00"
 }
