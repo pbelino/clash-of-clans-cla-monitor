@@ -211,11 +211,16 @@ def _liga(pasta: Path, tag_cla: str) -> dict | None:
         return None
 
     por_membro: dict[str, dict] = {}
+    hoje = None  # guerra da Liga em batalha agora (para cobrar quem ainda não atacou)
     for arquivo in sorted((pasta / "historico" / "liga" / grupo.get("season", "")).glob("*.json")):
         guerra = ler_json(arquivo)
         if guerra.get("state") not in ("inWar", "warEnded"):
             continue
         encerrada = guerra["state"] == "warEnded"
+        if not encerrada:
+            _, adversario = _lados(guerra, tag_cla)
+            hoje = {"adversario": adversario.get("name", "?"), "fim": data_api(guerra.get("endTime")),
+                    "pendentes": [m["nome"] for m in _membros_da_guerra(guerra, tag_cla, 1) if m["feitos"] == 0]}
         for m in _membros_da_guerra(guerra, tag_cla, 1):
             info = por_membro.setdefault(m["tag"], {"nome": m["nome"], "escalado": 0, "feitos": 0, "faltas": 0, "estrelas": 0})
             info["escalado"] += 1
@@ -227,6 +232,7 @@ def _liga(pasta: Path, tag_cla: str) -> dict | None:
     return {
         "temporada": grupo.get("season"), "estado": estados_liga.get(grupo.get("state"), grupo.get("state")),
         "membros": sorted(por_membro.values(), key=lambda x: (-x["faltas"], -x["estrelas"])),
+        "hoje": hoje,
     }
 
 

@@ -314,3 +314,74 @@ def gerar_whatsapp(a: dict) -> str:
     if not a["jogos"]:
         linhas += ["", "_Jogos do Clã: confiram os pontos no jogo._"]
     return "\n".join(linhas) + "\n"
+
+
+# ---------------------------------------------------------------------------
+# Cobranças (botões "Cobrar" do painel)
+# ---------------------------------------------------------------------------
+
+def _cobranca(titulo: str, itens: list[tuple[str, str, str]], fecho: str) -> dict | None:
+    """
+    itens = [(nome, situação curta p/ a lista geral, mensagem individual)].
+    Devolve {"todos": texto com todos os nomes, "por_nome": {nome: texto individual}}.
+    """
+    if not itens:
+        return None
+    todos = [titulo] + [f"• *{nome}* — {situacao}" for nome, situacao, _ in itens] + ["", fecho]
+    return {"todos": "\n".join(todos) + "\n", "por_nome": {nome: texto + "\n" for nome, _, texto in itens}}
+
+
+def gerar_cobrancas(a: dict) -> dict[str, dict]:
+    """
+    Mensagens curtas e amigáveis para cobrar no grupo quem está devendo
+    em eventos que AINDA estão rolando (dá tempo de resolver):
+    guerra em batalha, Liga do dia, Raide em andamento e Jogos do Clã.
+    """
+    fuso, cob = a["fuso"], {}
+
+    g = a["guerra_atual"]
+    if g["ativa"] and g["estado"] == "inWar":
+        fim = fmt_data(g["fim"], fuso)
+        itens = []
+        for p in g["pendencias"]:
+            faltam = p["esperados"] - p["feitos"]
+            if faltam <= 0:
+                continue
+            o_que = "seus 2 ataques" if faltam == 2 else "seu ataque" if p["esperados"] == 1 else "seu 2º ataque"
+            itens.append((p["nome"], f"{p['feitos']}/{p['esperados']} ataques",
+                          f"⚔️ *{p['nome']}*, falta {o_que} na guerra contra {g['adversario']}. "
+                          f"Termina {fim}. Conto com você! 💪"))
+        cob["guerra"] = _cobranca(f"⚔️ *GUERRA contra {g['adversario']}* — termina {fim}", itens,
+                                  "Bora fechar essa! 💪")
+
+    liga = a["liga"]
+    if liga and liga.get("hoje") and liga["hoje"]["pendentes"]:
+        h = liga["hoje"]
+        fim = fmt_data(h["fim"], fuso)
+        itens = [(n, "ainda não atacou",
+                  f"🏅 *{n}*, falta seu ataque de hoje na Liga contra {h['adversario']}. Termina {fim}. "
+                  "Cada estrela conta! 💪") for n in h["pendentes"]]
+        cob["liga"] = _cobranca(f"🏅 *LIGA* — ataque de hoje contra {h['adversario']}, termina {fim}", itens,
+                                "Cada estrela conta! 💪")
+
+    r = a["raide_atual"]
+    if r:
+        fim = fmt_data(r["fim"], fuso)
+        itens = [(n, "ainda não atacou",
+                  f"🏰 *{n}*, o Raide termina {fim} e você ainda não atacou. São 6 ataques, ajuda o clã! 💪")
+                 for n in r["nao_participou"]]
+        itens += [(i["nome"], f"{i['feitos']}/{i['limite']} ataques",
+                   f"🏰 *{i['nome']}*, você usou {i['feitos']} de {i['limite']} ataques no Raide. "
+                   f"Termina {fim}, dá tempo de usar o resto! 💪") for i in r["incompletos"]]
+        cob["raide"] = _cobranca(f"🏰 *RAIDE* — termina {fim}", itens, "Cada ataque ajuda o clã! 💪")
+
+    j = a["jogos"]
+    if j and not j["encerrado"]:
+        fim = fmt_data(j["fim"], fuso)
+        itens = [(m["nome"], f"{m['pontos']} pts",
+                  f"🎯 *{m['nome']}*, você está com {m['pontos']} pts nos Jogos do Clã. A meta é {j['meta']} "
+                  f"e termina {fim}. Dá tempo! 💪") for m in j["abaixo_meta"]]
+        cob["jogos"] = _cobranca(f"🎯 *JOGOS DO CLÃ* — meta {j['meta']} pts, termina {fim}", itens,
+                                 "Bora bater a meta! 💪")
+
+    return {k: v for k, v in cob.items() if v}

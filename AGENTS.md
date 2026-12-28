@@ -11,7 +11,8 @@ saídas apontando quem descumpriu as regras do clã:
 
 - `RELATORIO.md`: tabelas, para ler no GitHub
 - `WHATSAPP.txt`: texto no formato do WhatsApp (sem tabelas), para colar no grupo
-- `docs/index.html`: painel publicado no GitHub Pages, com botão "Enviar no WhatsApp"
+- `docs/index.html`: painel publicado no GitHub Pages, com botão "Enviar" por bloco e "Cobrar"
+  (por nome e "Cobrar todos") nos eventos ainda em andamento (`relatorio.gerar_cobrancas`)
 
 ## Regras de ouro
 
