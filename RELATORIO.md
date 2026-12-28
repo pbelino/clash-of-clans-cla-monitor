@@ -1,6 +1,6 @@
 # Relatório do clã
 
-_Atualizado em 28/12 16:25 (UTC-3)_
+_Atualizado em 28/12 16:30 (UTC-3)_
 
 ## Seinão? (#2C829YRCP)
 
@@ -25,19 +25,19 @@ Atenção a partir de 2 pt · conversar a partir de 5 pt
 
 | Status | Membro | Pontos | Faltas |
 |---|---|---|---|
-| 🟡 Atenção | BILLY | 3 | guerra sem ataque; abaixo da meta nos Jogos do Clã |
-| 🟡 Atenção | BAGULA | 2 | não participou do Raide; abaixo da meta nos Jogos do Clã |
-| 🟡 Atenção | Ed1984 | 2 | guerra sem ataque |
-| 🟡 Atenção | Flø$t@67 | 2 | não participou do Raide; abaixo da meta nos Jogos do Clã |
-| 🟡 Atenção | GOOD OF WAR | 2 | não participou do Raide; abaixo da meta nos Jogos do Clã |
-| 🟡 Atenção | GUIND.IGLIO | 2 | não participou do Raide; abaixo da meta nos Jogos do Clã |
-| 🟡 Atenção | MAGIOLO | 2 | não participou do Raide; abaixo da meta nos Jogos do Clã |
-| 🟡 Atenção | R31GT0M4T3 | 2 | não participou do Raide; abaixo da meta nos Jogos do Clã |
-| 🟡 Atenção | Rei macaco | 2 | não participou do Raide; abaixo da meta nos Jogos do Clã |
-| 🟡 Atenção | Soap | 2 | não participou do Raide; abaixo da meta nos Jogos do Clã |
-| 🟡 Atenção | Sóquesei! | 2 | guerra sem ataque |
-| 🟡 Atenção | victor | 2 | não participou do Raide; abaixo da meta nos Jogos do Clã |
-| 🟡 Atenção | VWB | 2 | não participou do Raide; abaixo da meta nos Jogos do Clã |
+| 🟡 Atenção | BILLY | 3 | guerra sem ataque (24/12); abaixo da meta nos Jogos do Clã (28/12) |
+| 🟡 Atenção | BAGULA | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
+| 🟡 Atenção | Ed1984 | 2 | guerra sem ataque (27/12) |
+| 🟡 Atenção | Flø$t@67 | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
+| 🟡 Atenção | GOOD OF WAR | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
+| 🟡 Atenção | GUIND.IGLIO | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
+| 🟡 Atenção | MAGIOLO | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
+| 🟡 Atenção | R31GT0M4T3 | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
+| 🟡 Atenção | Rei macaco | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
+| 🟡 Atenção | Soap | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
+| 🟡 Atenção | Sóquesei! | 2 | guerra sem ataque (24/12) |
+| 🟡 Atenção | victor | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
+| 🟡 Atenção | VWB | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
 
 32 membro(s) em dia.
 
@@ -154,7 +154,11 @@ _Precisa de 15 dias de histórico (desde 2026-12-25)._
 | 777J0KER | 15 | 212 | 330 | 64 |
 | 6657ty56 | 16 | 208 | 298 | 70 |
 
-### Histórico de quem precisou conversar (Conversar)
+### Faltas recorrentes (últimos 4 eventos, sem olhar o mês)
+
+_Nada a apontar._
+
+### Histórico mensal (🟡 atenção · 🔴 conversar)
 
 _Nada a apontar._
 
@@ -166,20 +170,20 @@ _Nada a apontar._
 | 2026-12-28 | Jander | entrou |
 | 2026-12-28 | Peba Clash | entrou |
 | 2026-12-28 | Leobr | saiu |
-| 2026-12-27 | ErikVelho | entrou |
-| 2026-12-27 | michel | entrou |
 | 2026-12-27 | pimentinha | entrou |
+| 2026-12-27 | michel | entrou |
 | 2026-12-27 | jusbins | entrou |
 | 2026-12-27 | wollverine | entrou |
-| 2026-12-27 | Tigre | saiu |
+| 2026-12-27 | ErikVelho | entrou |
 | 2026-12-27 | Ragnar.07 | saiu |
-| 2026-12-27 | Night dream❤️ | saiu |
-| 2026-12-27 | #Rei Yuri | saiu |
 | 2026-12-27 | joaojed23 | saiu |
 | 2026-12-27 | Diogo | saiu |
+| 2026-12-27 | Night dream❤️ | saiu |
 | 2026-12-27 | rei Andre | saiu |
-| 2026-12-26 | Tigre | entrou |
+| 2026-12-27 | #Rei Yuri | saiu |
+| 2026-12-27 | Tigre | saiu |
 | 2026-12-26 | HelyTKD | entrou |
 | 2026-12-26 | PEDRO _RT | entrou |
 | 2026-12-26 | joaojed23 | entrou |
 | 2026-12-26 | TOMAZZO_RT | entrou |
+| 2026-12-26 | Tigre | entrou |
