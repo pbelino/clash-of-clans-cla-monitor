@@ -70,6 +70,7 @@ h3.grupo{display:flex;justify-content:space-between;align-items:center}
 .tl b{font-weight:600;margin-right:3px}
 .tl i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:2px;vertical-align:-1px}
 .tl i.ok{background:var(--verde)}.tl i.meio{background:var(--lar)}.tl i.falta{background:var(--verm)}
+.tl i.fora{background:var(--line)}.tl i.pendente{border:2px solid var(--ouro);width:6px;height:6px}
 details{margin-top:10px}summary{cursor:pointer;color:var(--sub);font-size:14px}
 footer{color:var(--sub);font-size:12px;text-align:center;margin-top:18px}
 """
@@ -268,6 +269,10 @@ def _bloco_eventos(a: dict, wa: dict, cob: dict) -> str:
         corpo += _lista(itens, "✓ Ninguém faltou na temporada")
         blocos.append(_secao(f"Liga {liga['temporada']}", liga["estado"], "vivo", corpo, wa.get("liga"), c))
 
+    li = a.get("liga_inscricao")
+    if li:
+        blocos.append(_secao_liga_inscricao(li, wa.get("liga_inscricao")))
+
     r = a["raide_atual"]
     if r:
         c = cob.get("raide")
@@ -307,6 +312,64 @@ def _bloco_eventos(a: dict, wa: dict, cob: dict) -> str:
         blocos.append(_secao("Jogos do clã", "Manual", "",
                              '<p class="nota">A API oficial não informa os pontos. Confiram no jogo.</p>'))
     return '<h3 class="grupo">Guerra, Liga e Raide</h3>' + "".join(blocos)
+
+
+def _pref(p: str | None) -> str:
+    return {"in": "🟢", "out": "🔴"}.get(p, "")
+
+
+def _secao_liga_inscricao(li: dict, wa: str | None) -> str:
+    """
+    Antes da Liga: confere a lista do WhatsApp (nome reconhecido, preferência de guerra).
+    Durante a Liga: elenco com o resultado de cada rodada e sugestão de troca.
+    """
+    corpo = ""
+    if not li["em_liga"]:
+        titulares = [i for i in li["inscritos"] if not i["reserva"]]
+        corpo += (f'<div class="sub">{len(titulares)} de {li["vagas"]} vagas · lista de '
+                  f'<code>manual/liga_inscritos.txt</code></div>' + _barra(len(titulares), li["vagas"]))
+        itens = []
+        for i in li["inscritos"]:
+            avisos = []
+            if i["pref"] == "out":
+                avisos.append("preferência de guerra 🔴")
+            if i["ambiguo"]:
+                avisos.append(f'confira: "{i["texto"]}"')
+            itens.append((f'{_pref(i["pref"])} {i["nome"]}'.strip(),
+                          f'CV{i["cv"]}' + (" · reserva" if i["reserva"] else "") + ("" if not avisos else " · " + "; ".join(avisos)),
+                          "x" if i["pref"] == "out" else "w" if avisos else ""))
+        corpo += _lista(itens, "Lista vazia")
+        if li["nao_encontrados"]:
+            corpo += ('<p class="nota" style="color:var(--verm)">Não achei no clã: '
+                      + _e(", ".join(li["nao_encontrados"])) + " (saiu ou nome diferente?)</p>")
+        corpo += '<p class="nota">🟢/🔴 = preferência de guerra marcada no perfil do jogador.</p>'
+        return _secao("🏅 Inscrição da Liga", "Próxima Liga", "vivo", corpo, wa)
+
+    # Durante a Liga
+    sug = li["sugestao"]
+    if sug and (sug["tirar"] or sug["colocar"]):
+        corpo += '<div class="sub"><b>Sugestão para a próxima escalação</b></div>'
+        corpo += _lista([(e["nome"], f'CV{e["cv"]} · {e["faltas"]} falta(s) · tirar', "x") for e in sug["tirar"]]
+                        + [(f'{_pref(e["pref"])} {e["nome"]}'.strip(), f'CV{e["cv"]} · reserva sem falta · colocar', "g")
+                           for e in sug["colocar"]])
+    linhas = "".join(
+        f'<div class="membro"><div class="topo"><span>{_pref(e["pref"])} {_e(e["nome"])}</span>'
+        f'<span class="{"st-risco" if e["faltas"] else "st-em_dia"}">CV{e["cv"]} · {e["estrelas"]} ⭐</span></div>'
+        f'<div class="tl"><span><b>Rodadas</b>{"".join(f"<i class={chr(34)}{r}{chr(34)}></i>" for r in e["rodadas"])}</span></div></div>'
+        for e in li["elenco"]
+    )
+    corpo += f'<details><summary>Elenco por rodada ({len(li["elenco"])})</summary>{linhas}</details>'
+    avisos = []
+    nao_elenco = [i["nome"] for i in li["inscritos"] if i["no_elenco"] is False]
+    if nao_elenco:
+        avisos.append("Inscritos fora do elenco: " + ", ".join(nao_elenco))
+    if li["fora_da_lista"]:
+        avisos.append("No elenco sem se inscrever: " + ", ".join(f["nome"] for f in li["fora_da_lista"]))
+    if li["nao_encontrados"]:
+        avisos.append("Não achei no clã: " + ", ".join(li["nao_encontrados"]))
+    corpo += "".join(f'<p class="nota">{_e(x)}</p>' for x in avisos)
+    corpo += ('<p class="nota">🟢 atacou · 🔴 faltou · ⚪ fora da escalação · 🟡 rodada de hoje sem ataque.</p>')
+    return _secao("🏅 Elenco da Liga", f"{li['n_rodadas']} rodada(s)", "vivo", corpo)
 
 
 def _bloco_lideranca(a: dict) -> str:

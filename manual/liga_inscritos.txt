@@ -1,0 +1,3 @@
+# Cole aqui a lista da Liga do WhatsApp, do jeito que ela está (numeração e nomes informais servem).
+# Quem vier depois de uma linha "RESERVAS" é marcado como reserva. Linhas com # são ignoradas.
+# Troque o conteúdo a cada Liga.

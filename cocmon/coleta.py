@@ -111,7 +111,8 @@ def coletar(cliente: ClienteCoc, cfg) -> dict:
     arquivo_jogadores = pasta / "atual" / "jogadores.json"
     hoje = f"{agora:%Y-%m-%d}"
     anterior = json.loads(arquivo_jogadores.read_text(encoding="utf-8")) if arquivo_jogadores.exists() else {}
-    if anterior.get("data") != hoje:
+    # "versao" força recoletar no mesmo dia quando passamos a guardar um campo novo
+    if anterior.get("data") != hoje or anterior.get("versao") != 2:
         jogadores = []
         for m in cla.get("memberList", []):
             j = cliente.get(f"players/{cliente.tag_url(m['tag'])}")
@@ -119,6 +120,8 @@ def coletar(cliente: ClienteCoc, cfg) -> dict:
                 continue
             jogadores.append({
                 "tag": j["tag"], "nome": j["name"], "cv": j.get("townHallLevel"),
+                # Preferência de guerra do perfil: "in" (participa) ou "out" (não participa)
+                "preferencia_guerra": j.get("warPreference"),
                 "estrelas_guerra_total": j.get("warStars"),
                 # Só os heróis da vila principal ("home"); a base do construtor não conta
                 "herois": [
@@ -126,7 +129,7 @@ def coletar(cliente: ClienteCoc, cfg) -> dict:
                     for h in j.get("heroes", []) if h.get("village") == "home"
                 ],
             })
-        _salvar(arquivo_jogadores, {"data": hoje, "jogadores": jogadores})
+        _salvar(arquivo_jogadores, {"data": hoje, "versao": 2, "jogadores": jogadores})
         resumo["jogadores"] = len(jogadores)
 
     return resumo

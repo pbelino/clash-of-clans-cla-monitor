@@ -61,6 +61,14 @@ pelo próprio GitHub (ícone de lápis) com os pontos da tela **Jogos do Clã �
 na lista conta como 0. Ao final, mude `"encerrado"` para `true` (ou deixe a data `fim` passar):
 só então quem ficou abaixo de `regras.jogos_meta_pontos` leva falta.
 
+## Liga de Guerra (lista do WhatsApp)
+
+Cole a lista de inscrição do WhatsApp em [`manual/liga_inscritos.txt`](manual/liga_inscritos.txt),
+do jeito que ela está ("1 - só que sei", "6 - rodrigues"...). O painel reconhece os nomes, mostra a
+preferência de guerra de cada um (🟢/🔴) e quem não foi achado no clã. Durante a Liga, mostra o
+elenco com o resultado de cada rodada, quem está no elenco sem ter se inscrito e sugere trocas
+(sai quem faltou, entra reserva sem falta, inscritos primeiro).
+
 ## Atualizar na hora
 
 O painel tem o link **🔄 Atualizar dados agora**, que abre a página do workflow: clique em

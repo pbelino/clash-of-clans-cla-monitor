@@ -30,6 +30,7 @@
     "whatsapp_mostrar_situacao": false,
     "jogos_meta_pontos": 2000,
     "recorrencia_ultimos_eventos": 4,
-    "recorrencia_minimo_faltas": 2
+    "recorrencia_minimo_faltas": 2,
+    "liga_vagas": 15
   }
 }

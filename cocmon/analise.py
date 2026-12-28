@@ -25,6 +25,7 @@ REGRAS_PADRAO = {
     "whatsapp_mostrar_situacao": True,
     "jogos_meta_pontos": 2000,
     # Faltas recorrentes: olha os últimos N eventos de cada tipo, sem olhar o mês
+    "liga_vagas": 15,
     "recorrencia_ultimos_eventos": 4,
     "recorrencia_minimo_faltas": 2,
     # Quanto vale cada tipo de falta e a partir de quantos pontos muda o status.
@@ -236,6 +237,152 @@ def _liga(pasta: Path, tag_cla: str) -> dict | None:
         "temporada": grupo.get("season"), "estado": estados_liga.get(grupo.get("state"), grupo.get("state")),
         "membros": sorted(por_membro.values(), key=lambda x: (-x["faltas"], -x["estrelas"])),
         "hoje": hoje,
+    }
+
+
+def _normalizar(texto: str) -> str:
+    """'Só que sei!' -> 'soquesei' (sem acento, minúsculo, só letras/números, 0 vira o)."""
+    import re
+    import unicodedata
+    texto = unicodedata.normalize("NFKD", texto).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]", "", texto).replace("0", "o")
+
+
+def _achar_membro(texto: str, membros: list[dict]) -> tuple[dict | None, bool]:
+    """
+    Acha o membro a partir do nome escrito à mão ("rodrigues" -> rodrigues25).
+    Devolve (membro ou None, ambiguo). Tenta: igual -> começa com -> contém.
+    """
+    alvo = _normalizar(texto)
+    if len(alvo) < 3:
+        return None, False
+    normais = [(_normalizar(m["name"]), m) for m in membros]
+    for criterio in (lambda n: n == alvo,
+                     lambda n: n.startswith(alvo) or alvo.startswith(n),
+                     lambda n: alvo in n or n in alvo):
+        achados = [m for n, m in normais if n and criterio(n)]
+        if achados:
+            return achados[0], len(achados) > 1
+    return None, False
+
+
+def _ler_lista_whatsapp(arquivo: Path) -> list[dict]:
+    """
+    Lê a lista colada do WhatsApp, do jeito que ela vem:
+        INSCRIÇÃO DA LIGA
+        1 - Belinoide
+        2 - só que sei
+        13 -
+        RESERVAS
+        1 - Fulano
+    Ignora numeração, linhas vazias e títulos. O que vem depois de uma linha
+    com "reserva" é marcado como reserva.
+    """
+    import re
+    if not arquivo.exists():
+        return []
+    itens, reserva = [], False
+    for linha in arquivo.read_text(encoding="utf-8").splitlines():
+        if linha.lstrip().startswith("#"):
+            continue  # comentário
+        texto = re.sub(r"^\s*\d+\s*[-–.):]?\s*", "", linha).strip(" -–*_\t")
+        if not texto or not re.search(r"[A-Za-zÀ-ÿ]", texto):
+            continue
+        if "reserva" in texto.lower():
+            reserva = True
+            continue
+        if "inscri" in texto.lower() or texto.isupper() and "LIGA" in texto:
+            continue
+        itens.append({"texto": texto, "reserva": reserva})
+    return itens
+
+
+def _liga_inscricao(pasta: Path, pasta_manual: Path, cla: dict, tag_cla: str, regras: dict) -> dict | None:
+    """
+    Cruza a lista de inscrição do WhatsApp (manual/liga_inscritos.txt) com a API:
+    - nome reconhecido? preferência de guerra 🟢/🔴?
+    - durante a Liga: está no elenco? como foi em cada rodada? quem trocar?
+    """
+    lista = _ler_lista_whatsapp(pasta_manual / "liga_inscritos.txt")
+    grupo = ler_json(pasta / "atual" / "liga.json", {})
+    em_liga = bool(grupo) and grupo.get("state") not in (None, "fora_da_liga")
+    if not lista and not em_liga:
+        return None
+
+    membros = cla.get("memberList", [])
+    jogadores = {j["tag"]: j for j in ler_json(pasta / "atual" / "jogadores.json", {}).get("jogadores", [])}
+    def pref(tag):
+        return jogadores.get(tag, {}).get("preferencia_guerra")
+
+    # Elenco da temporada (quem foi registrado para a Liga), se ela já começou
+    elenco = {}
+    if em_liga:
+        for c in grupo.get("clans", []):
+            if c.get("tag") == tag_cla:
+                elenco = {m["tag"]: m for m in c.get("members", [])}
+
+    inscritos, nao_encontrados = [], []
+    for item in lista:
+        m, ambiguo = _achar_membro(item["texto"], membros)
+        if not m:
+            nao_encontrados.append(item["texto"])
+            continue
+        inscritos.append({
+            "texto": item["texto"], "tag": m["tag"], "nome": m["name"], "cv": m.get("townHallLevel"),
+            "reserva": item["reserva"], "ambiguo": ambiguo, "pref": pref(m["tag"]),
+            "no_elenco": (m["tag"] in elenco) if elenco else None,
+        })
+    tags_inscritos = {i["tag"] for i in inscritos}
+    fora_da_lista = [
+        {"nome": m["name"], "cv": m.get("townHallLevel"), "pref": pref(t)}
+        for t, m in elenco.items() if t not in tags_inscritos
+    ]
+
+    # Rodadas: para cada um do elenco, resultado em cada guerra da temporada
+    rodadas, atual = [], None
+    if em_liga:
+        guerras = [ler_json(a) for a in (pasta / "historico" / "liga" / grupo.get("season", "")).glob("*.json")]
+        guerras = sorted((g for g in guerras if g.get("state") in ("preparation", "inWar", "warEnded")),
+                         key=lambda g: g.get("startTime", ""))
+        for g in guerras:
+            escalados = {m["tag"]: m for m in _membros_da_guerra(g, tag_cla, 1)}
+            rodadas.append({"estado": g["state"], "escalados": escalados})
+        atual = next((r for r in reversed(rodadas) if r["estado"] in ("preparation", "inWar")), None)
+
+    def linha_rodadas(tag):
+        res = []
+        for r in rodadas:
+            m = r["escalados"].get(tag)
+            if not m:
+                res.append("fora")
+            elif m["feitos"]:
+                res.append("ok")
+            else:
+                res.append("falta" if r["estado"] == "warEnded" else "pendente")
+        return res
+
+    elenco_lista = []
+    for t, m in elenco.items():
+        linha = linha_rodadas(t)
+        elenco_lista.append({"tag": t, "nome": m["name"], "cv": m.get("townHallLevel"), "pref": pref(t),
+                             "rodadas": linha, "faltas": linha.count("falta"),
+                             "estrelas": sum(r["escalados"][t]["estrelas"] for r in rodadas if t in r["escalados"])})
+    elenco_lista.sort(key=lambda e: (-(e["cv"] or 0), e["nome"].lower()))
+
+    # Sugestão para a próxima escalação: sai quem já faltou, entra reserva confiável
+    sugestao = None
+    if atual:
+        tirar = [e for e in elenco_lista if e["tag"] in atual["escalados"] and e["faltas"]]
+        colocar = [e for e in elenco_lista if e["tag"] not in atual["escalados"] and not e["faltas"]
+                   and e["pref"] != "out"]
+        # Quem se inscreveu na lista do WhatsApp vem primeiro; depois por CV (lista já ordenada por CV)
+        colocar.sort(key=lambda e: e["tag"] not in tags_inscritos)
+        sugestao = {"tirar": tirar, "colocar": colocar[:max(len(tirar), 3)]}
+
+    return {
+        "em_liga": em_liga, "vagas": regras["liga_vagas"],
+        "inscritos": inscritos, "nao_encontrados": nao_encontrados, "fora_da_lista": fora_da_lista,
+        "elenco": elenco_lista, "n_rodadas": len(rodadas), "sugestao": sugestao,
     }
 
 
@@ -810,6 +957,7 @@ def analisar(cfg) -> dict:
         "guerra_atual": _guerra_atual(ler_json(pasta / "atual" / "guerra.json", {}), cfg.clan_tag, regras, agora),
         "ultima_guerra": _ultima_guerra(pasta, cfg.clan_tag),
         "liga": _liga(pasta, cfg.clan_tag),
+        "liga_inscricao": _liga_inscricao(pasta, cfg.pasta_manual, cla, cfg.clan_tag, regras),
         "raide_atual": raide_atual,
         "raide_encerrado": raide_encerrado,
         "doacoes": doacoes,

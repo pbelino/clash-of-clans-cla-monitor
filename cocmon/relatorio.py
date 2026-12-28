@@ -143,6 +143,17 @@ def gerar_markdown(a: dict) -> str:
         texto += f"_Histórico insuficiente (primeiro registro: {i['primeiro']})._\n"
     partes.append(texto)
 
+    li = a.get("liga_inscricao")
+    if li:
+        texto = f"## Inscrição da Liga ({len(li['inscritos'])} reconhecidos, {li['vagas']} vagas)\n\n"
+        texto += _tabela(["Lista", "No jogo", "CV", "Preferência", "No elenco"],
+                         [[i["texto"], i["nome"] + (" (reserva)" if i["reserva"] else ""), i["cv"],
+                           {"in": "🟢", "out": "🔴"}.get(i["pref"], "?"),
+                           {True: "sim", False: "não", None: "-"}[i["no_elenco"]]] for i in li["inscritos"]])
+        if li["nao_encontrados"]:
+            texto += "\nNão encontrados no clã: " + ", ".join(li["nao_encontrados"]) + "\n"
+        partes.append(texto)
+
     j = a["jogos"]
     texto = "## Jogos do clã\n\n"
     if j:
@@ -305,6 +316,21 @@ def _bloco_situacao(a: dict) -> list[str]:
     return [f"📋 *SITUAÇÃO DE {a['temporada']['mes'].upper()}*"] + linhas
 
 
+def _bloco_liga_inscricao(a: dict) -> list[str]:
+    """Lista da Liga atualizada (nomes como estão no jogo), pronta para reenviar no grupo."""
+    li = a.get("liga_inscricao")
+    if not li or li["em_liga"] or not (li["inscritos"] or li["nao_encontrados"]):
+        return []
+    titulares = [i for i in li["inscritos"] if not i["reserva"]]
+    reservas = [i for i in li["inscritos"] if i["reserva"]]
+    linhas = [f"🏅 *INSCRIÇÃO DA LIGA* — {len(titulares)}/{li['vagas']}"]
+    linhas += [f"{n} - {i['nome']}" for n, i in enumerate(titulares, 1)]
+    linhas += [f"{n} - " for n in range(len(titulares) + 1, li["vagas"] + 1)]
+    if reservas:
+        linhas += ["", "*Reservas*"] + [f"{n} - {i['nome']}" for n, i in enumerate(reservas, 1)]
+    return linhas
+
+
 def gerar_blocos_whatsapp(a: dict) -> dict[str, str]:
     """
     Uma mensagem por assunto, cada uma com o cabeçalho do clã, para os
@@ -312,7 +338,8 @@ def gerar_blocos_whatsapp(a: dict) -> dict[str, str]:
     """
     cabecalho = f"🛡️ *{a['cla']['nome'].upper()}* — {fmt_data(a['agora'], a['fuso'], '%d/%m %H:%M')}"
     partes = {
-        "guerra": _bloco_guerra(a), "liga": _bloco_liga(a), "raide": _bloco_raide(a),
+        "guerra": _bloco_guerra(a), "liga": _bloco_liga(a), "liga_inscricao": _bloco_liga_inscricao(a),
+        "raide": _bloco_raide(a),
         "jogos": _bloco_jogos(a), "destaques": _bloco_destaques(a), "situacao": _bloco_situacao(a),
     }
     return {nome: "\n".join([cabecalho, ""] + linhas) + "\n" for nome, linhas in partes.items() if linhas}

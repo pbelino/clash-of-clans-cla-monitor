@@ -39,7 +39,7 @@ saídas apontando quem descumpriu as regras do clã:
 | `cocmon/analise.py` | Lê `dados/` (offline) e aplica as regras; devolve um dict usado por todas as saídas |
 | `cocmon/relatorio.py` | Gera `RELATORIO.md` e `WHATSAPP.txt` a partir do dict da análise |
 | `cocmon/painel.py` | Gera `docs/index.html` (HTML/CSS/JS num arquivo, sem bibliotecas) |
-| `manual/` | Dados digitados à mão (pontos dos Jogos do Clã) |
+| `manual/` | Dados digitados à mão: pontos dos Jogos do Clã, lista da Liga colada do WhatsApp (`liga_inscritos.txt`) |
 | `.github/workflows/monitor.yml` | Roda de hora em hora e comita os dados |
 
 ## Autenticação
@@ -58,6 +58,7 @@ saídas apontando quem descumpriu as regras do clã:
 | 1º ataque no espelho (mesma posição no mapa) | Sim | `_membros_da_guerra` |
 | Prazo do 1º ataque (12h) | Aproximado (checado a cada coleta; a API não dá hora do ataque) | `_guerra_atual` |
 | Ataques na Liga | Sim | `_liga` |
+| Inscrição da Liga × elenco, rodadas e sugestão de troca | Sim (lista manual + API) | `_liga_inscricao` |
 | Raide: participar e usar todos os ataques | Sim, cobrado no último encerrado (*) | `_raides` |
 | Doações | Sim (por temporada) | `_doacoes` |
 | Inatividade | Aproximado (sem mudança em troféus/doações; a API não dá último login) | `_inatividade` |
