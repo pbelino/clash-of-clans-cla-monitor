@@ -1,10 +1,10 @@
 # Relatório do clã
 
-_Atualizado em 28/12 16:39 (UTC-3)_
+_Atualizado em 28/12 23:30 (UTC-3)_
 
 ## Seinão? (#2C829YRCP)
 
-- Nível 13 · 45/50 membros
+- Nível 13 · 47/50 membros
 - Liga de guerra: Cristal II · Liga da capital: Cristal I
 - Guerras: 73 vitórias, sequência atual 0
 
@@ -14,10 +14,10 @@ _Atualizado em 28/12 16:39 (UTC-3)_
 |---|---|
 | Mais estrelas na guerra | Flávio Cactos (11), Kaus (11), PrEtInHO (10) |
 | 3 estrelas acima da posição | PrEtInHO (2x), Sr.Smith (1x) |
-| Maiores doadores | michel (66), TOMAZZO_RT (58), Sóquesei! (53) |
+| Maiores doadores | Jander (207), Sóquesei! (177), pimentinha (106) |
 | Maior saque no Raide | PrEtInHO (27023), Leo e teca ⚔️ (25172), 777J0KER (24315) |
 | Mais pontos nos Jogos do Clã | Leo e teca ⚔️ (10000), Marcos (10000), rodrigues25 (10000) |
-| Fiéis (em dia e participaram) | 6657ty56, 777J0KER, Belinoide, Caraxes, Dupla DoBarulho, Flávio Cactos, FX MARCÃO, Ganhabread, Kaus, Leo e teca ⚔️, LES69, Marcos, NARDO, OGEID, pimentinha, PrEtInHO, rodrigues25, Rony, Sr.Smith, THE FURIOS, Wallace Lima, 亗KingPhantom亗 |
+| Fiéis (em dia e participaram) | 6657ty56, 777J0KER, Belinoide, Caraxes, Dupla DoBarulho, Flávio Cactos, FX MARCÃO, Ganhabread, Kaus, Leo e teca ⚔️, LES69, Marcos, NARDO, OGEID, pimentinha, PrEtInHO, rodrigues25, Rony, Sr.Smith, Wallace Lima, 亗KingPhantom亗 |
 
 ## Situação dos membros (dezembro)
 
@@ -39,13 +39,23 @@ Atenção a partir de 2 pt · conversar a partir de 5 pt
 | 🟡 Atenção | victor | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
 | 🟡 Atenção | VWB | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
 
-32 membro(s) em dia.
+34 membro(s) em dia.
 
-## Guerra atual — Dia de preparação
+## Guerra atual — Dia de batalha
 
-Contra **Troublemaker||** · 0 x 0 estrelas · ataques 0/20 · termina 29/12 19:16
+Contra **Troublemaker||** · 28 x 7 estrelas · ataques 11/20 · termina 29/12 19:16
 
-_Preparação: confira o castelo de guerra._
+| # | Membro | Ataques | Pendência |
+|---|---|---|---|
+| 1 | Belinoide | 1/2 | falta ataque |
+| 3 | PrEtInHO | 1/2 | falta ataque |
+| 4 | THE FURIOS | 1/2 | falta ataque |
+| 5 | Marcos | 1/2 | falta ataque |
+| 6 | 777J0KER | 1/2 | falta ataque |
+| 7 | TOMAZZO_RT | 1/2 | falta ataque |
+| 8 | PEDRO _RT | 1/2 | falta ataque |
+| 9 | ErikVelho | 1/2 | falta ataque |
+| 10 | Wallace Lima | 1/2 | falta ataque |
 
 ## Última guerra encerrada
 
@@ -76,15 +86,18 @@ _O clã não está numa Liga agora._
 | Soap | 0 | não participou |
 | Rei macaco | 0 | não participou |
 | victor | 0 | não participou |
-| Ganhabread | 0 | não participou |
-| TOMAZZO_RT | 0 | não participou |
 | HelyTKD | 0 | não participou |
+| Ganhabread | 0 | não participou |
+| Conrado | 0 | não participou |
+| TOMAZZO_RT | 0 | não participou |
 | PEDRO _RT | 0 | não participou |
 | michel | 0 | não participou |
+| Klertinho | 0 | não participou |
 | R31GT0M4T3 | 0 | não participou |
+| Peba Clash | 0 | não participou |
 | Jander | 0 | não participou |
 | pimentinha | 0 | não participou |
-| Peba Clash | 0 | não participou |
+| agdcr | 0 | não participou |
 | ErikVelho | 0 | não participou |
 | BAGULA | 0 | não participou |
 | Leo e teh | 0 | não participou |
@@ -107,7 +120,7 @@ _Histórico insuficiente (primeiro registro: 2026-12-25)._
 
 ## Jogos do clã
 
-Jogos do Clã de dezembro/2026 · encerrado · total do clã 127150 · 18 bateram a meta de 2000 · pontos atualizados à mão em 28/12 09:07
+Jogos do Clã de dezembro/2026 · encerrado · total do clã 127150 · 17 bateram a meta de 2000 · pontos atualizados à mão em 28/12 09:07
 
 | Membro | Pontos |
 |---|---|
@@ -121,12 +134,15 @@ Jogos do Clã de dezembro/2026 · encerrado · total do clã 127150 · 18 batera
 | MAGIOLO | 350 |
 | GOOD OF WAR | 150 |
 | 6657ty56 | 0 |
+| agdcr | 0 |
 | BILLY | 0 |
+| Conrado | 0 |
 | ErikVelho | 0 |
 | GUIND.IGLIO | 0 |
 | HelyTKD | 0 |
 | Jander | 0 |
 | jusbins | 0 |
+| Klertinho | 0 |
 | Leo e teh | 0 |
 | michel | 0 |
 | Peba Clash | 0 |
@@ -151,8 +167,9 @@ _Precisa de 15 dias de histórico (desde 2026-12-25)._
 |---|---|---|---|---|
 | LES69 | 16 | 152 | 303 | 50 |
 | FX MARCÃO | 16 | 155 | 303 | 51 |
-| 777J0KER | 15 | 213 | 333 | 64 |
-| 6657ty56 | 16 | 208 | 298 | 70 |
+| 777J0KER | 15 | 214 | 333 | 64 |
+| PEDRO _RT | 11 | 90 | 132 | 68 |
+| 6657ty56 | 16 | 208 | 299 | 70 |
 
 ### Faltas recorrentes (últimos 4 eventos, sem olhar o mês)
 
@@ -166,24 +183,28 @@ _Nada a apontar._
 
 | Data | Membro | Movimento |
 |---|---|---|
+| 2026-12-29 | Conrado | entrou |
+| 2026-12-29 | Klertinho | entrou |
+| 2026-12-29 | agdcr | entrou |
+| 2026-12-29 | THE FURIOS | saiu |
 | 2026-12-28 | Leo e teh | entrou |
-| 2026-12-28 | Peba Clash | entrou |
 | 2026-12-28 | Jander | entrou |
+| 2026-12-28 | Peba Clash | entrou |
 | 2026-12-28 | Leobr | saiu |
-| 2026-12-27 | ErikVelho | entrou |
-| 2026-12-27 | jusbins | entrou |
-| 2026-12-27 | michel | entrou |
-| 2026-12-27 | wollverine | entrou |
 | 2026-12-27 | pimentinha | entrou |
-| 2026-12-27 | Ragnar.07 | saiu |
+| 2026-12-27 | wollverine | entrou |
+| 2026-12-27 | ErikVelho | entrou |
+| 2026-12-27 | michel | entrou |
+| 2026-12-27 | jusbins | entrou |
 | 2026-12-27 | rei Andre | saiu |
+| 2026-12-27 | Ragnar.07 | saiu |
+| 2026-12-27 | #Rei Yuri | saiu |
 | 2026-12-27 | joaojed23 | saiu |
 | 2026-12-27 | Night dream❤️ | saiu |
-| 2026-12-27 | #Rei Yuri | saiu |
 | 2026-12-27 | Diogo | saiu |
 | 2026-12-27 | Tigre | saiu |
-| 2026-12-26 | joaojed23 | entrou |
 | 2026-12-26 | HelyTKD | entrou |
-| 2026-12-26 | TOMAZZO_RT | entrou |
 | 2026-12-26 | PEDRO _RT | entrou |
+| 2026-12-26 | joaojed23 | entrou |
+| 2026-12-26 | TOMAZZO_RT | entrou |
 | 2026-12-26 | Tigre | entrou |
