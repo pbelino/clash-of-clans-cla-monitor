@@ -15,9 +15,9 @@
       "medium": "https://api-assets.clashofclans.com/badges/200/5bgx_6g9BSjpL36LA9DSN2XJX7neEQJk0f04MrAh50E.png"
     },
     "clanLevel": 13,
-    "attacks": 11,
+    "attacks": 12,
     "stars": 28,
-    "destructionPercentage": 96.4,
+    "destructionPercentage": 97.0,
     "members": [
       {
         "tag": "#G0J990J2Q",
@@ -34,7 +34,15 @@
             "duration": 86
           }
         ],
-        "opponentAttacks": 0
+        "opponentAttacks": 1,
+        "bestOpponentAttack": {
+          "attackerTag": "#GYY2V0PJQ",
+          "defenderTag": "#G0J990J2Q",
+          "stars": 2,
+          "destructionPercentage": 67,
+          "order": 16,
+          "duration": 107
+        }
       },
       {
         "tag": "#GJ2CUVV8Y",
@@ -82,9 +90,25 @@
             "destructionPercentage": 90,
             "order": 14,
             "duration": 180
+          },
+          {
+            "attackerTag": "#G2VUR8Y02",
+            "defenderTag": "#QGPVGQPL9",
+            "stars": 2,
+            "destructionPercentage": 80,
+            "order": 24,
+            "duration": 100
           }
         ],
-        "opponentAttacks": 0
+        "opponentAttacks": 1,
+        "bestOpponentAttack": {
+          "attackerTag": "#QGPVGQPL9",
+          "defenderTag": "#G2VUR8Y02",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 20,
+          "duration": 79
+        }
       },
       {
         "tag": "#GCGVLLC9C",
@@ -101,7 +125,15 @@
             "duration": 122
           }
         ],
-        "opponentAttacks": 0
+        "opponentAttacks": 2,
+        "bestOpponentAttack": {
+          "attackerTag": "#GYY2V0PJQ",
+          "defenderTag": "#GCGVLLC9C",
+          "stars": 1,
+          "destructionPercentage": 85,
+          "order": 17,
+          "duration": 95
+        }
       },
       {
         "tag": "#R9L9JRUY9",
@@ -118,7 +150,15 @@
             "duration": 50
           }
         ],
-        "opponentAttacks": 0
+        "opponentAttacks": 1,
+        "bestOpponentAttack": {
+          "attackerTag": "#Q9YLQJ2U8",
+          "defenderTag": "#R9L9JRUY9",
+          "stars": 2,
+          "destructionPercentage": 98,
+          "order": 21,
+          "duration": 180
+        }
       },
       {
         "tag": "#LU02LJL99",
@@ -135,7 +175,15 @@
             "duration": 153
           }
         ],
-        "opponentAttacks": 0
+        "opponentAttacks": 1,
+        "bestOpponentAttack": {
+          "attackerTag": "#QGPVGQPL9",
+          "defenderTag": "#LU02LJL99",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 18,
+          "duration": 78
+        }
       },
       {
         "tag": "#QUJ0PPL02",
@@ -169,7 +217,15 @@
             "duration": 97
           }
         ],
-        "opponentAttacks": 0
+        "opponentAttacks": 1,
+        "bestOpponentAttack": {
+          "attackerTag": "#QJL298RL0",
+          "defenderTag": "#9V0JVRCJ",
+          "stars": 2,
+          "destructionPercentage": 56,
+          "order": 23,
+          "duration": 77
+        }
       },
       {
         "tag": "#2CCVJVGQ",
@@ -186,14 +242,14 @@
             "duration": 73
           }
         ],
-        "opponentAttacks": 1,
+        "opponentAttacks": 2,
         "bestOpponentAttack": {
-          "attackerTag": "#QGL8Y82YR",
+          "attackerTag": "#GP90L9PUL",
           "defenderTag": "#2CCVJVGQ",
-          "stars": 2,
-          "destructionPercentage": 72,
-          "order": 3,
-          "duration": 94
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 15,
+          "duration": 130
         }
       },
       {
@@ -211,14 +267,14 @@
             "duration": 100
           }
         ],
-        "opponentAttacks": 1,
+        "opponentAttacks": 2,
         "bestOpponentAttack": {
-          "attackerTag": "#QGL8Y82YR",
+          "attackerTag": "#QJL298RL0",
           "defenderTag": "#L82Q9Q9G9",
-          "stars": 2,
-          "destructionPercentage": 80,
-          "order": 1,
-          "duration": 95
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 19,
+          "duration": 116
         }
       }
     ]
@@ -232,9 +288,9 @@
       "medium": "https://api-assets.clashofclans.com/badges/200/lFgwxXv51fWLGI09Iaef4BIyoTfenq1_GsA34jzFnAo.png"
     },
     "clanLevel": 10,
-    "attacks": 3,
-    "stars": 7,
-    "destructionPercentage": 25.2,
+    "attacks": 12,
+    "stars": 22,
+    "destructionPercentage": 80.6,
     "members": [
       {
         "tag": "#GQR8RJGCL",
@@ -264,6 +320,14 @@
             "destructionPercentage": 100,
             "order": 2,
             "duration": 117
+          },
+          {
+            "attackerTag": "#GP90L9PUL",
+            "defenderTag": "#2CCVJVGQ",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 15,
+            "duration": 130
           }
         ],
         "opponentAttacks": 1,
@@ -296,6 +360,24 @@
         "name": "H4nn3s",
         "townhallLevel": 11,
         "mapPosition": 8,
+        "attacks": [
+          {
+            "attackerTag": "#Q9YLQJ2U8",
+            "defenderTag": "#R9L9JRUY9",
+            "stars": 2,
+            "destructionPercentage": 98,
+            "order": 21,
+            "duration": 180
+          },
+          {
+            "attackerTag": "#Q9YLQJ2U8",
+            "defenderTag": "#GCGVLLC9C",
+            "stars": 0,
+            "destructionPercentage": 43,
+            "order": 22,
+            "duration": 64
+          }
+        ],
         "opponentAttacks": 1,
         "bestOpponentAttack": {
           "attackerTag": "#G0J990J2Q",
@@ -344,6 +426,24 @@
         "name": "Commander B",
         "townhallLevel": 11,
         "mapPosition": 7,
+        "attacks": [
+          {
+            "attackerTag": "#GYY2V0PJQ",
+            "defenderTag": "#G0J990J2Q",
+            "stars": 2,
+            "destructionPercentage": 67,
+            "order": 16,
+            "duration": 107
+          },
+          {
+            "attackerTag": "#GYY2V0PJQ",
+            "defenderTag": "#GCGVLLC9C",
+            "stars": 1,
+            "destructionPercentage": 85,
+            "order": 17,
+            "duration": 95
+          }
+        ],
         "opponentAttacks": 1,
         "bestOpponentAttack": {
           "attackerTag": "#QUJ0PPL02",
@@ -359,6 +459,24 @@
         "name": "Heiko 166",
         "townhallLevel": 19,
         "mapPosition": 1,
+        "attacks": [
+          {
+            "attackerTag": "#QJL298RL0",
+            "defenderTag": "#L82Q9Q9G9",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 19,
+            "duration": 116
+          },
+          {
+            "attackerTag": "#QJL298RL0",
+            "defenderTag": "#9V0JVRCJ",
+            "stars": 2,
+            "destructionPercentage": 56,
+            "order": 23,
+            "duration": 77
+          }
+        ],
         "opponentAttacks": 1,
         "bestOpponentAttack": {
           "attackerTag": "#9V0JVRCJ",
@@ -404,14 +522,32 @@
         "name": "Max2",
         "townhallLevel": 17,
         "mapPosition": 6,
-        "opponentAttacks": 1,
+        "attacks": [
+          {
+            "attackerTag": "#QGPVGQPL9",
+            "defenderTag": "#LU02LJL99",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 18,
+            "duration": 78
+          },
+          {
+            "attackerTag": "#QGPVGQPL9",
+            "defenderTag": "#G2VUR8Y02",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 20,
+            "duration": 79
+          }
+        ],
+        "opponentAttacks": 2,
         "bestOpponentAttack": {
-          "attackerTag": "#LU02LJL99",
+          "attackerTag": "#G2VUR8Y02",
           "defenderTag": "#QGPVGQPL9",
           "stars": 2,
-          "destructionPercentage": 74,
-          "order": 9,
-          "duration": 153
+          "destructionPercentage": 80,
+          "order": 24,
+          "duration": 100
         }
       }
     ]
