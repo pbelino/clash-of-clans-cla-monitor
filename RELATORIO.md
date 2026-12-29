@@ -1,6 +1,6 @@
 # Relatório do clã
 
-_Atualizado em 29/12 08:07 (UTC-3)_
+_Atualizado em 29/12 15:53 (UTC-3)_
 
 ## Seinão? (#2C829YRCP)
 
@@ -14,7 +14,7 @@ _Atualizado em 29/12 08:07 (UTC-3)_
 |---|---|
 | Mais estrelas na guerra | Flávio Cactos (11), Kaus (11), PrEtInHO (10) |
 | 3 estrelas acima da posição | PrEtInHO (2x), Sr.Smith (1x) |
-| Maiores doadores | Jander (207), Sóquesei! (177), michel (132) |
+| Maiores doadores | Jander (207), Gansolas45@ (177), Marcos (166) |
 | Maior saque no Raide | PrEtInHO (27023), Leo e teca ⚔️ (25172), 777J0KER (24315) |
 | Mais pontos nos Jogos do Clã | Leo e teca ⚔️ (10000), Marcos (10000), rodrigues25 (10000) |
 | Fiéis (em dia e participaram) | 6657ty56, 777J0KER, Belinoide, Caraxes, Dupla DoBarulho, Flávio Cactos, FX MARCÃO, Ganhabread, Kaus, Leo e teca ⚔️, LES69, Marcos, NARDO, OGEID, pimentinha, PrEtInHO, rodrigues25, Rony, Sr.Smith, Wallace Lima, 亗KingPhantom亗 |
@@ -29,13 +29,13 @@ Atenção a partir de 2 pt · conversar a partir de 5 pt
 | 🟡 Atenção | BAGULA | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
 | 🟡 Atenção | Ed1984 | 2 | guerra sem ataque (27/12) |
 | 🟡 Atenção | Flø$t@67 | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
+| 🟡 Atenção | Gansolas45@ | 2 | guerra sem ataque (24/12) |
 | 🟡 Atenção | GOOD OF WAR | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
 | 🟡 Atenção | GUIND.IGLIO | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
 | 🟡 Atenção | MAGIOLO | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
 | 🟡 Atenção | R31GT0M4T3 | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
 | 🟡 Atenção | Rei macaco | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
 | 🟡 Atenção | Soap | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
-| 🟡 Atenção | Sóquesei! | 2 | guerra sem ataque (24/12) |
 | 🟡 Atenção | victor | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
 | 🟡 Atenção | VWB | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
 
@@ -43,18 +43,15 @@ Atenção a partir de 2 pt · conversar a partir de 5 pt
 
 ## Guerra atual — Dia de batalha
 
-Contra **Troublemaker||** · 28 x 22 estrelas · ataques 12/20 · termina 29/12 19:16
+Contra **Troublemaker||** · 29 x 22 estrelas · ataques 15/20 · termina 29/12 19:16
 
 | # | Membro | Ataques | Pendência |
 |---|---|---|---|
-| 1 | Belinoide | 1/2 | falta ataque |
-| 3 | PrEtInHO | 1/2 | falta ataque |
 | 4 | THE FURIOS | 1/2 | falta ataque |
 | 6 | 777J0KER | 1/2 | falta ataque |
 | 7 | TOMAZZO_RT | 1/2 | falta ataque |
 | 8 | PEDRO _RT | 1/2 | falta ataque |
 | 9 | ErikVelho | 1/2 | falta ataque |
-| 10 | Wallace Lima | 1/2 | falta ataque |
 
 ## Última guerra encerrada
 
@@ -94,9 +91,9 @@ _O clã não está numa Liga agora._
 | Klertinho | 0 | não participou |
 | R31GT0M4T3 | 0 | não participou |
 | Jander | 0 | não participou |
-| pimentinha | 0 | não participou |
-| agdcr | 0 | não participou |
 | Peba Clash | 0 | não participou |
+| agdcr | 0 | não participou |
+| pimentinha | 0 | não participou |
 | ErikVelho | 0 | não participou |
 | BAGULA | 0 | não participou |
 | Leo e teh | 0 | não participou |
@@ -186,24 +183,24 @@ _Nada a apontar._
 | 2026-12-29 | Conrado | entrou |
 | 2026-12-29 | agdcr | entrou |
 | 2026-12-29 | THE FURIOS | saiu |
+| 2026-12-28 | Jander | entrou |
 | 2026-12-28 | Leo e teh | entrou |
 | 2026-12-28 | Peba Clash | entrou |
-| 2026-12-28 | Jander | entrou |
 | 2026-12-28 | Leobr | saiu |
-| 2026-12-27 | ErikVelho | entrou |
-| 2026-12-27 | jusbins | entrou |
-| 2026-12-27 | michel | entrou |
 | 2026-12-27 | wollverine | entrou |
+| 2026-12-27 | michel | entrou |
+| 2026-12-27 | jusbins | entrou |
 | 2026-12-27 | pimentinha | entrou |
-| 2026-12-27 | joaojed23 | saiu |
+| 2026-12-27 | ErikVelho | entrou |
+| 2026-12-27 | Night dream❤️ | saiu |
 | 2026-12-27 | Diogo | saiu |
+| 2026-12-27 | joaojed23 | saiu |
+| 2026-12-27 | Tigre | saiu |
 | 2026-12-27 | Ragnar.07 | saiu |
 | 2026-12-27 | rei Andre | saiu |
 | 2026-12-27 | #Rei Yuri | saiu |
-| 2026-12-27 | Tigre | saiu |
-| 2026-12-27 | Night dream❤️ | saiu |
-| 2026-12-26 | TOMAZZO_RT | entrou |
-| 2026-12-26 | PEDRO _RT | entrou |
-| 2026-12-26 | joaojed23 | entrou |
-| 2026-12-26 | Tigre | entrou |
 | 2026-12-26 | HelyTKD | entrou |
+| 2026-12-26 | TOMAZZO_RT | entrou |
+| 2026-12-26 | joaojed23 | entrou |
+| 2026-12-26 | PEDRO _RT | entrou |
+| 2026-12-26 | Tigre | entrou |
