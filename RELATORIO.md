@@ -1,10 +1,10 @@
 # Relatório do clã
 
-_Atualizado em 30/12 13:11 (UTC-3)_
+_Atualizado em 30/12 19:10 (UTC-3)_
 
 ## Seinão? (#2C829YRCP)
 
-- Nível 13 · 47/50 membros
+- Nível 13 · 48/50 membros
 - Liga de guerra: Cristal II · Liga da capital: Cristal I
 - Guerras: 74 vitórias, sequência atual 1
 
@@ -14,7 +14,7 @@ _Atualizado em 30/12 13:11 (UTC-3)_
 |---|---|
 | Mais estrelas na guerra | Flávio Cactos (11), Kaus (11), PrEtInHO (10) |
 | 3 estrelas acima da posição | PrEtInHO (2x), Sr.Smith (1x) |
-| Maiores doadores | Gansolas45@ (498), Belinoide (335), pimentinha (212) |
+| Maiores doadores | Gansolas45@ (564), Belinoide (491), GulosoDaSilva=) (282) |
 | Maior saque no Raide | PrEtInHO (27023), Leo e teca ⚔️ (25172), 777J0KER (24315) |
 | Mais pontos nos Jogos do Clã | Leo e teca ⚔️ (10000), Marcos (10000), rodrigues25 (10000) |
 | Fiéis (em dia e participaram) | 6657ty56, 777J0KER, Belinoide, Caraxes, Dupla DoBarulho, Flávio Cactos, FX MARCÃO, Ganhabread, Kaus, Leo e teca ⚔️, LES69, Marcos, NARDO, OGEID, pimentinha, PrEtInHO, rodrigues25, Rony, Sr.Smith, Wallace Lima, 亗KingPhantom亗 |
@@ -37,7 +37,7 @@ Atenção a partir de 2 pt · conversar a partir de 5 pt
 | 🟡 Atenção | victor | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
 | 🟡 Atenção | VWB | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
 
-36 membro(s) em dia.
+37 membro(s) em dia.
 
 ## Guerra atual — Dia de preparação
 
@@ -87,6 +87,7 @@ _O clã não está numa Liga agora._
 | GulosoDaSilva=) | 0 | não participou |
 | pimentinha | 0 | não participou |
 | ErikVelho | 0 | não participou |
+| Dieh | 0 | não participou |
 | BAGULA | 0 | não participou |
 | Leo e teh | 0 | não participou |
 | MAGIOLO | 0 | não participou |
@@ -100,9 +101,7 @@ _O clã não está numa Liga agora._
 
 Recebeu mais de 500 e doou menos de 100:
 
-| Membro | Doou | Recebeu |
-|---|---|---|
-| rodrigues25 | 66 | 522 |
+_Nada a apontar._
 
 ## Possível inatividade (10+ dias sem mudança)
 
@@ -128,6 +127,7 @@ Jogos do Clã de dezembro/2026 · encerrado · total do clã 127150 · 17 batera
 | agdcr | 0 |
 | BILLY | 0 |
 | Conrado | 0 |
+| Dieh | 0 |
 | ErikVelho | 0 |
 | GUIND.IGLIO | 0 |
 | GulosoDaSilva=) | 0 |
@@ -172,32 +172,33 @@ _Nada a apontar._
 
 | Data | Membro | Movimento |
 |---|---|---|
-| 2026-12-30 | @luiz | entrou |
+| 2026-12-30 | Dieh | entrou |
 | 2026-12-30 | GulosoDaSilva=) | entrou |
-| 2026-12-30 | Rei macaco | saiu |
+| 2026-12-30 | @luiz | entrou |
 | 2026-12-30 | Soap | saiu |
-| 2026-12-29 | agdcr | entrou |
+| 2026-12-30 | Rei macaco | saiu |
 | 2026-12-29 | Conrado | entrou |
+| 2026-12-29 | agdcr | entrou |
 | 2026-12-29 | Klertinho | entrou |
 | 2026-12-29 | THE FURIOS | saiu |
-| 2026-12-28 | Leo e teh | entrou |
-| 2026-12-28 | Peba Clash | entrou |
 | 2026-12-28 | Jander | entrou |
+| 2026-12-28 | Peba Clash | entrou |
+| 2026-12-28 | Leo e teh | entrou |
 | 2026-12-28 | Leobr | saiu |
-| 2026-12-27 | pimentinha | entrou |
-| 2026-12-27 | wollverine | entrou |
 | 2026-12-27 | michel | entrou |
+| 2026-12-27 | wollverine | entrou |
 | 2026-12-27 | jusbins | entrou |
 | 2026-12-27 | ErikVelho | entrou |
-| 2026-12-27 | Diogo | saiu |
-| 2026-12-27 | joaojed23 | saiu |
+| 2026-12-27 | pimentinha | entrou |
 | 2026-12-27 | Ragnar.07 | saiu |
+| 2026-12-27 | Diogo | saiu |
+| 2026-12-27 | rei Andre | saiu |
+| 2026-12-27 | joaojed23 | saiu |
+| 2026-12-27 | Tigre | saiu |
 | 2026-12-27 | #Rei Yuri | saiu |
 | 2026-12-27 | Night dream❤️ | saiu |
-| 2026-12-27 | Tigre | saiu |
-| 2026-12-27 | rei Andre | saiu |
-| 2026-12-26 | PEDRO _RT | entrou |
 | 2026-12-26 | TOMAZZO_RT | entrou |
+| 2026-12-26 | PEDRO _RT | entrou |
 | 2026-12-26 | joaojed23 | entrou |
-| 2026-12-26 | HelyTKD | entrou |
 | 2026-12-26 | Tigre | entrou |
+| 2026-12-26 | HelyTKD | entrou |
