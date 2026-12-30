@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "result": "win",
+      "endTime": "20261229T221642.000Z",
+      "teamSize": 10,
+      "attacksPerMember": 2,
+      "battleModifier": "none",
+      "clan": {
+        "tag": "#2C829YRCP",
+        "name": "Seinão?",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/5bgx_6g9BSjpL36LA9DSN2XJX7neEQJk0f04MrAh50E.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/5bgx_6g9BSjpL36LA9DSN2XJX7neEQJk0f04MrAh50E.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/5bgx_6g9BSjpL36LA9DSN2XJX7neEQJk0f04MrAh50E.png"
+        },
+        "clanLevel": 13,
+        "attacks": 15,
+        "stars": 29,
+        "destructionPercentage": 99.3,
+        "expEarned": 192
+      },
+      "opponent": {
+        "tag": "#2J92PL02Q",
+        "name": "Troublemaker||",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/lFgwxXv51fWLGI09Iaef4BIyoTfenq1_GsA34jzFnAo.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/lFgwxXv51fWLGI09Iaef4BIyoTfenq1_GsA34jzFnAo.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/lFgwxXv51fWLGI09Iaef4BIyoTfenq1_GsA34jzFnAo.png"
+        },
+        "clanLevel": 10,
+        "stars": 22,
+        "destructionPercentage": 80.6
+      }
+    },
+    {
       "result": "lose",
       "endTime": "20261227T223150.000Z",
       "teamSize": 10,
@@ -293,39 +326,6 @@
         "clanLevel": 25,
         "stars": 17,
         "destructionPercentage": 68.7
-      }
-    },
-    {
-      "result": "tie",
-      "endTime": "20261127T003050.000Z",
-      "teamSize": 10,
-      "attacksPerMember": 2,
-      "battleModifier": "none",
-      "clan": {
-        "tag": "#2C829YRCP",
-        "name": "Seinão?",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/glW7GwnMujf6J-EityZBeXKq3bbq5oWD9tARXG-GsYo.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/glW7GwnMujf6J-EityZBeXKq3bbq5oWD9tARXG-GsYo.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/glW7GwnMujf6J-EityZBeXKq3bbq5oWD9tARXG-GsYo.png"
-        },
-        "clanLevel": 12,
-        "attacks": 18,
-        "stars": 30,
-        "destructionPercentage": 100.0,
-        "expEarned": 173
-      },
-      "opponent": {
-        "tag": "#22PRVRJUJ",
-        "name": "Seventeen",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/pZVNGnp17w0_ErJ7tZX_82AmtnBzA2zKCeihWO1q8k0.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/pZVNGnp17w0_ErJ7tZX_82AmtnBzA2zKCeihWO1q8k0.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/pZVNGnp17w0_ErJ7tZX_82AmtnBzA2zKCeihWO1q8k0.png"
-        },
-        "clanLevel": 22,
-        "stars": 30,
-        "destructionPercentage": 100.0
       }
     }
   ],
