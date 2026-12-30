@@ -1,10 +1,10 @@
 # Relatório do clã
 
-_Atualizado em 30/12 04:57 (UTC-3)_
+_Atualizado em 30/12 13:11 (UTC-3)_
 
 ## Seinão? (#2C829YRCP)
 
-- Nível 13 · 49/50 membros
+- Nível 13 · 47/50 membros
 - Liga de guerra: Cristal II · Liga da capital: Cristal I
 - Guerras: 74 vitórias, sequência atual 1
 
@@ -14,7 +14,7 @@ _Atualizado em 30/12 04:57 (UTC-3)_
 |---|---|
 | Mais estrelas na guerra | Flávio Cactos (11), Kaus (11), PrEtInHO (10) |
 | 3 estrelas acima da posição | PrEtInHO (2x), Sr.Smith (1x) |
-| Maiores doadores | Gansolas45@ (303), Belinoide (217), pimentinha (212) |
+| Maiores doadores | Gansolas45@ (498), Belinoide (335), pimentinha (212) |
 | Maior saque no Raide | PrEtInHO (27023), Leo e teca ⚔️ (25172), 777J0KER (24315) |
 | Mais pontos nos Jogos do Clã | Leo e teca ⚔️ (10000), Marcos (10000), rodrigues25 (10000) |
 | Fiéis (em dia e participaram) | 6657ty56, 777J0KER, Belinoide, Caraxes, Dupla DoBarulho, Flávio Cactos, FX MARCÃO, Ganhabread, Kaus, Leo e teca ⚔️, LES69, Marcos, NARDO, OGEID, pimentinha, PrEtInHO, rodrigues25, Rony, Sr.Smith, Wallace Lima, 亗KingPhantom亗 |
@@ -34,8 +34,6 @@ Atenção a partir de 2 pt · conversar a partir de 5 pt
 | 🟡 Atenção | GUIND.IGLIO | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
 | 🟡 Atenção | MAGIOLO | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
 | 🟡 Atenção | R31GT0M4T3 | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
-| 🟡 Atenção | Rei macaco | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
-| 🟡 Atenção | Soap | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
 | 🟡 Atenção | victor | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
 | 🟡 Atenção | VWB | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
 
@@ -73,8 +71,6 @@ _O clã não está numa Liga agora._
 | Flø$t@67 | 0 | não participou |
 | VWB | 0 | não participou |
 | jusbins | 0 | não participou |
-| Soap | 0 | não participou |
-| Rei macaco | 0 | não participou |
 | victor | 0 | não participou |
 | HelyTKD | 0 | não participou |
 | Ganhabread | 0 | não participou |
@@ -86,10 +82,10 @@ _O clã não está numa Liga agora._
 | @luiz | 0 | não participou |
 | R31GT0M4T3 | 0 | não participou |
 | Peba Clash | 0 | não participou |
+| agdcr | 0 | não participou |
 | Jander | 0 | não participou |
 | GulosoDaSilva=) | 0 | não participou |
 | pimentinha | 0 | não participou |
-| agdcr | 0 | não participou |
 | ErikVelho | 0 | não participou |
 | BAGULA | 0 | não participou |
 | Leo e teh | 0 | não participou |
@@ -104,7 +100,9 @@ _O clã não está numa Liga agora._
 
 Recebeu mais de 500 e doou menos de 100:
 
-_Nada a apontar._
+| Membro | Doou | Recebeu |
+|---|---|---|
+| rodrigues25 | 66 | 522 |
 
 ## Possível inatividade (10+ dias sem mudança)
 
@@ -142,8 +140,6 @@ Jogos do Clã de dezembro/2026 · encerrado · total do clã 127150 · 17 batera
 | Peba Clash | 0 |
 | PEDRO _RT | 0 |
 | R31GT0M4T3 | 0 |
-| Rei macaco | 0 |
-| Soap | 0 |
 | TOMAZZO_RT | 0 |
 | VWB | 0 |
 | wollverine | 0 |
@@ -161,7 +157,7 @@ _Precisa de 15 dias de histórico (desde 2026-12-25)._
 |---|---|---|---|---|
 | LES69 | 16 | 152 | 304 | 50 |
 | FX MARCÃO | 16 | 156 | 303 | 51 |
-| 777J0KER | 15 | 214 | 333 | 64 |
+| 777J0KER | 15 | 214 | 326 | 66 |
 | 6657ty56 | 16 | 208 | 299 | 70 |
 
 ### Faltas recorrentes (últimos 4 eventos, sem olhar o mês)
@@ -176,30 +172,32 @@ _Nada a apontar._
 
 | Data | Membro | Movimento |
 |---|---|---|
-| 2026-12-30 | GulosoDaSilva=) | entrou |
 | 2026-12-30 | @luiz | entrou |
+| 2026-12-30 | GulosoDaSilva=) | entrou |
+| 2026-12-30 | Rei macaco | saiu |
+| 2026-12-30 | Soap | saiu |
+| 2026-12-29 | agdcr | entrou |
 | 2026-12-29 | Conrado | entrou |
 | 2026-12-29 | Klertinho | entrou |
-| 2026-12-29 | agdcr | entrou |
 | 2026-12-29 | THE FURIOS | saiu |
-| 2026-12-28 | Peba Clash | entrou |
 | 2026-12-28 | Leo e teh | entrou |
+| 2026-12-28 | Peba Clash | entrou |
 | 2026-12-28 | Jander | entrou |
 | 2026-12-28 | Leobr | saiu |
-| 2026-12-27 | jusbins | entrou |
 | 2026-12-27 | pimentinha | entrou |
-| 2026-12-27 | michel | entrou |
 | 2026-12-27 | wollverine | entrou |
+| 2026-12-27 | michel | entrou |
+| 2026-12-27 | jusbins | entrou |
 | 2026-12-27 | ErikVelho | entrou |
+| 2026-12-27 | Diogo | saiu |
 | 2026-12-27 | joaojed23 | saiu |
 | 2026-12-27 | Ragnar.07 | saiu |
-| 2026-12-27 | rei Andre | saiu |
-| 2026-12-27 | Night dream❤️ | saiu |
 | 2026-12-27 | #Rei Yuri | saiu |
-| 2026-12-27 | Diogo | saiu |
+| 2026-12-27 | Night dream❤️ | saiu |
 | 2026-12-27 | Tigre | saiu |
-| 2026-12-26 | joaojed23 | entrou |
+| 2026-12-27 | rei Andre | saiu |
 | 2026-12-26 | PEDRO _RT | entrou |
+| 2026-12-26 | TOMAZZO_RT | entrou |
+| 2026-12-26 | joaojed23 | entrou |
 | 2026-12-26 | HelyTKD | entrou |
 | 2026-12-26 | Tigre | entrou |
-| 2026-12-26 | TOMAZZO_RT | entrou |
