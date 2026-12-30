@@ -1,6 +1,6 @@
 # Relatório do clã
 
-_Atualizado em 29/12 21:44 (UTC-3)_
+_Atualizado em 30/12 04:57 (UTC-3)_
 
 ## Seinão? (#2C829YRCP)
 
@@ -85,11 +85,11 @@ _O clã não está numa Liga agora._
 | Klertinho | 0 | não participou |
 | @luiz | 0 | não participou |
 | R31GT0M4T3 | 0 | não participou |
+| Peba Clash | 0 | não participou |
 | Jander | 0 | não participou |
 | GulosoDaSilva=) | 0 | não participou |
-| Peba Clash | 0 | não participou |
-| agdcr | 0 | não participou |
 | pimentinha | 0 | não participou |
+| agdcr | 0 | não participou |
 | ErikVelho | 0 | não participou |
 | BAGULA | 0 | não participou |
 | Leo e teh | 0 | não participou |
@@ -182,24 +182,24 @@ _Nada a apontar._
 | 2026-12-29 | Klertinho | entrou |
 | 2026-12-29 | agdcr | entrou |
 | 2026-12-29 | THE FURIOS | saiu |
-| 2026-12-28 | Leo e teh | entrou |
 | 2026-12-28 | Peba Clash | entrou |
+| 2026-12-28 | Leo e teh | entrou |
 | 2026-12-28 | Jander | entrou |
 | 2026-12-28 | Leobr | saiu |
-| 2026-12-27 | pimentinha | entrou |
-| 2026-12-27 | ErikVelho | entrou |
 | 2026-12-27 | jusbins | entrou |
-| 2026-12-27 | wollverine | entrou |
+| 2026-12-27 | pimentinha | entrou |
 | 2026-12-27 | michel | entrou |
-| 2026-12-27 | Tigre | saiu |
-| 2026-12-27 | Ragnar.07 | saiu |
-| 2026-12-27 | Diogo | saiu |
+| 2026-12-27 | wollverine | entrou |
+| 2026-12-27 | ErikVelho | entrou |
 | 2026-12-27 | joaojed23 | saiu |
-| 2026-12-27 | #Rei Yuri | saiu |
+| 2026-12-27 | Ragnar.07 | saiu |
 | 2026-12-27 | rei Andre | saiu |
 | 2026-12-27 | Night dream❤️ | saiu |
+| 2026-12-27 | #Rei Yuri | saiu |
+| 2026-12-27 | Diogo | saiu |
+| 2026-12-27 | Tigre | saiu |
+| 2026-12-26 | joaojed23 | entrou |
+| 2026-12-26 | PEDRO _RT | entrou |
 | 2026-12-26 | HelyTKD | entrou |
 | 2026-12-26 | Tigre | entrou |
-| 2026-12-26 | PEDRO _RT | entrou |
-| 2026-12-26 | joaojed23 | entrou |
 | 2026-12-26 | TOMAZZO_RT | entrou |
