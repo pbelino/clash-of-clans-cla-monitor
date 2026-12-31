@@ -17,7 +17,7 @@
   },
   "clanLevel": 13,
   "clanPoints": 73400,
-  "clanBuilderBasePoints": 30901,
+  "clanBuilderBasePoints": 30889,
   "clanCapitalPoints": 2474,
   "capitalLeague": {
     "id": 85000012,
@@ -58,7 +58,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
         }
       },
-      "trophies": 181,
+      "trophies": 733,
       "builderBaseTrophies": 4494,
       "clanRank": 1,
       "previousClanRank": 1,
@@ -115,7 +115,7 @@
       "builderBaseTrophies": 3702,
       "clanRank": 2,
       "previousClanRank": 3,
-      "donations": 178,
+      "donations": 256,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -165,10 +165,10 @@
         }
       },
       "trophies": 646,
-      "builderBaseTrophies": 3456,
+      "builderBaseTrophies": 3399,
       "clanRank": 3,
       "previousClanRank": 2,
-      "donations": 564,
+      "donations": 725,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -191,8 +191,8 @@
         ]
       },
       "builderBaseLeague": {
-        "id": 44000027,
-        "name": "Steel League II"
+        "id": 44000026,
+        "name": "Steel League III"
       }
     },
     {
@@ -217,11 +217,11 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png"
         }
       },
-      "trophies": 333,
+      "trophies": 362,
       "builderBaseTrophies": 4798,
       "clanRank": 4,
       "previousClanRank": 4,
-      "donations": 491,
+      "donations": 496,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -466,7 +466,7 @@
       "builderBaseTrophies": 3741,
       "clanRank": 9,
       "previousClanRank": 9,
-      "donations": 0,
+      "donations": 31,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -600,59 +600,6 @@
       }
     },
     {
-      "tag": "#L90YYRU90",
-      "name": "Flø$t@67",
-      "role": "admin",
-      "townHallLevel": 15,
-      "expLevel": 180,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-        }
-      },
-      "leagueTier": {
-        "id": 105000023,
-        "name": "P.E.K.K.A League 23",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leaguetiers/125/0eDMQmsiZ0gs8xzViGfVETnYjwzgELTKwYhH3izevT4.png",
-          "large": "https://api-assets.clashofclans.com/leaguetiers/326/0eDMQmsiZ0gs8xzViGfVETnYjwzgELTKwYhH3izevT4.png"
-        }
-      },
-      "trophies": 137,
-      "builderBaseTrophies": 2839,
-      "clanRank": 12,
-      "previousClanRank": 12,
-      "donations": 0,
-      "donationsReceived": 0,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000002
-          },
-          {
-            "type": "walls",
-            "id": 82000052
-          },
-          {
-            "type": "roof",
-            "id": 82000036
-          },
-          {
-            "type": "decoration",
-            "id": 82000064
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000024,
-        "name": "Iron League II"
-      }
-    },
-    {
       "tag": "#Q8GQ9QUVY",
       "name": "VWB",
       "role": "admin",
@@ -674,9 +621,9 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/0eDMQmsiZ0gs8xzViGfVETnYjwzgELTKwYhH3izevT4.png"
         }
       },
-      "trophies": 89,
+      "trophies": 185,
       "builderBaseTrophies": 2604,
-      "clanRank": 13,
+      "clanRank": 12,
       "previousClanRank": 13,
       "donations": 0,
       "donationsReceived": 0,
@@ -706,6 +653,59 @@
       }
     },
     {
+      "tag": "#L90YYRU90",
+      "name": "Flø$t@67",
+      "role": "admin",
+      "townHallLevel": 15,
+      "expLevel": 180,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+        }
+      },
+      "leagueTier": {
+        "id": 105000023,
+        "name": "P.E.K.K.A League 23",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leaguetiers/125/0eDMQmsiZ0gs8xzViGfVETnYjwzgELTKwYhH3izevT4.png",
+          "large": "https://api-assets.clashofclans.com/leaguetiers/326/0eDMQmsiZ0gs8xzViGfVETnYjwzgELTKwYhH3izevT4.png"
+        }
+      },
+      "trophies": 137,
+      "builderBaseTrophies": 2839,
+      "clanRank": 13,
+      "previousClanRank": 12,
+      "donations": 0,
+      "donationsReceived": 0,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000002
+          },
+          {
+            "type": "walls",
+            "id": 82000052
+          },
+          {
+            "type": "roof",
+            "id": 82000036
+          },
+          {
+            "type": "decoration",
+            "id": 82000064
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000024,
+        "name": "Iron League II"
+      }
+    },
+    {
       "tag": "#Y8PU9VP28",
       "name": "jusbins",
       "role": "member",
@@ -731,7 +731,7 @@
       "builderBaseTrophies": 3452,
       "clanRank": 14,
       "previousClanRank": 14,
-      "donations": 58,
+      "donations": 188,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -780,7 +780,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/iTWXPUUFQy0uEb7NDpMTyzGMFOJvlC4SLAqlHYgC8do.png"
         }
       },
-      "trophies": 77,
+      "trophies": 97,
       "builderBaseTrophies": 2827,
       "clanRank": 15,
       "previousClanRank": 15,
@@ -919,7 +919,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/uizNRh8glQZuAbLdCa-EQSf3oJnge3nqoXHjtQ6O8pw.png"
         }
       },
-      "trophies": 134,
+      "trophies": 147,
       "builderBaseTrophies": 3102,
       "clanRank": 18,
       "previousClanRank": 19,
@@ -1185,7 +1185,7 @@
         }
       },
       "trophies": 0,
-      "builderBaseTrophies": 2666,
+      "builderBaseTrophies": 2699,
       "clanRank": 23,
       "previousClanRank": 25,
       "donations": 221,
@@ -1942,7 +1942,7 @@
       "name": "agdcr",
       "role": "member",
       "townHallLevel": 11,
-      "expLevel": 70,
+      "expLevel": 71,
       "league": {
         "id": 29000000,
         "name": "Unranked",
@@ -1993,11 +1993,11 @@
         }
       },
       "trophies": 348,
-      "builderBaseTrophies": 1909,
+      "builderBaseTrophies": 2007,
       "clanRank": 39,
       "previousClanRank": 39,
       "donations": 217,
-      "donationsReceived": 1508,
+      "donationsReceived": 1834,
       "playerHouse": {
         "elements": [
           {
@@ -2019,8 +2019,8 @@
         ]
       },
       "builderBaseLeague": {
-        "id": 44000019,
-        "name": "Copper League I"
+        "id": 44000020,
+        "name": "Brass League III"
       }
     },
     {
@@ -2102,8 +2102,8 @@
       "builderBaseTrophies": 1763,
       "clanRank": 41,
       "previousClanRank": 41,
-      "donations": 247,
-      "donationsReceived": 427,
+      "donations": 282,
+      "donationsReceived": 458,
       "builderBaseLeague": {
         "id": 44000017,
         "name": "Copper League III"
@@ -2295,7 +2295,7 @@
       "clanRank": 45,
       "previousClanRank": 46,
       "donations": 0,
-      "donationsReceived": 53,
+      "donationsReceived": 136,
       "playerHouse": {
         "elements": [
           {
@@ -2573,5 +2573,5 @@
     "name": "Português",
     "languageCode": "PT"
   },
-  "_coletado_em": "2026-12-30T22:10:23.588160+00:00"
+  "_coletado_em": "2026-12-31T02:47:22.066065+00:00"
 }
