@@ -17,7 +17,7 @@
   },
   "clanLevel": 13,
   "clanPoints": 73400,
-  "clanBuilderBasePoints": 30889,
+  "clanBuilderBasePoints": 30883,
   "clanCapitalPoints": 2474,
   "capitalLeague": {
     "id": 85000012,
@@ -114,8 +114,8 @@
       "trophies": 646,
       "builderBaseTrophies": 3702,
       "clanRank": 2,
-      "previousClanRank": 3,
-      "donations": 256,
+      "previousClanRank": 2,
+      "donations": 289,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -167,7 +167,7 @@
       "trophies": 646,
       "builderBaseTrophies": 3399,
       "clanRank": 3,
-      "previousClanRank": 2,
+      "previousClanRank": 3,
       "donations": 725,
       "donationsReceived": 0,
       "playerHouse": {
@@ -270,7 +270,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png"
         }
       },
-      "trophies": 402,
+      "trophies": 413,
       "builderBaseTrophies": 2985,
       "clanRank": 5,
       "previousClanRank": 5,
@@ -377,11 +377,11 @@
         }
       },
       "trophies": 290,
-      "builderBaseTrophies": 2783,
+      "builderBaseTrophies": 2733,
       "clanRank": 7,
       "previousClanRank": 7,
       "donations": 161,
-      "donationsReceived": 638,
+      "donationsReceived": 696,
       "builderBaseLeague": {
         "id": 44000023,
         "name": "Iron League III"
@@ -409,7 +409,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png"
         }
       },
-      "trophies": 81,
+      "trophies": 98,
       "builderBaseTrophies": 2374,
       "clanRank": 8,
       "previousClanRank": 8,
@@ -780,12 +780,12 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/iTWXPUUFQy0uEb7NDpMTyzGMFOJvlC4SLAqlHYgC8do.png"
         }
       },
-      "trophies": 97,
+      "trophies": 128,
       "builderBaseTrophies": 2827,
       "clanRank": 15,
       "previousClanRank": 15,
       "donations": 66,
-      "donationsReceived": 83,
+      "donationsReceived": 166,
       "playerHouse": {
         "elements": [
           {
@@ -922,7 +922,7 @@
       "trophies": 147,
       "builderBaseTrophies": 3102,
       "clanRank": 18,
-      "previousClanRank": 19,
+      "previousClanRank": 18,
       "donations": 58,
       "donationsReceived": 0,
       "playerHouse": {
@@ -975,7 +975,7 @@
       "trophies": 120,
       "builderBaseTrophies": 2672,
       "clanRank": 19,
-      "previousClanRank": 20,
+      "previousClanRank": 19,
       "donations": 58,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1028,7 +1028,7 @@
       "trophies": 30,
       "builderBaseTrophies": 1543,
       "clanRank": 20,
-      "previousClanRank": 21,
+      "previousClanRank": 20,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1081,7 +1081,7 @@
       "trophies": 0,
       "builderBaseTrophies": 3218,
       "clanRank": 21,
-      "previousClanRank": 23,
+      "previousClanRank": 21,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1134,7 +1134,7 @@
       "trophies": 149,
       "builderBaseTrophies": 2413,
       "clanRank": 22,
-      "previousClanRank": 24,
+      "previousClanRank": 22,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1185,9 +1185,9 @@
         }
       },
       "trophies": 0,
-      "builderBaseTrophies": 2699,
+      "builderBaseTrophies": 2757,
       "clanRank": 23,
-      "previousClanRank": 25,
+      "previousClanRank": 23,
       "donations": 221,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1240,7 +1240,7 @@
       "trophies": 0,
       "builderBaseTrophies": 2164,
       "clanRank": 24,
-      "previousClanRank": 26,
+      "previousClanRank": 24,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1290,10 +1290,10 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/a3zg3PSqri2WrWD8tGzKs0hJ5OrND1Rx1SJ45f5O0gE.png"
         }
       },
-      "trophies": 331,
+      "trophies": 347,
       "builderBaseTrophies": 2656,
       "clanRank": 25,
-      "previousClanRank": 27,
+      "previousClanRank": 25,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1346,7 +1346,7 @@
       "trophies": 71,
       "builderBaseTrophies": 1863,
       "clanRank": 26,
-      "previousClanRank": 28,
+      "previousClanRank": 26,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1399,7 +1399,7 @@
       "trophies": 40,
       "builderBaseTrophies": 1720,
       "clanRank": 27,
-      "previousClanRank": 29,
+      "previousClanRank": 27,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1452,7 +1452,7 @@
       "trophies": 0,
       "builderBaseTrophies": 2578,
       "clanRank": 28,
-      "previousClanRank": 30,
+      "previousClanRank": 28,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1505,7 +1505,7 @@
       "trophies": 0,
       "builderBaseTrophies": 2037,
       "clanRank": 29,
-      "previousClanRank": 31,
+      "previousClanRank": 29,
       "donations": 111,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1558,7 +1558,7 @@
       "trophies": 0,
       "builderBaseTrophies": 1283,
       "clanRank": 30,
-      "previousClanRank": 32,
+      "previousClanRank": 30,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1611,7 +1611,7 @@
       "trophies": 57,
       "builderBaseTrophies": 2947,
       "clanRank": 31,
-      "previousClanRank": 33,
+      "previousClanRank": 31,
       "donations": 132,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1664,7 +1664,7 @@
       "trophies": 25,
       "builderBaseTrophies": 2453,
       "clanRank": 32,
-      "previousClanRank": 34,
+      "previousClanRank": 32,
       "donations": 58,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1715,9 +1715,9 @@
         }
       },
       "trophies": 292,
-      "builderBaseTrophies": 2457,
+      "builderBaseTrophies": 2377,
       "clanRank": 33,
-      "previousClanRank": 35,
+      "previousClanRank": 33,
       "donations": 152,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1741,8 +1741,8 @@
         ]
       },
       "builderBaseLeague": {
-        "id": 44000022,
-        "name": "Brass League I"
+        "id": 44000021,
+        "name": "Brass League II"
       }
     },
     {
@@ -1770,7 +1770,7 @@
       "trophies": 435,
       "builderBaseTrophies": 2381,
       "clanRank": 34,
-      "previousClanRank": 36,
+      "previousClanRank": 34,
       "donations": 69,
       "donationsReceived": 67,
       "playerHouse": {
@@ -1821,9 +1821,9 @@
         }
       },
       "trophies": 195,
-      "builderBaseTrophies": 2227,
+      "builderBaseTrophies": 2221,
       "clanRank": 35,
-      "previousClanRank": 37,
+      "previousClanRank": 35,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1876,12 +1876,45 @@
       "trophies": 223,
       "builderBaseTrophies": 1645,
       "clanRank": 36,
-      "previousClanRank": 38,
+      "previousClanRank": 36,
       "donations": 0,
       "donationsReceived": 0,
       "builderBaseLeague": {
         "id": 44000016,
         "name": "Copper League IV"
+      }
+    },
+    {
+      "tag": "#R2JUYLCVQ",
+      "name": "pimentinha",
+      "role": "member",
+      "townHallLevel": 11,
+      "expLevel": 78,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+        }
+      },
+      "leagueTier": {
+        "id": 105000004,
+        "name": "Barbarian League 4",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leaguetiers/125/CoTrW7nhyiNIDCI4WHUK-0BuhOxibwd_tfASdtmMWFE.png",
+          "large": "https://api-assets.clashofclans.com/leaguetiers/326/CoTrW7nhyiNIDCI4WHUK-0BuhOxibwd_tfASdtmMWFE.png"
+        }
+      },
+      "trophies": 371,
+      "builderBaseTrophies": 1763,
+      "clanRank": 37,
+      "previousClanRank": 41,
+      "donations": 312,
+      "donationsReceived": 458,
+      "builderBaseLeague": {
+        "id": 44000017,
+        "name": "Copper League III"
       }
     },
     {
@@ -1908,8 +1941,8 @@
       },
       "trophies": 368,
       "builderBaseTrophies": 2214,
-      "clanRank": 37,
-      "previousClanRank": 42,
+      "clanRank": 38,
+      "previousClanRank": 37,
       "donations": 26,
       "donationsReceived": 198,
       "playerHouse": {
@@ -1961,8 +1994,8 @@
       },
       "trophies": 352,
       "builderBaseTrophies": 1385,
-      "clanRank": 38,
-      "previousClanRank": 43,
+      "clanRank": 39,
+      "previousClanRank": 38,
       "donations": 0,
       "donationsReceived": 0,
       "builderBaseLeague": {
@@ -1975,7 +2008,7 @@
       "name": "Jander",
       "role": "member",
       "townHallLevel": 11,
-      "expLevel": 84,
+      "expLevel": 85,
       "league": {
         "id": 29000000,
         "name": "Unranked",
@@ -1994,9 +2027,9 @@
       },
       "trophies": 348,
       "builderBaseTrophies": 2007,
-      "clanRank": 39,
+      "clanRank": 40,
       "previousClanRank": 39,
-      "donations": 217,
+      "donations": 295,
       "donationsReceived": 1834,
       "playerHouse": {
         "elements": [
@@ -2047,7 +2080,7 @@
       },
       "trophies": 339,
       "builderBaseTrophies": 1293,
-      "clanRank": 40,
+      "clanRank": 41,
       "previousClanRank": 40,
       "donations": 282,
       "donationsReceived": 36,
@@ -2077,39 +2110,6 @@
       }
     },
     {
-      "tag": "#R2JUYLCVQ",
-      "name": "pimentinha",
-      "role": "member",
-      "townHallLevel": 11,
-      "expLevel": 78,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-        }
-      },
-      "leagueTier": {
-        "id": 105000004,
-        "name": "Barbarian League 4",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leaguetiers/125/CoTrW7nhyiNIDCI4WHUK-0BuhOxibwd_tfASdtmMWFE.png",
-          "large": "https://api-assets.clashofclans.com/leaguetiers/326/CoTrW7nhyiNIDCI4WHUK-0BuhOxibwd_tfASdtmMWFE.png"
-        }
-      },
-      "trophies": 331,
-      "builderBaseTrophies": 1763,
-      "clanRank": 41,
-      "previousClanRank": 41,
-      "donations": 282,
-      "donationsReceived": 458,
-      "builderBaseLeague": {
-        "id": 44000017,
-        "name": "Copper League III"
-      }
-    },
-    {
       "tag": "#GCGVLLC9C",
       "name": "ErikVelho",
       "role": "member",
@@ -2134,7 +2134,7 @@
       "trophies": 239,
       "builderBaseTrophies": 1566,
       "clanRank": 42,
-      "previousClanRank": 44,
+      "previousClanRank": 42,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -2184,7 +2184,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/CoTrW7nhyiNIDCI4WHUK-0BuhOxibwd_tfASdtmMWFE.png"
         }
       },
-      "trophies": 61,
+      "trophies": 79,
       "builderBaseTrophies": 1946,
       "clanRank": 43,
       "previousClanRank": 0,
@@ -2240,7 +2240,7 @@
       "trophies": 0,
       "builderBaseTrophies": 2863,
       "clanRank": 44,
-      "previousClanRank": 45,
+      "previousClanRank": 43,
       "donations": 30,
       "donationsReceived": 0,
       "playerHouse": {
@@ -2293,7 +2293,7 @@
       "trophies": 0,
       "builderBaseTrophies": 3006,
       "clanRank": 45,
-      "previousClanRank": 46,
+      "previousClanRank": 44,
       "donations": 0,
       "donationsReceived": 136,
       "playerHouse": {
@@ -2346,7 +2346,7 @@
       "trophies": 0,
       "builderBaseTrophies": 2443,
       "clanRank": 46,
-      "previousClanRank": 47,
+      "previousClanRank": 45,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -2399,7 +2399,7 @@
       "trophies": 0,
       "builderBaseTrophies": 2822,
       "clanRank": 47,
-      "previousClanRank": 48,
+      "previousClanRank": 46,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -2452,7 +2452,7 @@
       "trophies": 0,
       "builderBaseTrophies": 2557,
       "clanRank": 48,
-      "previousClanRank": 49,
+      "previousClanRank": 47,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -2573,5 +2573,5 @@
     "name": "Português",
     "languageCode": "PT"
   },
-  "_coletado_em": "2026-12-31T02:47:22.066065+00:00"
+  "_coletado_em": "2026-12-31T11:04:35.281383+00:00"
 }
