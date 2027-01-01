@@ -2,6 +2,39 @@
   "items": [
     {
       "result": "win",
+      "endTime": "20261231T223358.000Z",
+      "teamSize": 15,
+      "attacksPerMember": 2,
+      "battleModifier": "none",
+      "clan": {
+        "tag": "#2C829YRCP",
+        "name": "Seinão?",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/5bgx_6g9BSjpL36LA9DSN2XJX7neEQJk0f04MrAh50E.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/5bgx_6g9BSjpL36LA9DSN2XJX7neEQJk0f04MrAh50E.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/5bgx_6g9BSjpL36LA9DSN2XJX7neEQJk0f04MrAh50E.png"
+        },
+        "clanLevel": 13,
+        "attacks": 22,
+        "stars": 43,
+        "destructionPercentage": 98.4,
+        "expEarned": 259
+      },
+      "opponent": {
+        "tag": "#2Q0J0RQ99",
+        "name": "Toasted Legion",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/xzGFjzqAoS7WEI_Lo25VwWY1n3BREFW9WczoloLU4O8.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/xzGFjzqAoS7WEI_Lo25VwWY1n3BREFW9WczoloLU4O8.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/xzGFjzqAoS7WEI_Lo25VwWY1n3BREFW9WczoloLU4O8.png"
+        },
+        "clanLevel": 18,
+        "stars": 42,
+        "destructionPercentage": 98.333336
+      }
+    },
+    {
+      "result": "win",
       "endTime": "20261229T221642.000Z",
       "teamSize": 10,
       "attacksPerMember": 2,
@@ -293,39 +326,6 @@
         "clanLevel": 16,
         "stars": 18,
         "destructionPercentage": 66.1
-      }
-    },
-    {
-      "result": "win",
-      "endTime": "20261129T012508.000Z",
-      "teamSize": 10,
-      "attacksPerMember": 2,
-      "battleModifier": "none",
-      "clan": {
-        "tag": "#2C829YRCP",
-        "name": "Seinão?",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/y9a6-FLSWDqZlbw50mtJDz-4hUrg4QUMsEj_U0G7sF4.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/y9a6-FLSWDqZlbw50mtJDz-4hUrg4QUMsEj_U0G7sF4.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/y9a6-FLSWDqZlbw50mtJDz-4hUrg4QUMsEj_U0G7sF4.png"
-        },
-        "clanLevel": 13,
-        "attacks": 16,
-        "stars": 30,
-        "destructionPercentage": 100.0,
-        "expEarned": 214
-      },
-      "opponent": {
-        "tag": "#228PY288",
-        "name": "Орск",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/iaMqDwHznt6xw-xNsKKraLh39qLSuNHYynzQbAHh48E.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/iaMqDwHznt6xw-xNsKKraLh39qLSuNHYynzQbAHh48E.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/iaMqDwHznt6xw-xNsKKraLh39qLSuNHYynzQbAHh48E.png"
-        },
-        "clanLevel": 25,
-        "stars": 17,
-        "destructionPercentage": 68.7
       }
     }
   ],

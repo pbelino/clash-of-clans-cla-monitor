@@ -1,6 +1,17 @@
 {
-  "atualizado_em": "2026-12-31T18:50:26.411577+00:00",
+  "atualizado_em": "2027-01-01T00:44:12.319032+00:00",
   "membros": [
+    {
+      "tag": "#QJVCVUUVR",
+      "nome": "GOOD OF WAR",
+      "status": "atencao",
+      "pontos": 4,
+      "faltas": [
+        "guerra sem ataque (31/12)",
+        "não participou do Raide (28/12)",
+        "abaixo da meta nos Jogos do Clã (28/12)"
+      ]
+    },
     {
       "tag": "#QJ8RV0JQV",
       "nome": "BILLY",
@@ -50,8 +61,8 @@
       ]
     },
     {
-      "tag": "#QJVCVUUVR",
-      "nome": "GOOD OF WAR",
+      "tag": "#8JRRJJYRP",
+      "nome": "GUIND.IGLIO",
       "status": "atencao",
       "pontos": 2,
       "faltas": [
@@ -60,12 +71,13 @@
       ]
     },
     {
-      "tag": "#8JRRJJYRP",
-      "nome": "GUIND.IGLIO",
+      "tag": "#G9Y9U22VP",
+      "nome": "LES69",
       "status": "atencao",
       "pontos": 2,
       "faltas": [
-        "não participou do Raide (28/12)",
+        "guerra com 1 ataque (31/12)",
+        "Raide incompleto (28/12)",
         "abaixo da meta nos Jogos do Clã (28/12)"
       ]
     },
@@ -77,6 +89,25 @@
       "faltas": [
         "não participou do Raide (28/12)",
         "abaixo da meta nos Jogos do Clã (28/12)"
+      ]
+    },
+    {
+      "tag": "#G2VUR8Y02",
+      "nome": "Marcos",
+      "status": "atencao",
+      "pontos": 2,
+      "faltas": [
+        "guerra com 1 ataque 2x (27 e 31/12)",
+        "1º ataque fora do espelho 2x (27 e 31/12)"
+      ]
+    },
+    {
+      "tag": "#G0J990J2Q",
+      "nome": "PEDRO _RT",
+      "status": "atencao",
+      "pontos": 2,
+      "faltas": [
+        "guerra sem ataque (31/12)"
       ]
     },
     {

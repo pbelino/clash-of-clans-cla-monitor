@@ -1,23 +1,23 @@
 # Relatório do clã
 
-_Atualizado em 31/12 15:50 (UTC-3)_
+_Atualizado em 31/12 21:44 (UTC-3)_
 
 ## Seinão? (#2C829YRCP)
 
 - Nível 13 · 48/50 membros
 - Liga de guerra: Cristal II · Liga da capital: Cristal I
-- Guerras: 74 vitórias, sequência atual 1
+- Guerras: 75 vitórias, sequência atual 2
 
 ## Destaques de dezembro
 
 | Destaque | Quem |
 |---|---|
-| Mais estrelas na guerra | Flávio Cactos (11), Kaus (11), PrEtInHO (10) |
-| 3 estrelas acima da posição | PrEtInHO (2x), Sr.Smith (1x) |
+| Mais estrelas na guerra | Flávio Cactos (17), PrEtInHO (16), rodrigues25 (15) |
+| 3 estrelas acima da posição | PrEtInHO (3x), Sr.Smith (1x) |
 | Maiores doadores | Gansolas45@ (792), Belinoide (556), PrEtInHO (353) |
 | Maior saque no Raide | PrEtInHO (27023), Leo e teca ⚔️ (25172), 777J0KER (24315) |
 | Mais pontos nos Jogos do Clã | Leo e teca ⚔️ (10000), Marcos (10000), rodrigues25 (10000) |
-| Fiéis (em dia e participaram) | 6657ty56, 777J0KER, Belinoide, Caraxes, Dupla DoBarulho, Flávio Cactos, FX MARCÃO, Ganhabread, Kaus, Leo e teca ⚔️, LES69, Marcos, NARDO, OGEID, pimentinha, PrEtInHO, rodrigues25, Rony, Sr.Smith, Wallace Lima, 亗KingPhantom亗 |
+| Fiéis (em dia e participaram) | 6657ty56, 777J0KER, Belinoide, Caraxes, Dupla DoBarulho, ErikVelho, Flávio Cactos, FX MARCÃO, Ganhabread, Jander, Kaus, Leo e teca ⚔️, NARDO, OGEID, Peba Clash, pimentinha, PrEtInHO, rodrigues25, Rony, Sr.Smith, TOMAZZO_RT, Wallace Lima, 亗KingPhantom亗 |
 
 ## Situação dos membros (dezembro)
 
@@ -25,43 +25,39 @@ Atenção a partir de 2 pt · conversar a partir de 5 pt
 
 | Status | Membro | Pontos | Faltas |
 |---|---|---|---|
+| 🟡 Atenção | GOOD OF WAR | 4 | guerra sem ataque (31/12); não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
 | 🟡 Atenção | BILLY | 3 | guerra sem ataque (24/12); abaixo da meta nos Jogos do Clã (28/12) |
 | 🟡 Atenção | BAGULA | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
 | 🟡 Atenção | Ed1984 | 2 | guerra sem ataque (27/12) |
 | 🟡 Atenção | Flø$t@67 | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
 | 🟡 Atenção | Gansolas45@ | 2 | guerra sem ataque (24/12) |
-| 🟡 Atenção | GOOD OF WAR | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
 | 🟡 Atenção | GUIND.IGLIO | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
+| 🟡 Atenção | LES69 | 2 | guerra com 1 ataque (31/12); Raide incompleto (28/12); abaixo da meta nos Jogos do Clã (28/12) |
 | 🟡 Atenção | MAGIOLO | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
+| 🟡 Atenção | Marcos | 2 | guerra com 1 ataque 2x (27 e 31/12); 1º ataque fora do espelho 2x (27 e 31/12) |
+| 🟡 Atenção | PEDRO _RT | 2 | guerra sem ataque (31/12) |
 | 🟡 Atenção | R31GT0M4T3 | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
 | 🟡 Atenção | victor | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
 | 🟡 Atenção | VWB | 2 | não participou do Raide (28/12); abaixo da meta nos Jogos do Clã (28/12) |
 
-37 membro(s) em dia.
+34 membro(s) em dia.
 
-## Guerra atual — Dia de batalha
+## Guerra atual — Guerra encerrada
 
-Contra **Toasted Legion** · 43 x 42 estrelas · ataques 22/30 · termina 31/12 19:33
-
-| # | Membro | Ataques | Pendência |
-|---|---|---|---|
-| 6 | Marcos | 1/2 | falta ataque; 1º ataque fora do espelho |
-| 8 | GOOD OF WAR | 0/2 | passou das 12h sem atacar |
-| 9 | LES69 | 1/2 | falta ataque |
-| 10 | TOMAZZO_RT | 1/2 | falta ataque; 1º ataque fora do espelho |
-| 11 | PEDRO _RT | 0/2 | passou das 12h sem atacar |
-| 14 | ErikVelho | 1/2 | falta ataque |
+_Sem guerra em andamento._
 
 ## Última guerra encerrada
 
-Derrota contra **FIGLI DI ARES** · 28 x 29 estrelas · 27/12 19:31
+Vitória contra **Toasted Legion** · 43 x 42 estrelas · 31/12 19:33
 
 | # | Membro | Ataques | Falta |
 |---|---|---|---|
-| 1 | Ed1984 | 0/2 | nenhum ataque |
-| 4 | PrEtInHO | 2/2 | 1º fora do espelho |
-| 5 | Marcos | 1/2 | só 1 ataque; 1º fora do espelho |
-| 8 | Kaus | 2/2 | 1º fora do espelho |
+| 6 | Marcos | 1/2 | só 1 ataque; 1º fora do espelho |
+| 8 | GOOD OF WAR | 0/2 | nenhum ataque |
+| 9 | LES69 | 1/2 | só 1 ataque |
+| 10 | TOMAZZO_RT | 1/2 | só 1 ataque; 1º fora do espelho |
+| 11 | PEDRO _RT | 0/2 | nenhum ataque |
+| 14 | ErikVelho | 1/2 | só 1 ataque |
 
 ## Liga de Guerra de Clãs
 
@@ -165,7 +161,7 @@ _Precisa de 15 dias de histórico (desde 2026-12-25)._
 | LES69 | 16 | 152 | 304 | 50 |
 | FX MARCÃO | 16 | 156 | 304 | 51 |
 | 777J0KER | 15 | 215 | 326 | 66 |
-| 6657ty56 | 16 | 208 | 299 | 70 |
+| 6657ty56 | 16 | 208 | 299 | 69 |
 
 ### Faltas recorrentes (últimos 4 eventos, sem olhar o mês)
 
@@ -179,33 +175,33 @@ _Nada a apontar._
 
 | Data | Membro | Movimento |
 |---|---|---|
-| 2026-12-30 | Dieh | entrou |
-| 2026-12-30 | @luiz | entrou |
 | 2026-12-30 | GulosoDaSilva=) | entrou |
-| 2026-12-30 | Rei macaco | saiu |
+| 2026-12-30 | @luiz | entrou |
+| 2026-12-30 | Dieh | entrou |
 | 2026-12-30 | Soap | saiu |
-| 2026-12-29 | Klertinho | entrou |
+| 2026-12-30 | Rei macaco | saiu |
 | 2026-12-29 | Conrado | entrou |
+| 2026-12-29 | Klertinho | entrou |
 | 2026-12-29 | agdcr | entrou |
 | 2026-12-29 | THE FURIOS | saiu |
-| 2026-12-28 | Jander | entrou |
 | 2026-12-28 | Peba Clash | entrou |
 | 2026-12-28 | Leo e teh | entrou |
+| 2026-12-28 | Jander | entrou |
 | 2026-12-28 | Leobr | saiu |
-| 2026-12-27 | ErikVelho | entrou |
 | 2026-12-27 | jusbins | entrou |
-| 2026-12-27 | michel | entrou |
 | 2026-12-27 | pimentinha | entrou |
+| 2026-12-27 | michel | entrou |
+| 2026-12-27 | ErikVelho | entrou |
 | 2026-12-27 | wollverine | entrou |
-| 2026-12-27 | joaojed23 | saiu |
 | 2026-12-27 | #Rei Yuri | saiu |
-| 2026-12-27 | Diogo | saiu |
-| 2026-12-27 | Tigre | saiu |
-| 2026-12-27 | Ragnar.07 | saiu |
 | 2026-12-27 | rei Andre | saiu |
+| 2026-12-27 | Ragnar.07 | saiu |
+| 2026-12-27 | Diogo | saiu |
+| 2026-12-27 | joaojed23 | saiu |
+| 2026-12-27 | Tigre | saiu |
 | 2026-12-27 | Night dream❤️ | saiu |
-| 2026-12-26 | HelyTKD | entrou |
-| 2026-12-26 | joaojed23 | entrou |
-| 2026-12-26 | TOMAZZO_RT | entrou |
-| 2026-12-26 | Tigre | entrou |
 | 2026-12-26 | PEDRO _RT | entrou |
+| 2026-12-26 | joaojed23 | entrou |
+| 2026-12-26 | Tigre | entrou |
+| 2026-12-26 | TOMAZZO_RT | entrou |
+| 2026-12-26 | HelyTKD | entrou |

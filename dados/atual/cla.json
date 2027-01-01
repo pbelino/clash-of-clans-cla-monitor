@@ -17,7 +17,7 @@
   },
   "clanLevel": 13,
   "clanPoints": 73400,
-  "clanBuilderBasePoints": 30926,
+  "clanBuilderBasePoints": 30935,
   "clanCapitalPoints": 2474,
   "capitalLeague": {
     "id": 85000012,
@@ -25,8 +25,8 @@
   },
   "requiredTrophies": 0,
   "warFrequency": "always",
-  "warWinStreak": 1,
-  "warWins": 74,
+  "warWinStreak": 2,
+  "warWins": 75,
   "warTies": 9,
   "warLosses": 30,
   "isWarLogPublic": true,
@@ -58,7 +58,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
         }
       },
-      "trophies": 733,
+      "trophies": 744,
       "builderBaseTrophies": 4494,
       "clanRank": 1,
       "previousClanRank": 1,
@@ -217,7 +217,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png"
         }
       },
-      "trophies": 362,
+      "trophies": 391,
       "builderBaseTrophies": 4798,
       "clanRank": 4,
       "previousClanRank": 4,
@@ -302,6 +302,59 @@
       }
     },
     {
+      "tag": "#L82LPLG20",
+      "name": "Leo e teca ⚔️",
+      "role": "coLeader",
+      "townHallLevel": 17,
+      "expLevel": 234,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+        }
+      },
+      "leagueTier": {
+        "id": 105000028,
+        "name": "Dragon League 28",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leaguetiers/125/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png",
+          "large": "https://api-assets.clashofclans.com/leaguetiers/326/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png"
+        }
+      },
+      "trophies": 467,
+      "builderBaseTrophies": 2374,
+      "clanRank": 6,
+      "previousClanRank": 8,
+      "donations": 0,
+      "donationsReceived": 0,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000004
+          },
+          {
+            "type": "walls",
+            "id": 82000048
+          },
+          {
+            "type": "roof",
+            "id": 82000081
+          },
+          {
+            "type": "decoration",
+            "id": 82000060
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000021,
+        "name": "Brass League II"
+      }
+    },
+    {
       "tag": "#LCY88UJYU",
       "name": "Kaus",
       "role": "coLeader",
@@ -325,7 +378,7 @@
       },
       "trophies": 302,
       "builderBaseTrophies": 3098,
-      "clanRank": 6,
+      "clanRank": 7,
       "previousClanRank": 6,
       "donations": 0,
       "donationsReceived": 0,
@@ -378,66 +431,13 @@
       },
       "trophies": 290,
       "builderBaseTrophies": 2733,
-      "clanRank": 7,
+      "clanRank": 8,
       "previousClanRank": 7,
       "donations": 161,
       "donationsReceived": 696,
       "builderBaseLeague": {
         "id": 44000023,
         "name": "Iron League III"
-      }
-    },
-    {
-      "tag": "#L82LPLG20",
-      "name": "Leo e teca ⚔️",
-      "role": "coLeader",
-      "townHallLevel": 17,
-      "expLevel": 234,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-        }
-      },
-      "leagueTier": {
-        "id": 105000028,
-        "name": "Dragon League 28",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leaguetiers/125/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png",
-          "large": "https://api-assets.clashofclans.com/leaguetiers/326/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png"
-        }
-      },
-      "trophies": 98,
-      "builderBaseTrophies": 2374,
-      "clanRank": 8,
-      "previousClanRank": 8,
-      "donations": 0,
-      "donationsReceived": 0,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000004
-          },
-          {
-            "type": "walls",
-            "id": 82000048
-          },
-          {
-            "type": "roof",
-            "id": 82000081
-          },
-          {
-            "type": "decoration",
-            "id": 82000060
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000021,
-        "name": "Brass League II"
       }
     },
     {
@@ -462,7 +462,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
         }
       },
-      "trophies": 49,
+      "trophies": 70,
       "builderBaseTrophies": 3741,
       "clanRank": 9,
       "previousClanRank": 9,
@@ -624,7 +624,7 @@
       "trophies": 217,
       "builderBaseTrophies": 2839,
       "clanRank": 12,
-      "previousClanRank": 12,
+      "previousClanRank": 13,
       "donations": 50,
       "donationsReceived": 0,
       "playerHouse": {
@@ -677,7 +677,7 @@
       "trophies": 185,
       "builderBaseTrophies": 2604,
       "clanRank": 13,
-      "previousClanRank": 13,
+      "previousClanRank": 12,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -849,7 +849,7 @@
       "name": "LES69",
       "role": "member",
       "townHallLevel": 16,
-      "expLevel": 105,
+      "expLevel": 106,
       "league": {
         "id": 29000000,
         "name": "Unranked",
@@ -1131,7 +1131,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/yS8XBv_a_SNtCpcofsWMFaojRNwO504Py7HyDCBCjYU.png"
         }
       },
-      "trophies": 149,
+      "trophies": 158,
       "builderBaseTrophies": 2502,
       "clanRank": 22,
       "previousClanRank": 22,
@@ -1821,7 +1821,7 @@
         }
       },
       "trophies": 195,
-      "builderBaseTrophies": 2221,
+      "builderBaseTrophies": 2296,
       "clanRank": 35,
       "previousClanRank": 35,
       "donations": 0,
@@ -1975,7 +1975,7 @@
       "name": "agdcr",
       "role": "member",
       "townHallLevel": 11,
-      "expLevel": 71,
+      "expLevel": 72,
       "league": {
         "id": 29000000,
         "name": "Unranked",
@@ -1993,14 +1993,14 @@
         }
       },
       "trophies": 352,
-      "builderBaseTrophies": 1385,
+      "builderBaseTrophies": 1500,
       "clanRank": 39,
       "previousClanRank": 38,
       "donations": 0,
       "donationsReceived": 0,
       "builderBaseLeague": {
-        "id": 44000013,
-        "name": "Stone League II"
+        "id": 44000015,
+        "name": "Copper League V"
       }
     },
     {
@@ -2026,7 +2026,7 @@
         }
       },
       "trophies": 348,
-      "builderBaseTrophies": 2076,
+      "builderBaseTrophies": 2050,
       "clanRank": 40,
       "previousClanRank": 39,
       "donations": 348,
@@ -2187,7 +2187,7 @@
       "trophies": 79,
       "builderBaseTrophies": 1946,
       "clanRank": 43,
-      "previousClanRank": 0,
+      "previousClanRank": 43,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -2240,7 +2240,7 @@
       "trophies": 0,
       "builderBaseTrophies": 2863,
       "clanRank": 44,
-      "previousClanRank": 43,
+      "previousClanRank": 44,
       "donations": 30,
       "donationsReceived": 0,
       "playerHouse": {
@@ -2293,7 +2293,7 @@
       "trophies": 0,
       "builderBaseTrophies": 3006,
       "clanRank": 45,
-      "previousClanRank": 44,
+      "previousClanRank": 45,
       "donations": 0,
       "donationsReceived": 136,
       "playerHouse": {
@@ -2346,7 +2346,7 @@
       "trophies": 0,
       "builderBaseTrophies": 2443,
       "clanRank": 46,
-      "previousClanRank": 45,
+      "previousClanRank": 46,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -2399,7 +2399,7 @@
       "trophies": 0,
       "builderBaseTrophies": 2822,
       "clanRank": 47,
-      "previousClanRank": 46,
+      "previousClanRank": 47,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -2452,7 +2452,7 @@
       "trophies": 0,
       "builderBaseTrophies": 2557,
       "clanRank": 48,
-      "previousClanRank": 47,
+      "previousClanRank": 48,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -2573,5 +2573,5 @@
     "name": "Português",
     "languageCode": "PT"
   },
-  "_coletado_em": "2026-12-31T18:50:25.904841+00:00"
+  "_coletado_em": "2027-01-01T00:43:56.334705+00:00"
 }
