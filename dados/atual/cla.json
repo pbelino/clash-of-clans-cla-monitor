@@ -17,7 +17,7 @@
   },
   "clanLevel": 13,
   "clanPoints": 73400,
-  "clanBuilderBasePoints": 30935,
+  "clanBuilderBasePoints": 30936,
   "clanCapitalPoints": 2474,
   "capitalLeague": {
     "id": 85000012,
@@ -114,7 +114,7 @@
       "trophies": 662,
       "builderBaseTrophies": 3440,
       "clanRank": 2,
-      "previousClanRank": 3,
+      "previousClanRank": 2,
       "donations": 792,
       "donationsReceived": 0,
       "playerHouse": {
@@ -167,7 +167,7 @@
       "trophies": 646,
       "builderBaseTrophies": 3702,
       "clanRank": 3,
-      "previousClanRank": 2,
+      "previousClanRank": 3,
       "donations": 353,
       "donationsReceived": 0,
       "playerHouse": {
@@ -221,7 +221,7 @@
       "builderBaseTrophies": 4798,
       "clanRank": 4,
       "previousClanRank": 4,
-      "donations": 556,
+      "donations": 622,
       "donationsReceived": 64,
       "playerHouse": {
         "elements": [
@@ -355,6 +355,39 @@
       }
     },
     {
+      "tag": "#GJ2CUVV8Y",
+      "name": "rodrigues25",
+      "role": "admin",
+      "townHallLevel": 17,
+      "expLevel": 184,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+        }
+      },
+      "leagueTier": {
+        "id": 105000028,
+        "name": "Dragon League 28",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leaguetiers/125/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png",
+          "large": "https://api-assets.clashofclans.com/leaguetiers/326/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png"
+        }
+      },
+      "trophies": 330,
+      "builderBaseTrophies": 2733,
+      "clanRank": 7,
+      "previousClanRank": 7,
+      "donations": 161,
+      "donationsReceived": 754,
+      "builderBaseLeague": {
+        "id": 44000023,
+        "name": "Iron League III"
+      }
+    },
+    {
       "tag": "#LCY88UJYU",
       "name": "Kaus",
       "role": "coLeader",
@@ -378,7 +411,7 @@
       },
       "trophies": 302,
       "builderBaseTrophies": 3098,
-      "clanRank": 7,
+      "clanRank": 8,
       "previousClanRank": 6,
       "donations": 0,
       "donationsReceived": 0,
@@ -405,39 +438,6 @@
       "builderBaseLeague": {
         "id": 44000025,
         "name": "Iron League I"
-      }
-    },
-    {
-      "tag": "#GJ2CUVV8Y",
-      "name": "rodrigues25",
-      "role": "admin",
-      "townHallLevel": 17,
-      "expLevel": 184,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-        }
-      },
-      "leagueTier": {
-        "id": 105000028,
-        "name": "Dragon League 28",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leaguetiers/125/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png",
-          "large": "https://api-assets.clashofclans.com/leaguetiers/326/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png"
-        }
-      },
-      "trophies": 290,
-      "builderBaseTrophies": 2733,
-      "clanRank": 8,
-      "previousClanRank": 7,
-      "donations": 161,
-      "donationsReceived": 696,
-      "builderBaseLeague": {
-        "id": 44000023,
-        "name": "Iron League III"
       }
     },
     {
@@ -624,7 +624,7 @@
       "trophies": 217,
       "builderBaseTrophies": 2839,
       "clanRank": 12,
-      "previousClanRank": 13,
+      "previousClanRank": 12,
       "donations": 50,
       "donationsReceived": 0,
       "playerHouse": {
@@ -674,10 +674,10 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/0eDMQmsiZ0gs8xzViGfVETnYjwzgELTKwYhH3izevT4.png"
         }
       },
-      "trophies": 185,
+      "trophies": 214,
       "builderBaseTrophies": 2604,
       "clanRank": 13,
-      "previousClanRank": 12,
+      "previousClanRank": 13,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -781,10 +781,10 @@
         }
       },
       "trophies": 163,
-      "builderBaseTrophies": 2827,
+      "builderBaseTrophies": 2833,
       "clanRank": 15,
       "previousClanRank": 15,
-      "donations": 66,
+      "donations": 131,
       "donationsReceived": 216,
       "playerHouse": {
         "elements": [
@@ -922,7 +922,7 @@
       "trophies": 263,
       "builderBaseTrophies": 2681,
       "clanRank": 18,
-      "previousClanRank": 19,
+      "previousClanRank": 18,
       "donations": 58,
       "donationsReceived": 0,
       "playerHouse": {
@@ -975,7 +975,7 @@
       "trophies": 257,
       "builderBaseTrophies": 3102,
       "clanRank": 19,
-      "previousClanRank": 18,
+      "previousClanRank": 19,
       "donations": 123,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1185,7 +1185,7 @@
         }
       },
       "trophies": 0,
-      "builderBaseTrophies": 2808,
+      "builderBaseTrophies": 2809,
       "clanRank": 23,
       "previousClanRank": 23,
       "donations": 221,
@@ -1375,6 +1375,59 @@
       }
     },
     {
+      "tag": "#QUJ0PPL02",
+      "name": "TOMAZZO_RT",
+      "role": "member",
+      "townHallLevel": 12,
+      "expLevel": 114,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+        }
+      },
+      "leagueTier": {
+        "id": 105000012,
+        "name": "Wizard League 12",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leaguetiers/125/A_ZoGbh1g8wYRWygsQ_wMgbVz8GXvvfavKwlSx8C8PQ.png",
+          "large": "https://api-assets.clashofclans.com/leaguetiers/326/A_ZoGbh1g8wYRWygsQ_wMgbVz8GXvvfavKwlSx8C8PQ.png"
+        }
+      },
+      "trophies": 46,
+      "builderBaseTrophies": 2037,
+      "clanRank": 27,
+      "previousClanRank": 29,
+      "donations": 206,
+      "donationsReceived": 0,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000006
+          },
+          {
+            "type": "walls",
+            "id": 82000049
+          },
+          {
+            "type": "roof",
+            "id": 82000031
+          },
+          {
+            "type": "decoration",
+            "id": 82000064
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000020,
+        "name": "Brass League III"
+      }
+    },
+    {
       "tag": "#GJGCL08RJ",
       "name": "Ganhabread",
       "role": "admin",
@@ -1398,7 +1451,7 @@
       },
       "trophies": 40,
       "builderBaseTrophies": 1720,
-      "clanRank": 27,
+      "clanRank": 28,
       "previousClanRank": 27,
       "donations": 0,
       "donationsReceived": 0,
@@ -1451,7 +1504,7 @@
       },
       "trophies": 29,
       "builderBaseTrophies": 2578,
-      "clanRank": 28,
+      "clanRank": 29,
       "previousClanRank": 28,
       "donations": 0,
       "donationsReceived": 0,
@@ -1478,59 +1531,6 @@
       "builderBaseLeague": {
         "id": 44000022,
         "name": "Brass League I"
-      }
-    },
-    {
-      "tag": "#QUJ0PPL02",
-      "name": "TOMAZZO_RT",
-      "role": "member",
-      "townHallLevel": 12,
-      "expLevel": 114,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-        }
-      },
-      "leagueTier": {
-        "id": 105000012,
-        "name": "Wizard League 12",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leaguetiers/125/A_ZoGbh1g8wYRWygsQ_wMgbVz8GXvvfavKwlSx8C8PQ.png",
-          "large": "https://api-assets.clashofclans.com/leaguetiers/326/A_ZoGbh1g8wYRWygsQ_wMgbVz8GXvvfavKwlSx8C8PQ.png"
-        }
-      },
-      "trophies": 16,
-      "builderBaseTrophies": 2037,
-      "clanRank": 29,
-      "previousClanRank": 29,
-      "donations": 206,
-      "donationsReceived": 0,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000006
-          },
-          {
-            "type": "walls",
-            "id": 82000049
-          },
-          {
-            "type": "roof",
-            "id": 82000031
-          },
-          {
-            "type": "decoration",
-            "id": 82000064
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000020,
-        "name": "Brass League III"
       }
     },
     {
@@ -1909,7 +1909,7 @@
       "trophies": 371,
       "builderBaseTrophies": 1763,
       "clanRank": 37,
-      "previousClanRank": 41,
+      "previousClanRank": 37,
       "donations": 312,
       "donationsReceived": 458,
       "builderBaseLeague": {
@@ -1942,7 +1942,7 @@
       "trophies": 368,
       "builderBaseTrophies": 2214,
       "clanRank": 38,
-      "previousClanRank": 37,
+      "previousClanRank": 38,
       "donations": 63,
       "donationsReceived": 198,
       "playerHouse": {
@@ -1971,11 +1971,64 @@
       }
     },
     {
+      "tag": "#G00RC9JU9",
+      "name": "GulosoDaSilva=)",
+      "role": "member",
+      "townHallLevel": 11,
+      "expLevel": 90,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+        }
+      },
+      "leagueTier": {
+        "id": 105000004,
+        "name": "Barbarian League 4",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leaguetiers/125/CoTrW7nhyiNIDCI4WHUK-0BuhOxibwd_tfASdtmMWFE.png",
+          "large": "https://api-assets.clashofclans.com/leaguetiers/326/CoTrW7nhyiNIDCI4WHUK-0BuhOxibwd_tfASdtmMWFE.png"
+        }
+      },
+      "trophies": 361,
+      "builderBaseTrophies": 921,
+      "clanRank": 39,
+      "previousClanRank": 41,
+      "donations": 317,
+      "donationsReceived": 36,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000006
+          },
+          {
+            "type": "walls",
+            "id": 82000049
+          },
+          {
+            "type": "roof",
+            "id": 82000046
+          },
+          {
+            "type": "decoration",
+            "id": 82000067
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000009,
+        "name": "Clay League I"
+      }
+    },
+    {
       "tag": "#LYJPV880C",
       "name": "agdcr",
       "role": "member",
       "townHallLevel": 11,
-      "expLevel": 72,
+      "expLevel": 73,
       "league": {
         "id": 29000000,
         "name": "Unranked",
@@ -1994,8 +2047,8 @@
       },
       "trophies": 352,
       "builderBaseTrophies": 1500,
-      "clanRank": 39,
-      "previousClanRank": 38,
+      "clanRank": 40,
+      "previousClanRank": 39,
       "donations": 0,
       "donationsReceived": 0,
       "builderBaseLeague": {
@@ -2027,10 +2080,10 @@
       },
       "trophies": 348,
       "builderBaseTrophies": 2050,
-      "clanRank": 40,
-      "previousClanRank": 39,
-      "donations": 348,
-      "donationsReceived": 2426,
+      "clanRank": 41,
+      "previousClanRank": 40,
+      "donations": 406,
+      "donationsReceived": 2557,
       "playerHouse": {
         "elements": [
           {
@@ -2054,59 +2107,6 @@
       "builderBaseLeague": {
         "id": 44000020,
         "name": "Brass League III"
-      }
-    },
-    {
-      "tag": "#G00RC9JU9",
-      "name": "GulosoDaSilva=)",
-      "role": "member",
-      "townHallLevel": 11,
-      "expLevel": 90,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-        }
-      },
-      "leagueTier": {
-        "id": 105000004,
-        "name": "Barbarian League 4",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leaguetiers/125/CoTrW7nhyiNIDCI4WHUK-0BuhOxibwd_tfASdtmMWFE.png",
-          "large": "https://api-assets.clashofclans.com/leaguetiers/326/CoTrW7nhyiNIDCI4WHUK-0BuhOxibwd_tfASdtmMWFE.png"
-        }
-      },
-      "trophies": 339,
-      "builderBaseTrophies": 965,
-      "clanRank": 41,
-      "previousClanRank": 40,
-      "donations": 317,
-      "donationsReceived": 36,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000006
-          },
-          {
-            "type": "walls",
-            "id": 82000049
-          },
-          {
-            "type": "roof",
-            "id": 82000046
-          },
-          {
-            "type": "decoration",
-            "id": 82000067
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000009,
-        "name": "Clay League I"
       }
     },
     {
@@ -2573,5 +2573,5 @@
     "name": "Português",
     "languageCode": "PT"
   },
-  "_coletado_em": "2027-01-01T00:43:56.334705+00:00"
+  "_coletado_em": "2027-01-01T08:27:02.826207+00:00"
 }
