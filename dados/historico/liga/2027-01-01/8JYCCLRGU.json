@@ -1,0 +1,249 @@
+{
+  "state": "preparation",
+  "teamSize": 15,
+  "preparationStartTime": "20270101T225928.000Z",
+  "startTime": "20270102T225925.000Z",
+  "endTime": "20270103T225925.000Z",
+  "clan": {
+    "tag": "#2C829YRCP",
+    "name": "Seinão?",
+    "badgeUrls": {
+      "small": "https://api-assets.clashofclans.com/badges/70/5bgx_6g9BSjpL36LA9DSN2XJX7neEQJk0f04MrAh50E.png",
+      "large": "https://api-assets.clashofclans.com/badges/512/5bgx_6g9BSjpL36LA9DSN2XJX7neEQJk0f04MrAh50E.png",
+      "medium": "https://api-assets.clashofclans.com/badges/200/5bgx_6g9BSjpL36LA9DSN2XJX7neEQJk0f04MrAh50E.png"
+    },
+    "clanLevel": 13,
+    "attacks": 0,
+    "stars": 0,
+    "destructionPercentage": 0.0,
+    "members": [
+      {
+        "tag": "#L90YYRU90",
+        "name": "Flø$t@67",
+        "townhallLevel": 15,
+        "mapPosition": 19,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#GJ2CUVV8Y",
+        "name": "rodrigues25",
+        "townhallLevel": 17,
+        "mapPosition": 5,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#GQGUP9UGG",
+        "name": "Ed1984",
+        "townhallLevel": 19,
+        "mapPosition": 1,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#9GQC0G9UP",
+        "name": "wollverine",
+        "townhallLevel": 16,
+        "mapPosition": 11,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#89VGPR88U",
+        "name": "Sr.Smith",
+        "townhallLevel": 16,
+        "mapPosition": 12,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#Y8PU9VP28",
+        "name": "jusbins",
+        "townhallLevel": 17,
+        "mapPosition": 9,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#PRJQYJRY",
+        "name": "Flávio Cactos",
+        "townhallLevel": 16,
+        "mapPosition": 14,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#LU02LJL99",
+        "name": "777J0KER",
+        "townhallLevel": 15,
+        "mapPosition": 23,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#LCY88UJYU",
+        "name": "Kaus",
+        "townhallLevel": 16,
+        "mapPosition": 16,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#L82LPLG20",
+        "name": "Leo e teca ⚔️",
+        "townhallLevel": 17,
+        "mapPosition": 4,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#9V0JVRCJ",
+        "name": "Belinoide",
+        "townhallLevel": 19,
+        "mapPosition": 2,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#Q8GQ9QUVY",
+        "name": "VWB",
+        "townhallLevel": 17,
+        "mapPosition": 7,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#8JRRJJYRP",
+        "name": "GUIND.IGLIO",
+        "townhallLevel": 15,
+        "mapPosition": 18,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#2CCVJVGQ",
+        "name": "PrEtInHO",
+        "townhallLevel": 17,
+        "mapPosition": 6,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#G80ULGCYG",
+        "name": "Gansolas45@",
+        "townhallLevel": 18,
+        "mapPosition": 3,
+        "opponentAttacks": 0
+      }
+    ]
+  },
+  "opponent": {
+    "tag": "#8GQ2P8VL",
+    "name": "INVISIBLE CLAN",
+    "badgeUrls": {
+      "small": "https://api-assets.clashofclans.com/badges/70/l11Wsc16ul4TDPGDQ6mDUqveZ_ZLE9YTnz4Ho6UTmKU.png",
+      "large": "https://api-assets.clashofclans.com/badges/512/l11Wsc16ul4TDPGDQ6mDUqveZ_ZLE9YTnz4Ho6UTmKU.png",
+      "medium": "https://api-assets.clashofclans.com/badges/200/l11Wsc16ul4TDPGDQ6mDUqveZ_ZLE9YTnz4Ho6UTmKU.png"
+    },
+    "clanLevel": 29,
+    "attacks": 0,
+    "stars": 0,
+    "destructionPercentage": 0.0,
+    "members": [
+      {
+        "tag": "#LQUYUV8RR",
+        "name": "Kaii",
+        "townhallLevel": 15,
+        "mapPosition": 22,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#QR8LGPUPY",
+        "name": "Izuku Midoriya",
+        "townhallLevel": 17,
+        "mapPosition": 12,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#8P9YLGLP2",
+        "name": "Troy",
+        "townhallLevel": 16,
+        "mapPosition": 19,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#LVY298222",
+        "name": "DragonHeart",
+        "townhallLevel": 18,
+        "mapPosition": 9,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#LYJUJ89P8",
+        "name": "ashley",
+        "townhallLevel": 17,
+        "mapPosition": 15,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#PGC0L8ULG",
+        "name": "jessmaldito",
+        "townhallLevel": 19,
+        "mapPosition": 4,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#YQR2RJ9G2",
+        "name": "Light Years",
+        "townhallLevel": 16,
+        "mapPosition": 16,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#2C8VG2VJQ",
+        "name": "BIRGUSLATRO",
+        "townhallLevel": 18,
+        "mapPosition": 5,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#QPGY0JVCL",
+        "name": "Alvin_#31",
+        "townhallLevel": 16,
+        "mapPosition": 17,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#8L0LUPLUY",
+        "name": "Black Magic",
+        "townhallLevel": 19,
+        "mapPosition": 2,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#9YYU9JQPV",
+        "name": "DenricH @DJ",
+        "townhallLevel": 19,
+        "mapPosition": 3,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#2V9VCLL0U",
+        "name": "bluedragon2020",
+        "townhallLevel": 19,
+        "mapPosition": 14,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#228QRCPCQ",
+        "name": "Jm.",
+        "townhallLevel": 19,
+        "mapPosition": 1,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#YQG08PQG9",
+        "name": "mr.alone",
+        "townhallLevel": 18,
+        "mapPosition": 8,
+        "opponentAttacks": 0
+      },
+      {
+        "tag": "#LYGGQPGV",
+        "name": "bench21",
+        "townhallLevel": 18,
+        "mapPosition": 7,
+        "opponentAttacks": 0
+      }
+    ]
+  },
+  "warStartTime": "20270102T225925.000Z",
+  "_warTag": "#8JYCCLRGU"
+}

@@ -1,10 +1,10 @@
 # Relatório do clã
 
-_Atualizado em 01/01 14:29 (UTC-3)_
+_Atualizado em 01/01 20:44 (UTC-3)_
 
 ## Seinão? (#2C829YRCP)
 
-- Nível 13 · 48/50 membros
+- Nível 13 · 49/50 membros
 - Liga de guerra: Cristal II · Liga da capital: Cristal I
 - Guerras: 75 vitórias, sequência atual 2
 
@@ -14,10 +14,11 @@ _Atualizado em 01/01 14:29 (UTC-3)_
 |---|---|
 | Mais estrelas na guerra | - |
 | 3 estrelas acima da posição | - |
-| Maiores doadores | Belinoide (858), Gansolas45@ (792), Jander (406) |
-| Maior saque no Raide | Ed1984 (22757), Gansolas45@ (22172), Peba Clash (21283) |
+| Maiores doadores | Belinoide (925), Gansolas45@ (792), Jander (406) |
+| Maior saque no Raide | TOMAZZO_RT (25965), Peba Clash (24448), PrEtInHO (23478) |
 | Mais pontos nos Jogos do Clã | Leo e teca ⚔️ (10000), Marcos (10000), rodrigues25 (10000) |
 | Fiéis (em dia e participaram) | 777J0KER, BAGULA, Belinoide, Caraxes, Dupla DoBarulho, Ed1984, Flávio Cactos, Flø$t@67, FX MARCÃO, Ganhabread, Gansolas45@, GOOD OF WAR, Kaus, Leo e teca ⚔️, LES69, MAGIOLO, Marcos, NARDO, OGEID, pimentinha, PrEtInHO, rodrigues25, Rony, Sr.Smith, victor, Wallace Lima |
+| Medalhas bônus da Liga (sugestão) | - |
 
 ## Situação dos membros (janeiro)
 
@@ -25,9 +26,9 @@ Atenção a partir de 2 pt · conversar a partir de 5 pt
 
 _Nada a apontar._
 
-48 membro(s) em dia.
+49 membro(s) em dia.
 
-## Guerra atual — Guerra encerrada
+## Guerra atual — Fora de guerra
 
 _Sem guerra em andamento._
 
@@ -46,11 +47,13 @@ Vitória contra **Toasted Legion** · 43 x 42 estrelas · 31/12 19:33
 
 ## Liga de Guerra de Clãs
 
-_O clã não está numa Liga agora._
+Temporada 2027-01-01 · situação: Preparação
+
+_Nada a apontar._
 
 ## Capital do clã / Raide
 
-**Em andamento** até 04/01 04:00: 8 de 48 já atacaram · 132.364 de ouro da capital
+**Em andamento** até 04/01 04:00: 18 de 49 já atacaram · 325.224 de ouro da capital
 
 **Último encerrado** (25/12 a 28/12): 24 participantes · 399.077 de ouro
 
@@ -66,6 +69,7 @@ _O clã não está numa Liga agora._
 | TOMAZZO_RT | 0 | não participou |
 | Ganhabread | 0 | não participou |
 | Conrado | 0 | não participou |
+| 01 | 0 | não participou |
 | michel | 0 | não participou |
 | PEDRO _RT | 0 | não participou |
 | Klertinho | 0 | não participou |
@@ -97,6 +101,10 @@ _Nada a apontar._
 
 _Histórico insuficiente (primeiro registro: 2026-12-25)._
 
+## Inscrição da Liga (0 reconhecidos, 15 vagas)
+
+_Nada a apontar._
+
 ## Jogos do clã
 
 Jogos do Clã de dezembro/2026 · encerrado · total do clã 127150 · 17 bateram a meta de 2000 · pontos atualizados à mão em 28/12 09:07
@@ -112,6 +120,7 @@ Jogos do Clã de dezembro/2026 · encerrado · total do clã 127150 · 17 batera
 | PrEtInHO | 450 |
 | MAGIOLO | 350 |
 | GOOD OF WAR | 150 |
+| 01 | 0 |
 | 6657ty56 | 0 |
 | @luiz | 0 |
 | agdcr | 0 |
@@ -162,33 +171,34 @@ _Nada a apontar._
 
 | Data | Membro | Movimento |
 |---|---|---|
+| 2027-01-01 | 01 | entrou |
 | 2026-12-30 | Dieh | entrou |
 | 2026-12-30 | GulosoDaSilva=) | entrou |
 | 2026-12-30 | @luiz | entrou |
 | 2026-12-30 | Rei macaco | saiu |
 | 2026-12-30 | Soap | saiu |
 | 2026-12-29 | agdcr | entrou |
-| 2026-12-29 | Conrado | entrou |
 | 2026-12-29 | Klertinho | entrou |
+| 2026-12-29 | Conrado | entrou |
 | 2026-12-29 | THE FURIOS | saiu |
-| 2026-12-28 | Jander | entrou |
 | 2026-12-28 | Peba Clash | entrou |
+| 2026-12-28 | Jander | entrou |
 | 2026-12-28 | Leo e teh | entrou |
 | 2026-12-28 | Leobr | saiu |
 | 2026-12-27 | jusbins | entrou |
 | 2026-12-27 | ErikVelho | entrou |
-| 2026-12-27 | michel | entrou |
 | 2026-12-27 | pimentinha | entrou |
+| 2026-12-27 | michel | entrou |
 | 2026-12-27 | wollverine | entrou |
-| 2026-12-27 | Diogo | saiu |
-| 2026-12-27 | rei Andre | saiu |
-| 2026-12-27 | Night dream❤️ | saiu |
-| 2026-12-27 | Tigre | saiu |
 | 2026-12-27 | joaojed23 | saiu |
+| 2026-12-27 | Tigre | saiu |
+| 2026-12-27 | Night dream❤️ | saiu |
 | 2026-12-27 | #Rei Yuri | saiu |
+| 2026-12-27 | rei Andre | saiu |
+| 2026-12-27 | Diogo | saiu |
 | 2026-12-27 | Ragnar.07 | saiu |
-| 2026-12-26 | Tigre | entrou |
-| 2026-12-26 | PEDRO _RT | entrou |
-| 2026-12-26 | joaojed23 | entrou |
 | 2026-12-26 | HelyTKD | entrou |
+| 2026-12-26 | joaojed23 | entrou |
 | 2026-12-26 | TOMAZZO_RT | entrou |
+| 2026-12-26 | PEDRO _RT | entrou |
+| 2026-12-26 | Tigre | entrou |
