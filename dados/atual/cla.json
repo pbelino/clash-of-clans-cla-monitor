@@ -17,7 +17,7 @@
   },
   "clanLevel": 13,
   "clanPoints": 73400,
-  "clanBuilderBasePoints": 30936,
+  "clanBuilderBasePoints": 30938,
   "clanCapitalPoints": 2474,
   "capitalLeague": {
     "id": 85000012,
@@ -58,12 +58,12 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
         }
       },
-      "trophies": 744,
+      "trophies": 769,
       "builderBaseTrophies": 4494,
       "clanRank": 1,
       "previousClanRank": 1,
       "donations": 157,
-      "donationsReceived": 0,
+      "donationsReceived": 124,
       "playerHouse": {
         "elements": [
           {
@@ -116,7 +116,7 @@
       "clanRank": 2,
       "previousClanRank": 2,
       "donations": 792,
-      "donationsReceived": 0,
+      "donationsReceived": 89,
       "playerHouse": {
         "elements": [
           {
@@ -221,7 +221,7 @@
       "builderBaseTrophies": 4798,
       "clanRank": 4,
       "previousClanRank": 4,
-      "donations": 622,
+      "donations": 858,
       "donationsReceived": 64,
       "playerHouse": {
         "elements": [
@@ -785,7 +785,7 @@
       "clanRank": 15,
       "previousClanRank": 15,
       "donations": 131,
-      "donationsReceived": 216,
+      "donationsReceived": 299,
       "playerHouse": {
         "elements": [
           {
@@ -833,7 +833,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/WkqDvnK0CXI-Nc0TNTKG_fSuzRYoLRC54HFOdMCxVTI.png"
         }
       },
-      "trophies": 424,
+      "trophies": 441,
       "builderBaseTrophies": 3119,
       "clanRank": 16,
       "previousClanRank": 16,
@@ -919,7 +919,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/uizNRh8glQZuAbLdCa-EQSf3oJnge3nqoXHjtQ6O8pw.png"
         }
       },
-      "trophies": 263,
+      "trophies": 290,
       "builderBaseTrophies": 2681,
       "clanRank": 18,
       "previousClanRank": 18,
@@ -976,7 +976,7 @@
       "builderBaseTrophies": 3102,
       "clanRank": 19,
       "previousClanRank": 19,
-      "donations": 123,
+      "donations": 183,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -1608,7 +1608,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/3kJYaYpDwKF8AEkwRLkm-947_t2mAhpEQcZJYulPPIA.png"
         }
       },
-      "trophies": 57,
+      "trophies": 81,
       "builderBaseTrophies": 2947,
       "clanRank": 31,
       "previousClanRank": 31,
@@ -1662,7 +1662,7 @@
         }
       },
       "trophies": 25,
-      "builderBaseTrophies": 2453,
+      "builderBaseTrophies": 2471,
       "clanRank": 32,
       "previousClanRank": 32,
       "donations": 129,
@@ -1803,7 +1803,7 @@
       "name": "@luiz",
       "role": "member",
       "townHallLevel": 10,
-      "expLevel": 71,
+      "expLevel": 72,
       "league": {
         "id": 29000000,
         "name": "Unranked",
@@ -1940,7 +1940,7 @@
         }
       },
       "trophies": 368,
-      "builderBaseTrophies": 2214,
+      "builderBaseTrophies": 2209,
       "clanRank": 38,
       "previousClanRank": 38,
       "donations": 63,
@@ -2046,7 +2046,7 @@
         }
       },
       "trophies": 352,
-      "builderBaseTrophies": 1500,
+      "builderBaseTrophies": 1550,
       "clanRank": 40,
       "previousClanRank": 39,
       "donations": 0,
@@ -2573,5 +2573,5 @@
     "name": "Português",
     "languageCode": "PT"
   },
-  "_coletado_em": "2027-01-01T08:27:02.826207+00:00"
+  "_coletado_em": "2027-01-01T17:29:44.633070+00:00"
 }

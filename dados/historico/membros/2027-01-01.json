@@ -1,15 +1,15 @@
 {
-  "coletado_em": "2027-01-01T08:27:02.826207+00:00",
+  "coletado_em": "2027-01-01T17:29:44.633070+00:00",
   "membros": [
     {
       "tag": "#GQGUP9UGG",
       "nome": "Ed1984",
       "cargo": "coLeader",
       "cv": 19,
-      "trofeus": 744,
+      "trofeus": 769,
       "trofeus_construtor": 4494,
       "doou": 157,
-      "recebeu": 0
+      "recebeu": 124
     },
     {
       "tag": "#G80ULGCYG",
@@ -19,7 +19,7 @@
       "trofeus": 662,
       "trofeus_construtor": 3440,
       "doou": 792,
-      "recebeu": 0
+      "recebeu": 89
     },
     {
       "tag": "#2CCVJVGQ",
@@ -38,7 +38,7 @@
       "cv": 19,
       "trofeus": 391,
       "trofeus_construtor": 4798,
-      "doou": 622,
+      "doou": 858,
       "recebeu": 64
     },
     {
@@ -149,14 +149,14 @@
       "trofeus": 163,
       "trofeus_construtor": 2833,
       "doou": 131,
-      "recebeu": 216
+      "recebeu": 299
     },
     {
       "tag": "#G2VUR8Y02",
       "nome": "Marcos",
       "cargo": "admin",
       "cv": 16,
-      "trofeus": 424,
+      "trofeus": 441,
       "trofeus_construtor": 3119,
       "doou": 166,
       "recebeu": 636
@@ -176,7 +176,7 @@
       "nome": "6657ty56",
       "cargo": "member",
       "cv": 16,
-      "trofeus": 263,
+      "trofeus": 290,
       "trofeus_construtor": 2681,
       "doou": 58,
       "recebeu": 0
@@ -188,7 +188,7 @@
       "cv": 16,
       "trofeus": 257,
       "trofeus_construtor": 3102,
-      "doou": 123,
+      "doou": 183,
       "recebeu": 0
     },
     {
@@ -306,7 +306,7 @@
       "nome": "michel",
       "cargo": "member",
       "cv": 12,
-      "trofeus": 57,
+      "trofeus": 81,
       "trofeus_construtor": 2947,
       "doou": 132,
       "recebeu": 0
@@ -317,7 +317,7 @@
       "cargo": "member",
       "cv": 11,
       "trofeus": 25,
-      "trofeus_construtor": 2453,
+      "trofeus_construtor": 2471,
       "doou": 129,
       "recebeu": 0
     },
@@ -377,7 +377,7 @@
       "cargo": "member",
       "cv": 10,
       "trofeus": 368,
-      "trofeus_construtor": 2214,
+      "trofeus_construtor": 2209,
       "doou": 63,
       "recebeu": 198
     },
@@ -397,7 +397,7 @@
       "cargo": "member",
       "cv": 11,
       "trofeus": 352,
-      "trofeus_construtor": 1500,
+      "trofeus_construtor": 1550,
       "doou": 0,
       "recebeu": 0
     },

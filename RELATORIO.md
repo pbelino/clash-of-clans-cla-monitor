@@ -1,6 +1,6 @@
 # Relatório do clã
 
-_Atualizado em 01/01 05:27 (UTC-3)_
+_Atualizado em 01/01 14:29 (UTC-3)_
 
 ## Seinão? (#2C829YRCP)
 
@@ -14,8 +14,8 @@ _Atualizado em 01/01 05:27 (UTC-3)_
 |---|---|
 | Mais estrelas na guerra | - |
 | 3 estrelas acima da posição | - |
-| Maiores doadores | Gansolas45@ (792), Belinoide (622), Jander (406) |
-| Maior saque no Raide | PrEtInHO (27023), Leo e teca ⚔️ (25172), 777J0KER (24315) |
+| Maiores doadores | Belinoide (858), Gansolas45@ (792), Jander (406) |
+| Maior saque no Raide | Ed1984 (22757), Gansolas45@ (22172), Peba Clash (21283) |
 | Mais pontos nos Jogos do Clã | Leo e teca ⚔️ (10000), Marcos (10000), rodrigues25 (10000) |
 | Fiéis (em dia e participaram) | 777J0KER, BAGULA, Belinoide, Caraxes, Dupla DoBarulho, Ed1984, Flávio Cactos, Flø$t@67, FX MARCÃO, Ganhabread, Gansolas45@, GOOD OF WAR, Kaus, Leo e teca ⚔️, LES69, MAGIOLO, Marcos, NARDO, OGEID, pimentinha, PrEtInHO, rodrigues25, Rony, Sr.Smith, victor, Wallace Lima |
 
@@ -49,6 +49,8 @@ Vitória contra **Toasted Legion** · 43 x 42 estrelas · 31/12 19:33
 _O clã não está numa Liga agora._
 
 ## Capital do clã / Raide
+
+**Em andamento** até 04/01 04:00: 8 de 48 já atacaram · 132.364 de ouro da capital
 
 **Último encerrado** (25/12 a 28/12): 24 participantes · 399.077 de ouro
 
@@ -160,33 +162,33 @@ _Nada a apontar._
 
 | Data | Membro | Movimento |
 |---|---|---|
+| 2026-12-30 | Dieh | entrou |
 | 2026-12-30 | GulosoDaSilva=) | entrou |
 | 2026-12-30 | @luiz | entrou |
-| 2026-12-30 | Dieh | entrou |
 | 2026-12-30 | Rei macaco | saiu |
 | 2026-12-30 | Soap | saiu |
-| 2026-12-29 | Klertinho | entrou |
-| 2026-12-29 | Conrado | entrou |
 | 2026-12-29 | agdcr | entrou |
+| 2026-12-29 | Conrado | entrou |
+| 2026-12-29 | Klertinho | entrou |
 | 2026-12-29 | THE FURIOS | saiu |
 | 2026-12-28 | Jander | entrou |
-| 2026-12-28 | Leo e teh | entrou |
 | 2026-12-28 | Peba Clash | entrou |
+| 2026-12-28 | Leo e teh | entrou |
 | 2026-12-28 | Leobr | saiu |
-| 2026-12-27 | wollverine | entrou |
-| 2026-12-27 | ErikVelho | entrou |
 | 2026-12-27 | jusbins | entrou |
-| 2026-12-27 | pimentinha | entrou |
+| 2026-12-27 | ErikVelho | entrou |
 | 2026-12-27 | michel | entrou |
+| 2026-12-27 | pimentinha | entrou |
+| 2026-12-27 | wollverine | entrou |
+| 2026-12-27 | Diogo | saiu |
 | 2026-12-27 | rei Andre | saiu |
+| 2026-12-27 | Night dream❤️ | saiu |
+| 2026-12-27 | Tigre | saiu |
 | 2026-12-27 | joaojed23 | saiu |
 | 2026-12-27 | #Rei Yuri | saiu |
-| 2026-12-27 | Tigre | saiu |
 | 2026-12-27 | Ragnar.07 | saiu |
-| 2026-12-27 | Night dream❤️ | saiu |
-| 2026-12-27 | Diogo | saiu |
+| 2026-12-26 | Tigre | entrou |
+| 2026-12-26 | PEDRO _RT | entrou |
 | 2026-12-26 | joaojed23 | entrou |
 | 2026-12-26 | HelyTKD | entrou |
-| 2026-12-26 | Tigre | entrou |
 | 2026-12-26 | TOMAZZO_RT | entrou |
-| 2026-12-26 | PEDRO _RT | entrou |

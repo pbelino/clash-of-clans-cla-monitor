@@ -1,6 +1,851 @@
 {
   "items": [
     {
+      "state": "ongoing",
+      "startTime": "20270101T070000.000Z",
+      "endTime": "20270104T070000.000Z",
+      "capitalTotalLoot": 132364,
+      "raidsCompleted": 1,
+      "totalAttacks": 39,
+      "enemyDistrictsDestroyed": 14,
+      "offensiveReward": 0,
+      "defensiveReward": 0,
+      "members": [
+        {
+          "tag": "#G00RC9JU9",
+          "name": "GulosoDaSilva=)",
+          "attacks": 3,
+          "attackLimit": 5,
+          "bonusAttackLimit": 1,
+          "capitalResourcesLooted": 9370
+        },
+        {
+          "tag": "#GQGUP9UGG",
+          "name": "Ed1984",
+          "attacks": 6,
+          "attackLimit": 5,
+          "bonusAttackLimit": 1,
+          "capitalResourcesLooted": 22757
+        },
+        {
+          "tag": "#9V0JVRCJ",
+          "name": "Belinoide",
+          "attacks": 6,
+          "attackLimit": 5,
+          "bonusAttackLimit": 1,
+          "capitalResourcesLooted": 17310
+        },
+        {
+          "tag": "#GRYGPC92L",
+          "name": "Peba Clash",
+          "attacks": 5,
+          "attackLimit": 5,
+          "bonusAttackLimit": 1,
+          "capitalResourcesLooted": 21283
+        },
+        {
+          "tag": "#R2JUYLCVQ",
+          "name": "pimentinha",
+          "attacks": 5,
+          "attackLimit": 5,
+          "bonusAttackLimit": 0,
+          "capitalResourcesLooted": 16755
+        },
+        {
+          "tag": "#GLGLC89CU",
+          "name": "Klertinho",
+          "attacks": 2,
+          "attackLimit": 5,
+          "bonusAttackLimit": 1,
+          "capitalResourcesLooted": 4927
+        },
+        {
+          "tag": "#LYJPV880C",
+          "name": "agdcr",
+          "attacks": 6,
+          "attackLimit": 5,
+          "bonusAttackLimit": 1,
+          "capitalResourcesLooted": 17790
+        },
+        {
+          "tag": "#G80ULGCYG",
+          "name": "Gansolas45@",
+          "attacks": 6,
+          "attackLimit": 5,
+          "bonusAttackLimit": 1,
+          "capitalResourcesLooted": 22172
+        }
+      ],
+      "attackLog": [
+        {
+          "defender": {
+            "tag": "#PY0GVV0Q",
+            "name": "dedicated few",
+            "level": 21,
+            "badgeUrls": {
+              "small": "https://api-assets.clashofclans.com/badges/70/pdoxaxcMnDnp7W5jyUF2yVVKgALAqcCopW4N11g_Gk0.png",
+              "large": "https://api-assets.clashofclans.com/badges/512/pdoxaxcMnDnp7W5jyUF2yVVKgALAqcCopW4N11g_Gk0.png",
+              "medium": "https://api-assets.clashofclans.com/badges/200/pdoxaxcMnDnp7W5jyUF2yVVKgALAqcCopW4N11g_Gk0.png"
+            }
+          },
+          "attackCount": 24,
+          "districtCount": 9,
+          "districtsDestroyed": 9,
+          "districts": [
+            {
+              "id": 70000000,
+              "name": "Capital Peak",
+              "districtHallLevel": 9,
+              "destructionPercent": 100,
+              "stars": 3,
+              "attackCount": 4,
+              "totalLooted": 12054,
+              "attacks": [
+                {
+                  "attacker": {
+                    "tag": "#LYJPV880C",
+                    "name": "agdcr"
+                  },
+                  "destructionPercent": 100,
+                  "stars": 3
+                },
+                {
+                  "attacker": {
+                    "tag": "#LYJPV880C",
+                    "name": "agdcr"
+                  },
+                  "destructionPercent": 88,
+                  "stars": 2
+                },
+                {
+                  "attacker": {
+                    "tag": "#LYJPV880C",
+                    "name": "agdcr"
+                  },
+                  "destructionPercent": 43,
+                  "stars": 1
+                },
+                {
+                  "attacker": {
+                    "tag": "#LYJPV880C",
+                    "name": "agdcr"
+                  },
+                  "destructionPercent": 36,
+                  "stars": 0
+                }
+              ]
+            },
+            {
+              "id": 70000001,
+              "name": "Barbarian Camp",
+              "districtHallLevel": 5,
+              "destructionPercent": 100,
+              "stars": 3,
+              "attackCount": 3,
+              "totalLooted": 10375,
+              "attacks": [
+                {
+                  "attacker": {
+                    "tag": "#GLGLC89CU",
+                    "name": "Klertinho"
+                  },
+                  "destructionPercent": 100,
+                  "stars": 3
+                },
+                {
+                  "attacker": {
+                    "tag": "#9V0JVRCJ",
+                    "name": "Belinoide"
+                  },
+                  "destructionPercent": 74,
+                  "stars": 2
+                },
+                {
+                  "attacker": {
+                    "tag": "#9V0JVRCJ",
+                    "name": "Belinoide"
+                  },
+                  "destructionPercent": 44,
+                  "stars": 0
+                }
+              ]
+            },
+            {
+              "id": 70000002,
+              "name": "Wizard Valley",
+              "districtHallLevel": 4,
+              "destructionPercent": 100,
+              "stars": 3,
+              "attackCount": 3,
+              "totalLooted": 9057,
+              "attacks": [
+                {
+                  "attacker": {
+                    "tag": "#GLGLC89CU",
+                    "name": "Klertinho"
+                  },
+                  "destructionPercent": 100,
+                  "stars": 3
+                },
+                {
+                  "attacker": {
+                    "tag": "#GQGUP9UGG",
+                    "name": "Ed1984"
+                  },
+                  "destructionPercent": 96,
+                  "stars": 2
+                },
+                {
+                  "attacker": {
+                    "tag": "#GQGUP9UGG",
+                    "name": "Ed1984"
+                  },
+                  "destructionPercent": 57,
+                  "stars": 2
+                }
+              ]
+            },
+            {
+              "id": 70000003,
+              "name": "Balloon Lagoon",
+              "districtHallLevel": 4,
+              "destructionPercent": 100,
+              "stars": 3,
+              "attackCount": 2,
+              "totalLooted": 8667,
+              "attacks": [
+                {
+                  "attacker": {
+                    "tag": "#GQGUP9UGG",
+                    "name": "Ed1984"
+                  },
+                  "destructionPercent": 100,
+                  "stars": 3
+                },
+                {
+                  "attacker": {
+                    "tag": "#GQGUP9UGG",
+                    "name": "Ed1984"
+                  },
+                  "destructionPercent": 58,
+                  "stars": 1
+                }
+              ]
+            },
+            {
+              "id": 70000004,
+              "name": "Builder's Workshop",
+              "districtHallLevel": 3,
+              "destructionPercent": 100,
+              "stars": 3,
+              "attackCount": 2,
+              "totalLooted": 8419,
+              "attacks": [
+                {
+                  "attacker": {
+                    "tag": "#G80ULGCYG",
+                    "name": "Gansolas45@"
+                  },
+                  "destructionPercent": 100,
+                  "stars": 3
+                },
+                {
+                  "attacker": {
+                    "tag": "#G80ULGCYG",
+                    "name": "Gansolas45@"
+                  },
+                  "destructionPercent": 58,
+                  "stars": 2
+                }
+              ]
+            },
+            {
+              "id": 70000005,
+              "name": "Dragon Cliffs",
+              "districtHallLevel": 3,
+              "destructionPercent": 100,
+              "stars": 3,
+              "attackCount": 3,
+              "totalLooted": 7748,
+              "attacks": [
+                {
+                  "attacker": {
+                    "tag": "#9V0JVRCJ",
+                    "name": "Belinoide"
+                  },
+                  "destructionPercent": 100,
+                  "stars": 3
+                },
+                {
+                  "attacker": {
+                    "tag": "#9V0JVRCJ",
+                    "name": "Belinoide"
+                  },
+                  "destructionPercent": 74,
+                  "stars": 2
+                },
+                {
+                  "attacker": {
+                    "tag": "#9V0JVRCJ",
+                    "name": "Belinoide"
+                  },
+                  "destructionPercent": 37,
+                  "stars": 0
+                }
+              ]
+            },
+            {
+              "id": 70000006,
+              "name": "Golem Quarry",
+              "districtHallLevel": 4,
+              "destructionPercent": 100,
+              "stars": 3,
+              "attackCount": 3,
+              "totalLooted": 9262,
+              "attacks": [
+                {
+                  "attacker": {
+                    "tag": "#9V0JVRCJ",
+                    "name": "Belinoide"
+                  },
+                  "destructionPercent": 100,
+                  "stars": 3
+                },
+                {
+                  "attacker": {
+                    "tag": "#G80ULGCYG",
+                    "name": "Gansolas45@"
+                  },
+                  "destructionPercent": 69,
+                  "stars": 2
+                },
+                {
+                  "attacker": {
+                    "tag": "#G80ULGCYG",
+                    "name": "Gansolas45@"
+                  },
+                  "destructionPercent": 31,
+                  "stars": 0
+                }
+              ]
+            },
+            {
+              "id": 70000007,
+              "name": "Skeleton Park",
+              "districtHallLevel": 2,
+              "destructionPercent": 100,
+              "stars": 3,
+              "attackCount": 2,
+              "totalLooted": 7603,
+              "attacks": [
+                {
+                  "attacker": {
+                    "tag": "#G80ULGCYG",
+                    "name": "Gansolas45@"
+                  },
+                  "destructionPercent": 100,
+                  "stars": 3
+                },
+                {
+                  "attacker": {
+                    "tag": "#G80ULGCYG",
+                    "name": "Gansolas45@"
+                  },
+                  "destructionPercent": 57,
+                  "stars": 2
+                }
+              ]
+            },
+            {
+              "id": 70000008,
+              "name": "Goblin Mines",
+              "districtHallLevel": 2,
+              "destructionPercent": 100,
+              "stars": 3,
+              "attackCount": 2,
+              "totalLooted": 6035,
+              "attacks": [
+                {
+                  "attacker": {
+                    "tag": "#GQGUP9UGG",
+                    "name": "Ed1984"
+                  },
+                  "destructionPercent": 100,
+                  "stars": 3
+                },
+                {
+                  "attacker": {
+                    "tag": "#GQGUP9UGG",
+                    "name": "Ed1984"
+                  },
+                  "destructionPercent": 84,
+                  "stars": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "defender": {
+            "tag": "#J88CQV8G",
+            "name": "BERGEJIL CREW",
+            "level": 18,
+            "badgeUrls": {
+              "small": "https://api-assets.clashofclans.com/badges/70/4lRFYJLMh5RUyJOF6wT0Wcux6RUrmOeZsUVYYnUh07c.png",
+              "large": "https://api-assets.clashofclans.com/badges/512/4lRFYJLMh5RUyJOF6wT0Wcux6RUrmOeZsUVYYnUh07c.png",
+              "medium": "https://api-assets.clashofclans.com/badges/200/4lRFYJLMh5RUyJOF6wT0Wcux6RUrmOeZsUVYYnUh07c.png"
+            }
+          },
+          "attackCount": 15,
+          "districtCount": 9,
+          "districtsDestroyed": 5,
+          "districts": [
+            {
+              "id": 70000000,
+              "name": "Capital Peak",
+              "districtHallLevel": 9,
+              "destructionPercent": 0,
+              "stars": 0,
+              "attackCount": 0,
+              "totalLooted": 0
+            },
+            {
+              "id": 70000001,
+              "name": "Barbarian Camp",
+              "districtHallLevel": 5,
+              "destructionPercent": 0,
+              "stars": 0,
+              "attackCount": 0,
+              "totalLooted": 0
+            },
+            {
+              "id": 70000002,
+              "name": "Wizard Valley",
+              "districtHallLevel": 4,
+              "destructionPercent": 47,
+              "stars": 0,
+              "attackCount": 1,
+              "totalLooted": 2855,
+              "attacks": [
+                {
+                  "attacker": {
+                    "tag": "#R2JUYLCVQ",
+                    "name": "pimentinha"
+                  },
+                  "destructionPercent": 47,
+                  "stars": 0
+                }
+              ]
+            },
+            {
+              "id": 70000003,
+              "name": "Balloon Lagoon",
+              "districtHallLevel": 4,
+              "destructionPercent": 98,
+              "stars": 2,
+              "attackCount": 2,
+              "totalLooted": 8070,
+              "attacks": [
+                {
+                  "attacker": {
+                    "tag": "#R2JUYLCVQ",
+                    "name": "pimentinha"
+                  },
+                  "destructionPercent": 98,
+                  "stars": 2
+                },
+                {
+                  "attacker": {
+                    "tag": "#R2JUYLCVQ",
+                    "name": "pimentinha"
+                  },
+                  "destructionPercent": 46,
+                  "stars": 0
+                }
+              ]
+            },
+            {
+              "id": 70000004,
+              "name": "Builder's Workshop",
+              "districtHallLevel": 4,
+              "destructionPercent": 100,
+              "stars": 3,
+              "attackCount": 2,
+              "totalLooted": 9149,
+              "attacks": [
+                {
+                  "attacker": {
+                    "tag": "#GRYGPC92L",
+                    "name": "Peba Clash"
+                  },
+                  "destructionPercent": 100,
+                  "stars": 3
+                },
+                {
+                  "attacker": {
+                    "tag": "#GRYGPC92L",
+                    "name": "Peba Clash"
+                  },
+                  "destructionPercent": 42,
+                  "stars": 0
+                }
+              ]
+            },
+            {
+              "id": 70000005,
+              "name": "Dragon Cliffs",
+              "districtHallLevel": 4,
+              "destructionPercent": 100,
+              "stars": 3,
+              "attackCount": 3,
+              "totalLooted": 9073,
+              "attacks": [
+                {
+                  "attacker": {
+                    "tag": "#GRYGPC92L",
+                    "name": "Peba Clash"
+                  },
+                  "destructionPercent": 100,
+                  "stars": 3
+                },
+                {
+                  "attacker": {
+                    "tag": "#R2JUYLCVQ",
+                    "name": "pimentinha"
+                  },
+                  "destructionPercent": 74,
+                  "stars": 1
+                },
+                {
+                  "attacker": {
+                    "tag": "#R2JUYLCVQ",
+                    "name": "pimentinha"
+                  },
+                  "destructionPercent": 57,
+                  "stars": 1
+                }
+              ]
+            },
+            {
+              "id": 70000006,
+              "name": "Golem Quarry",
+              "districtHallLevel": 4,
+              "destructionPercent": 100,
+              "stars": 3,
+              "attackCount": 2,
+              "totalLooted": 8891,
+              "attacks": [
+                {
+                  "attacker": {
+                    "tag": "#GRYGPC92L",
+                    "name": "Peba Clash"
+                  },
+                  "destructionPercent": 100,
+                  "stars": 3
+                },
+                {
+                  "attacker": {
+                    "tag": "#GRYGPC92L",
+                    "name": "Peba Clash"
+                  },
+                  "destructionPercent": 41,
+                  "stars": 1
+                }
+              ]
+            },
+            {
+              "id": 70000007,
+              "name": "Skeleton Park",
+              "districtHallLevel": 3,
+              "destructionPercent": 100,
+              "stars": 3,
+              "attackCount": 3,
+              "totalLooted": 9370,
+              "attacks": [
+                {
+                  "attacker": {
+                    "tag": "#G00RC9JU9",
+                    "name": "GulosoDaSilva=)"
+                  },
+                  "destructionPercent": 100,
+                  "stars": 3
+                },
+                {
+                  "attacker": {
+                    "tag": "#G00RC9JU9",
+                    "name": "GulosoDaSilva=)"
+                  },
+                  "destructionPercent": 67,
+                  "stars": 2
+                },
+                {
+                  "attacker": {
+                    "tag": "#G00RC9JU9",
+                    "name": "GulosoDaSilva=)"
+                  },
+                  "destructionPercent": 25,
+                  "stars": 0
+                }
+              ]
+            },
+            {
+              "id": 70000008,
+              "name": "Goblin Mines",
+              "districtHallLevel": 2,
+              "destructionPercent": 100,
+              "stars": 3,
+              "attackCount": 2,
+              "totalLooted": 5736,
+              "attacks": [
+                {
+                  "attacker": {
+                    "tag": "#LYJPV880C",
+                    "name": "agdcr"
+                  },
+                  "destructionPercent": 100,
+                  "stars": 3
+                },
+                {
+                  "attacker": {
+                    "tag": "#LYJPV880C",
+                    "name": "agdcr"
+                  },
+                  "destructionPercent": 60,
+                  "stars": 2
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "defenseLog": [
+        {
+          "attacker": {
+            "tag": "#2YGYJRRLC",
+            "name": "anti rushers",
+            "level": 16,
+            "badgeUrls": {
+              "small": "https://api-assets.clashofclans.com/badges/70/1mIDnEotV23jKw3RE4WBukECZ-0i-9i8FhaEJRgjRWY.png",
+              "large": "https://api-assets.clashofclans.com/badges/512/1mIDnEotV23jKw3RE4WBukECZ-0i-9i8FhaEJRgjRWY.png",
+              "medium": "https://api-assets.clashofclans.com/badges/200/1mIDnEotV23jKw3RE4WBukECZ-0i-9i8FhaEJRgjRWY.png"
+            }
+          },
+          "attackCount": 14,
+          "districtCount": 9,
+          "districtsDestroyed": 6,
+          "districts": [
+            {
+              "id": 70000000,
+              "name": "Capital Peak",
+              "districtHallLevel": 9,
+              "destructionPercent": 0,
+              "stars": 0,
+              "attackCount": 0,
+              "totalLooted": 0
+            },
+            {
+              "id": 70000001,
+              "name": "Barbarian Camp",
+              "districtHallLevel": 5,
+              "destructionPercent": 0,
+              "stars": 0,
+              "attackCount": 0,
+              "totalLooted": 0
+            },
+            {
+              "id": 70000002,
+              "name": "Wizard Valley",
+              "districtHallLevel": 4,
+              "destructionPercent": 58,
+              "stars": 1,
+              "attackCount": 1,
+              "totalLooted": 4090,
+              "attacks": [
+                {
+                  "attacker": {
+                    "tag": "#QLYG8Q8L8",
+                    "name": "rush_ube"
+                  },
+                  "destructionPercent": 58,
+                  "stars": 1
+                }
+              ]
+            },
+            {
+              "id": 70000003,
+              "name": "Balloon Lagoon",
+              "districtHallLevel": 4,
+              "destructionPercent": 100,
+              "stars": 3,
+              "attackCount": 2,
+              "totalLooted": 8694,
+              "attacks": [
+                {
+                  "attacker": {
+                    "tag": "#QPLVQ0UU0",
+                    "name": "ubesitas"
+                  },
+                  "destructionPercent": 100,
+                  "stars": 3
+                },
+                {
+                  "attacker": {
+                    "tag": "#QPLVQ0UU0",
+                    "name": "ubesitas"
+                  },
+                  "destructionPercent": 62,
+                  "stars": 1
+                }
+              ]
+            },
+            {
+              "id": 70000004,
+              "name": "Builder's Workshop",
+              "districtHallLevel": 4,
+              "destructionPercent": 100,
+              "stars": 3,
+              "attackCount": 2,
+              "totalLooted": 8761,
+              "attacks": [
+                {
+                  "attacker": {
+                    "tag": "#QPLVQ0UU0",
+                    "name": "ubesitas"
+                  },
+                  "destructionPercent": 100,
+                  "stars": 3
+                },
+                {
+                  "attacker": {
+                    "tag": "#QPLVQ0UU0",
+                    "name": "ubesitas"
+                  },
+                  "destructionPercent": 66,
+                  "stars": 2
+                }
+              ]
+            },
+            {
+              "id": 70000005,
+              "name": "Dragon Cliffs",
+              "districtHallLevel": 4,
+              "destructionPercent": 100,
+              "stars": 3,
+              "attackCount": 3,
+              "totalLooted": 8099,
+              "attacks": [
+                {
+                  "attacker": {
+                    "tag": "#QLYG8Q8L8",
+                    "name": "rush_ube"
+                  },
+                  "destructionPercent": 100,
+                  "stars": 3
+                },
+                {
+                  "attacker": {
+                    "tag": "#QPLVQ0UU0",
+                    "name": "ubesitas"
+                  },
+                  "destructionPercent": 55,
+                  "stars": 2
+                },
+                {
+                  "attacker": {
+                    "tag": "#QPLVQ0UU0",
+                    "name": "ubesitas"
+                  },
+                  "destructionPercent": 33,
+                  "stars": 0
+                }
+              ]
+            },
+            {
+              "id": 70000006,
+              "name": "Golem Quarry",
+              "districtHallLevel": 4,
+              "destructionPercent": 100,
+              "stars": 3,
+              "attackCount": 2,
+              "totalLooted": 9031,
+              "attacks": [
+                {
+                  "attacker": {
+                    "tag": "#92L8JLG9G",
+                    "name": "Ube81"
+                  },
+                  "destructionPercent": 100,
+                  "stars": 3
+                },
+                {
+                  "attacker": {
+                    "tag": "#92L8JLG9G",
+                    "name": "Ube81"
+                  },
+                  "destructionPercent": 57,
+                  "stars": 2
+                }
+              ]
+            },
+            {
+              "id": 70000007,
+              "name": "Skeleton Park",
+              "districtHallLevel": 3,
+              "destructionPercent": 100,
+              "stars": 3,
+              "attackCount": 2,
+              "totalLooted": 9106,
+              "attacks": [
+                {
+                  "attacker": {
+                    "tag": "#92L8JLG9G",
+                    "name": "Ube81"
+                  },
+                  "destructionPercent": 100,
+                  "stars": 3
+                },
+                {
+                  "attacker": {
+                    "tag": "#92L8JLG9G",
+                    "name": "Ube81"
+                  },
+                  "destructionPercent": 59,
+                  "stars": 2
+                }
+              ]
+            },
+            {
+              "id": 70000008,
+              "name": "Goblin Mines",
+              "districtHallLevel": 2,
+              "destructionPercent": 100,
+              "stars": 3,
+              "attackCount": 2,
+              "totalLooted": 6034,
+              "attacks": [
+                {
+                  "attacker": {
+                    "tag": "#92L8JLG9G",
+                    "name": "Ube81"
+                  },
+                  "destructionPercent": 100,
+                  "stars": 3
+                },
+                {
+                  "attacker": {
+                    "tag": "#92L8JLG9G",
+                    "name": "Ube81"
+                  },
+                  "destructionPercent": 71,
+                  "stars": 2
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "state": "ended",
       "startTime": "20261225T070000.000Z",
       "endTime": "20261228T070000.000Z",
@@ -10,200 +855,6 @@
       "enemyDistrictsDestroyed": 44,
       "offensiveReward": 158,
       "defensiveReward": 128,
-      "members": [
-        {
-          "tag": "#Q9U2RCP8Y",
-          "name": "FX MARCÃO",
-          "attacks": 6,
-          "attackLimit": 5,
-          "bonusAttackLimit": 1,
-          "capitalResourcesLooted": 10434
-        },
-        {
-          "tag": "#GJ2CUVV8Y",
-          "name": "rodrigues25",
-          "attacks": 6,
-          "attackLimit": 5,
-          "bonusAttackLimit": 1,
-          "capitalResourcesLooted": 17599
-        },
-        {
-          "tag": "#GQGUP9UGG",
-          "name": "Ed1984",
-          "attacks": 6,
-          "attackLimit": 5,
-          "bonusAttackLimit": 1,
-          "capitalResourcesLooted": 22566
-        },
-        {
-          "tag": "#2J9GJ980Y",
-          "name": "Rony",
-          "attacks": 1,
-          "attackLimit": 5,
-          "bonusAttackLimit": 0,
-          "capitalResourcesLooted": 2765
-        },
-        {
-          "tag": "#G2VUR8Y02",
-          "name": "Marcos",
-          "attacks": 6,
-          "attackLimit": 5,
-          "bonusAttackLimit": 1,
-          "capitalResourcesLooted": 17998
-        },
-        {
-          "tag": "#PJPP9UQGQ",
-          "name": "Dupla DoBarulho",
-          "attacks": 2,
-          "attackLimit": 5,
-          "bonusAttackLimit": 1,
-          "capitalResourcesLooted": 8061
-        },
-        {
-          "tag": "#LG9LLJPRQ",
-          "name": "6657ty56",
-          "attacks": 6,
-          "attackLimit": 5,
-          "bonusAttackLimit": 1,
-          "capitalResourcesLooted": 23146
-        },
-        {
-          "tag": "#89VGPR88U",
-          "name": "Sr.Smith",
-          "attacks": 6,
-          "attackLimit": 5,
-          "bonusAttackLimit": 1,
-          "capitalResourcesLooted": 17338
-        },
-        {
-          "tag": "#GG8CCRUUG",
-          "name": "Leobr",
-          "attacks": 6,
-          "attackLimit": 5,
-          "bonusAttackLimit": 1,
-          "capitalResourcesLooted": 13302
-        },
-        {
-          "tag": "#R9L9JRUY9",
-          "name": "Wallace Lima",
-          "attacks": 6,
-          "attackLimit": 5,
-          "bonusAttackLimit": 1,
-          "capitalResourcesLooted": 13399
-        },
-        {
-          "tag": "#PRJQYJRY",
-          "name": "Flávio Cactos",
-          "attacks": 6,
-          "attackLimit": 5,
-          "bonusAttackLimit": 1,
-          "capitalResourcesLooted": 17066
-        },
-        {
-          "tag": "#LU02LJL99",
-          "name": "777J0KER",
-          "attacks": 6,
-          "attackLimit": 5,
-          "bonusAttackLimit": 1,
-          "capitalResourcesLooted": 24315
-        },
-        {
-          "tag": "#LCY88UJYU",
-          "name": "Kaus",
-          "attacks": 6,
-          "attackLimit": 5,
-          "bonusAttackLimit": 1,
-          "capitalResourcesLooted": 15480
-        },
-        {
-          "tag": "#L82LPLG20",
-          "name": "Leo e teca ⚔️",
-          "attacks": 6,
-          "attackLimit": 5,
-          "bonusAttackLimit": 1,
-          "capitalResourcesLooted": 25172
-        },
-        {
-          "tag": "#9V0JVRCJ",
-          "name": "Belinoide",
-          "attacks": 6,
-          "attackLimit": 5,
-          "bonusAttackLimit": 1,
-          "capitalResourcesLooted": 16966
-        },
-        {
-          "tag": "#R9J2GUYQC",
-          "name": "OGEID",
-          "attacks": 6,
-          "attackLimit": 5,
-          "bonusAttackLimit": 1,
-          "capitalResourcesLooted": 18090
-        },
-        {
-          "tag": "#YGJRPCURU",
-          "name": "Caraxes",
-          "attacks": 6,
-          "attackLimit": 5,
-          "bonusAttackLimit": 1,
-          "capitalResourcesLooted": 19240
-        },
-        {
-          "tag": "#QJ8RV0JQV",
-          "name": "BILLY",
-          "attacks": 6,
-          "attackLimit": 5,
-          "bonusAttackLimit": 1,
-          "capitalResourcesLooted": 17598
-        },
-        {
-          "tag": "#8VG228V8",
-          "name": "NARDO",
-          "attacks": 4,
-          "attackLimit": 5,
-          "bonusAttackLimit": 1,
-          "capitalResourcesLooted": 13319
-        },
-        {
-          "tag": "#2CCVJVGQ",
-          "name": "PrEtInHO",
-          "attacks": 6,
-          "attackLimit": 5,
-          "bonusAttackLimit": 1,
-          "capitalResourcesLooted": 27023
-        },
-        {
-          "tag": "#GYGCV0922",
-          "name": "亗KingPhantom亗",
-          "attacks": 6,
-          "attackLimit": 5,
-          "bonusAttackLimit": 1,
-          "capitalResourcesLooted": 15417
-        },
-        {
-          "tag": "#G9Y9U22VP",
-          "name": "LES69",
-          "attacks": 3,
-          "attackLimit": 5,
-          "bonusAttackLimit": 0,
-          "capitalResourcesLooted": 5710
-        },
-        {
-          "tag": "#L82Q9Q9G9",
-          "name": "THE FURIOS",
-          "attacks": 6,
-          "attackLimit": 5,
-          "bonusAttackLimit": 1,
-          "capitalResourcesLooted": 16276
-        },
-        {
-          "tag": "#G80ULGCYG",
-          "name": "Sóquesei!",
-          "attacks": 6,
-          "attackLimit": 5,
-          "bonusAttackLimit": 1,
-          "capitalResourcesLooted": 20797
-        }
-      ],
       "attackLog": [
         {
           "defender": {
@@ -227,49 +878,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 5,
-              "totalLooted": 12123,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#L82Q9Q9G9",
-                    "name": "THE FURIOS"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#L82Q9Q9G9",
-                    "name": "THE FURIOS"
-                  },
-                  "destructionPercent": 89,
-                  "stars": 2
-                },
-                {
-                  "attacker": {
-                    "tag": "#89VGPR88U",
-                    "name": "Sr.Smith"
-                  },
-                  "destructionPercent": 67,
-                  "stars": 1
-                },
-                {
-                  "attacker": {
-                    "tag": "#89VGPR88U",
-                    "name": "Sr.Smith"
-                  },
-                  "destructionPercent": 49,
-                  "stars": 0
-                },
-                {
-                  "attacker": {
-                    "tag": "#89VGPR88U",
-                    "name": "Sr.Smith"
-                  },
-                  "destructionPercent": 38,
-                  "stars": 0
-                }
-              ]
+              "totalLooted": 12123
             },
             {
               "id": 70000001,
@@ -278,33 +887,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 3,
-              "totalLooted": 10813,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#89VGPR88U",
-                    "name": "Sr.Smith"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#89VGPR88U",
-                    "name": "Sr.Smith"
-                  },
-                  "destructionPercent": 72,
-                  "stars": 1
-                },
-                {
-                  "attacker": {
-                    "tag": "#89VGPR88U",
-                    "name": "Sr.Smith"
-                  },
-                  "destructionPercent": 30,
-                  "stars": 0
-                }
-              ]
+              "totalLooted": 10813
             },
             {
               "id": 70000002,
@@ -313,33 +896,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 3,
-              "totalLooted": 8738,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#GJ2CUVV8Y",
-                    "name": "rodrigues25"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#GJ2CUVV8Y",
-                    "name": "rodrigues25"
-                  },
-                  "destructionPercent": 86,
-                  "stars": 2
-                },
-                {
-                  "attacker": {
-                    "tag": "#GJ2CUVV8Y",
-                    "name": "rodrigues25"
-                  },
-                  "destructionPercent": 53,
-                  "stars": 1
-                }
-              ]
+              "totalLooted": 8738
             },
             {
               "id": 70000003,
@@ -348,33 +905,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 3,
-              "totalLooted": 8861,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#GJ2CUVV8Y",
-                    "name": "rodrigues25"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#GJ2CUVV8Y",
-                    "name": "rodrigues25"
-                  },
-                  "destructionPercent": 73,
-                  "stars": 2
-                },
-                {
-                  "attacker": {
-                    "tag": "#GJ2CUVV8Y",
-                    "name": "rodrigues25"
-                  },
-                  "destructionPercent": 30,
-                  "stars": 1
-                }
-              ]
+              "totalLooted": 8861
             },
             {
               "id": 70000004,
@@ -383,25 +914,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 2,
-              "totalLooted": 8553,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#LG9LLJPRQ",
-                    "name": "6657ty56"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#LG9LLJPRQ",
-                    "name": "6657ty56"
-                  },
-                  "destructionPercent": 49,
-                  "stars": 0
-                }
-              ]
+              "totalLooted": 8553
             },
             {
               "id": 70000005,
@@ -410,25 +923,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 2,
-              "totalLooted": 7822,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#LG9LLJPRQ",
-                    "name": "6657ty56"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#LG9LLJPRQ",
-                    "name": "6657ty56"
-                  },
-                  "destructionPercent": 45,
-                  "stars": 0
-                }
-              ]
+              "totalLooted": 7822
             },
             {
               "id": 70000006,
@@ -437,33 +932,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 3,
-              "totalLooted": 8746,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#LG9LLJPRQ",
-                    "name": "6657ty56"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#LG9LLJPRQ",
-                    "name": "6657ty56"
-                  },
-                  "destructionPercent": 96,
-                  "stars": 1
-                },
-                {
-                  "attacker": {
-                    "tag": "#9V0JVRCJ",
-                    "name": "Belinoide"
-                  },
-                  "destructionPercent": 24,
-                  "stars": 0
-                }
-              ]
+              "totalLooted": 8746
             },
             {
               "id": 70000007,
@@ -472,33 +941,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 3,
-              "totalLooted": 8961,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#9V0JVRCJ",
-                    "name": "Belinoide"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#9V0JVRCJ",
-                    "name": "Belinoide"
-                  },
-                  "destructionPercent": 84,
-                  "stars": 1
-                },
-                {
-                  "attacker": {
-                    "tag": "#9V0JVRCJ",
-                    "name": "Belinoide"
-                  },
-                  "destructionPercent": 25,
-                  "stars": 0
-                }
-              ]
+              "totalLooted": 8961
             },
             {
               "id": 70000008,
@@ -507,25 +950,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 2,
-              "totalLooted": 6030,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#9V0JVRCJ",
-                    "name": "Belinoide"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#9V0JVRCJ",
-                    "name": "Belinoide"
-                  },
-                  "destructionPercent": 78,
-                  "stars": 2
-                }
-              ]
+              "totalLooted": 6030
             }
           ]
         },
@@ -551,41 +976,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 4,
-              "totalLooted": 11577,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#LU02LJL99",
-                    "name": "777J0KER"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#LU02LJL99",
-                    "name": "777J0KER"
-                  },
-                  "destructionPercent": 59,
-                  "stars": 2
-                },
-                {
-                  "attacker": {
-                    "tag": "#R9L9JRUY9",
-                    "name": "Wallace Lima"
-                  },
-                  "destructionPercent": 56,
-                  "stars": 1
-                },
-                {
-                  "attacker": {
-                    "tag": "#R9L9JRUY9",
-                    "name": "Wallace Lima"
-                  },
-                  "destructionPercent": 31,
-                  "stars": 0
-                }
-              ]
+              "totalLooted": 11577
             },
             {
               "id": 70000001,
@@ -594,33 +985,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 3,
-              "totalLooted": 10160,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#R9L9JRUY9",
-                    "name": "Wallace Lima"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#LU02LJL99",
-                    "name": "777J0KER"
-                  },
-                  "destructionPercent": 98,
-                  "stars": 2
-                },
-                {
-                  "attacker": {
-                    "tag": "#LU02LJL99",
-                    "name": "777J0KER"
-                  },
-                  "destructionPercent": 51,
-                  "stars": 2
-                }
-              ]
+              "totalLooted": 10160
             },
             {
               "id": 70000002,
@@ -629,25 +994,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 2,
-              "totalLooted": 8203,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#LU02LJL99",
-                    "name": "777J0KER"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#LU02LJL99",
-                    "name": "777J0KER"
-                  },
-                  "destructionPercent": 53,
-                  "stars": 1
-                }
-              ]
+              "totalLooted": 8203
             },
             {
               "id": 70000003,
@@ -656,33 +1003,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 3,
-              "totalLooted": 9115,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#L82Q9Q9G9",
-                    "name": "THE FURIOS"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#GQGUP9UGG",
-                    "name": "Ed1984"
-                  },
-                  "destructionPercent": 92,
-                  "stars": 2
-                },
-                {
-                  "attacker": {
-                    "tag": "#GQGUP9UGG",
-                    "name": "Ed1984"
-                  },
-                  "destructionPercent": 50,
-                  "stars": 1
-                }
-              ]
+              "totalLooted": 9115
             },
             {
               "id": 70000004,
@@ -691,25 +1012,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 2,
-              "totalLooted": 8590,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#GQGUP9UGG",
-                    "name": "Ed1984"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#GQGUP9UGG",
-                    "name": "Ed1984"
-                  },
-                  "destructionPercent": 66,
-                  "stars": 2
-                }
-              ]
+              "totalLooted": 8590
             },
             {
               "id": 70000005,
@@ -718,33 +1021,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 3,
-              "totalLooted": 8361,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#R9L9JRUY9",
-                    "name": "Wallace Lima"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#R9L9JRUY9",
-                    "name": "Wallace Lima"
-                  },
-                  "destructionPercent": 89,
-                  "stars": 2
-                },
-                {
-                  "attacker": {
-                    "tag": "#PJPP9UQGQ",
-                    "name": "Dupla DoBarulho"
-                  },
-                  "destructionPercent": 37,
-                  "stars": 0
-                }
-              ]
+              "totalLooted": 8361
             },
             {
               "id": 70000006,
@@ -753,33 +1030,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 3,
-              "totalLooted": 8908,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#R9L9JRUY9",
-                    "name": "Wallace Lima"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#GYGCV0922",
-                    "name": "亗KingPhantom亗"
-                  },
-                  "destructionPercent": 86,
-                  "stars": 2
-                },
-                {
-                  "attacker": {
-                    "tag": "#GYGCV0922",
-                    "name": "亗KingPhantom亗"
-                  },
-                  "destructionPercent": 43,
-                  "stars": 1
-                }
-              ]
+              "totalLooted": 8908
             },
             {
               "id": 70000007,
@@ -788,33 +1039,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 3,
-              "totalLooted": 9313,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#L82Q9Q9G9",
-                    "name": "THE FURIOS"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#L82Q9Q9G9",
-                    "name": "THE FURIOS"
-                  },
-                  "destructionPercent": 80,
-                  "stars": 2
-                },
-                {
-                  "attacker": {
-                    "tag": "#L82Q9Q9G9",
-                    "name": "THE FURIOS"
-                  },
-                  "destructionPercent": 37,
-                  "stars": 0
-                }
-              ]
+              "totalLooted": 9313
             },
             {
               "id": 70000008,
@@ -823,25 +1048,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 2,
-              "totalLooted": 6226,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#GQGUP9UGG",
-                    "name": "Ed1984"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#GQGUP9UGG",
-                    "name": "Ed1984"
-                  },
-                  "destructionPercent": 91,
-                  "stars": 2
-                }
-              ]
+              "totalLooted": 6226
             }
           ]
         },
@@ -867,49 +1074,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 5,
-              "totalLooted": 12172,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#GG8CCRUUG",
-                    "name": "Leobr"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#GG8CCRUUG",
-                    "name": "Leobr"
-                  },
-                  "destructionPercent": 91,
-                  "stars": 1
-                },
-                {
-                  "attacker": {
-                    "tag": "#GG8CCRUUG",
-                    "name": "Leobr"
-                  },
-                  "destructionPercent": 74,
-                  "stars": 1
-                },
-                {
-                  "attacker": {
-                    "tag": "#GG8CCRUUG",
-                    "name": "Leobr"
-                  },
-                  "destructionPercent": 67,
-                  "stars": 1
-                },
-                {
-                  "attacker": {
-                    "tag": "#GG8CCRUUG",
-                    "name": "Leobr"
-                  },
-                  "destructionPercent": 36,
-                  "stars": 0
-                }
-              ]
+              "totalLooted": 12172
             },
             {
               "id": 70000001,
@@ -918,41 +1083,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 4,
-              "totalLooted": 10597,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#QJ8RV0JQV",
-                    "name": "BILLY"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#QJ8RV0JQV",
-                    "name": "BILLY"
-                  },
-                  "destructionPercent": 75,
-                  "stars": 1
-                },
-                {
-                  "attacker": {
-                    "tag": "#QJ8RV0JQV",
-                    "name": "BILLY"
-                  },
-                  "destructionPercent": 54,
-                  "stars": 1
-                },
-                {
-                  "attacker": {
-                    "tag": "#QJ8RV0JQV",
-                    "name": "BILLY"
-                  },
-                  "destructionPercent": 32,
-                  "stars": 0
-                }
-              ]
+              "totalLooted": 10597
             },
             {
               "id": 70000002,
@@ -961,25 +1092,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 2,
-              "totalLooted": 8781,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#QJ8RV0JQV",
-                    "name": "BILLY"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#L82LPLG20",
-                    "name": "Leo e teca ⚔️"
-                  },
-                  "destructionPercent": 51,
-                  "stars": 1
-                }
-              ]
+              "totalLooted": 8781
             },
             {
               "id": 70000003,
@@ -988,33 +1101,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 3,
-              "totalLooted": 8813,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#G2VUR8Y02",
-                    "name": "Marcos"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#G2VUR8Y02",
-                    "name": "Marcos"
-                  },
-                  "destructionPercent": 72,
-                  "stars": 1
-                },
-                {
-                  "attacker": {
-                    "tag": "#G2VUR8Y02",
-                    "name": "Marcos"
-                  },
-                  "destructionPercent": 36,
-                  "stars": 0
-                }
-              ]
+              "totalLooted": 8813
             },
             {
               "id": 70000004,
@@ -1023,33 +1110,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 3,
-              "totalLooted": 9787,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#GYGCV0922",
-                    "name": "亗KingPhantom亗"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#L82LPLG20",
-                    "name": "Leo e teca ⚔️"
-                  },
-                  "destructionPercent": 92,
-                  "stars": 2
-                },
-                {
-                  "attacker": {
-                    "tag": "#L82LPLG20",
-                    "name": "Leo e teca ⚔️"
-                  },
-                  "destructionPercent": 40,
-                  "stars": 0
-                }
-              ]
+              "totalLooted": 9787
             },
             {
               "id": 70000005,
@@ -1058,41 +1119,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 4,
-              "totalLooted": 8250,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#GG8CCRUUG",
-                    "name": "Leobr"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#GYGCV0922",
-                    "name": "亗KingPhantom亗"
-                  },
-                  "destructionPercent": 94,
-                  "stars": 2
-                },
-                {
-                  "attacker": {
-                    "tag": "#GYGCV0922",
-                    "name": "亗KingPhantom亗"
-                  },
-                  "destructionPercent": 61,
-                  "stars": 1
-                },
-                {
-                  "attacker": {
-                    "tag": "#GYGCV0922",
-                    "name": "亗KingPhantom亗"
-                  },
-                  "destructionPercent": 37,
-                  "stars": 0
-                }
-              ]
+              "totalLooted": 8250
             },
             {
               "id": 70000006,
@@ -1101,25 +1128,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 2,
-              "totalLooted": 9142,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#L82LPLG20",
-                    "name": "Leo e teca ⚔️"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#L82LPLG20",
-                    "name": "Leo e teca ⚔️"
-                  },
-                  "destructionPercent": 54,
-                  "stars": 1
-                }
-              ]
+              "totalLooted": 9142
             },
             {
               "id": 70000007,
@@ -1128,33 +1137,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 3,
-              "totalLooted": 9185,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#G2VUR8Y02",
-                    "name": "Marcos"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#G2VUR8Y02",
-                    "name": "Marcos"
-                  },
-                  "destructionPercent": 71,
-                  "stars": 2
-                },
-                {
-                  "attacker": {
-                    "tag": "#G2VUR8Y02",
-                    "name": "Marcos"
-                  },
-                  "destructionPercent": 37,
-                  "stars": 1
-                }
-              ]
+              "totalLooted": 9185
             },
             {
               "id": 70000008,
@@ -1163,25 +1146,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 2,
-              "totalLooted": 5890,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#QJ8RV0JQV",
-                    "name": "BILLY"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#L82LPLG20",
-                    "name": "Leo e teca ⚔️"
-                  },
-                  "destructionPercent": 75,
-                  "stars": 1
-                }
-              ]
+              "totalLooted": 5890
             }
           ]
         },
@@ -1207,41 +1172,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 4,
-              "totalLooted": 12457,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#LCY88UJYU",
-                    "name": "Kaus"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#LCY88UJYU",
-                    "name": "Kaus"
-                  },
-                  "destructionPercent": 99,
-                  "stars": 2
-                },
-                {
-                  "attacker": {
-                    "tag": "#LCY88UJYU",
-                    "name": "Kaus"
-                  },
-                  "destructionPercent": 82,
-                  "stars": 2
-                },
-                {
-                  "attacker": {
-                    "tag": "#LCY88UJYU",
-                    "name": "Kaus"
-                  },
-                  "destructionPercent": 22,
-                  "stars": 0
-                }
-              ]
+              "totalLooted": 12457
             },
             {
               "id": 70000001,
@@ -1250,41 +1181,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 4,
-              "totalLooted": 10966,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#YGJRPCURU",
-                    "name": "Caraxes"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#YGJRPCURU",
-                    "name": "Caraxes"
-                  },
-                  "destructionPercent": 97,
-                  "stars": 2
-                },
-                {
-                  "attacker": {
-                    "tag": "#YGJRPCURU",
-                    "name": "Caraxes"
-                  },
-                  "destructionPercent": 64,
-                  "stars": 2
-                },
-                {
-                  "attacker": {
-                    "tag": "#YGJRPCURU",
-                    "name": "Caraxes"
-                  },
-                  "destructionPercent": 42,
-                  "stars": 0
-                }
-              ]
+              "totalLooted": 10966
             },
             {
               "id": 70000002,
@@ -1293,25 +1190,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 2,
-              "totalLooted": 8274,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#YGJRPCURU",
-                    "name": "Caraxes"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#YGJRPCURU",
-                    "name": "Caraxes"
-                  },
-                  "destructionPercent": 57,
-                  "stars": 2
-                }
-              ]
+              "totalLooted": 8274
             },
             {
               "id": 70000003,
@@ -1320,33 +1199,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 3,
-              "totalLooted": 9381,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#PRJQYJRY",
-                    "name": "Flávio Cactos"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#PRJQYJRY",
-                    "name": "Flávio Cactos"
-                  },
-                  "destructionPercent": 69,
-                  "stars": 2
-                },
-                {
-                  "attacker": {
-                    "tag": "#PRJQYJRY",
-                    "name": "Flávio Cactos"
-                  },
-                  "destructionPercent": 52,
-                  "stars": 1
-                }
-              ]
+              "totalLooted": 9381
             },
             {
               "id": 70000004,
@@ -1355,33 +1208,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 3,
-              "totalLooted": 9543,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#LCY88UJYU",
-                    "name": "Kaus"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#8VG228V8",
-                    "name": "NARDO"
-                  },
-                  "destructionPercent": 94,
-                  "stars": 2
-                },
-                {
-                  "attacker": {
-                    "tag": "#G80ULGCYG",
-                    "name": "Sóquesei!"
-                  },
-                  "destructionPercent": 50,
-                  "stars": 2
-                }
-              ]
+              "totalLooted": 9543
             },
             {
               "id": 70000005,
@@ -1390,41 +1217,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 4,
-              "totalLooted": 9380,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#LCY88UJYU",
-                    "name": "Kaus"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#PRJQYJRY",
-                    "name": "Flávio Cactos"
-                  },
-                  "destructionPercent": 86,
-                  "stars": 2
-                },
-                {
-                  "attacker": {
-                    "tag": "#PRJQYJRY",
-                    "name": "Flávio Cactos"
-                  },
-                  "destructionPercent": 63,
-                  "stars": 2
-                },
-                {
-                  "attacker": {
-                    "tag": "#PRJQYJRY",
-                    "name": "Flávio Cactos"
-                  },
-                  "destructionPercent": 38,
-                  "stars": 0
-                }
-              ]
+              "totalLooted": 9380
             },
             {
               "id": 70000006,
@@ -1433,33 +1226,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 3,
-              "totalLooted": 9054,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#8VG228V8",
-                    "name": "NARDO"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#8VG228V8",
-                    "name": "NARDO"
-                  },
-                  "destructionPercent": 83,
-                  "stars": 2
-                },
-                {
-                  "attacker": {
-                    "tag": "#8VG228V8",
-                    "name": "NARDO"
-                  },
-                  "destructionPercent": 35,
-                  "stars": 1
-                }
-              ]
+              "totalLooted": 9054
             },
             {
               "id": 70000007,
@@ -1468,25 +1235,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 2,
-              "totalLooted": 8762,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#G80ULGCYG",
-                    "name": "Sóquesei!"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#G80ULGCYG",
-                    "name": "Sóquesei!"
-                  },
-                  "destructionPercent": 52,
-                  "stars": 2
-                }
-              ]
+              "totalLooted": 8762
             },
             {
               "id": 70000008,
@@ -1495,17 +1244,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 1,
-              "totalLooted": 5436,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#PJPP9UQGQ",
-                    "name": "Dupla DoBarulho"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                }
-              ]
+              "totalLooted": 5436
             }
           ]
         },
@@ -1531,25 +1270,7 @@
               "destructionPercent": 23,
               "stars": 0,
               "attackCount": 2,
-              "totalLooted": 1800,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#Q9U2RCP8Y",
-                    "name": "FX MARCÃO"
-                  },
-                  "destructionPercent": 23,
-                  "stars": 0
-                },
-                {
-                  "attacker": {
-                    "tag": "#Q9U2RCP8Y",
-                    "name": "FX MARCÃO"
-                  },
-                  "destructionPercent": 19,
-                  "stars": 0
-                }
-              ]
+              "totalLooted": 1800
             },
             {
               "id": 70000001,
@@ -1558,41 +1279,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 4,
-              "totalLooted": 11045,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#Q9U2RCP8Y",
-                    "name": "FX MARCÃO"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#Q9U2RCP8Y",
-                    "name": "FX MARCÃO"
-                  },
-                  "destructionPercent": 98,
-                  "stars": 2
-                },
-                {
-                  "attacker": {
-                    "tag": "#R9J2GUYQC",
-                    "name": "OGEID"
-                  },
-                  "destructionPercent": 60,
-                  "stars": 2
-                },
-                {
-                  "attacker": {
-                    "tag": "#R9J2GUYQC",
-                    "name": "OGEID"
-                  },
-                  "destructionPercent": 19,
-                  "stars": 0
-                }
-              ]
+              "totalLooted": 11045
             },
             {
               "id": 70000002,
@@ -1601,33 +1288,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 3,
-              "totalLooted": 8670,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#R9J2GUYQC",
-                    "name": "OGEID"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#R9J2GUYQC",
-                    "name": "OGEID"
-                  },
-                  "destructionPercent": 80,
-                  "stars": 2
-                },
-                {
-                  "attacker": {
-                    "tag": "#R9J2GUYQC",
-                    "name": "OGEID"
-                  },
-                  "destructionPercent": 31,
-                  "stars": 0
-                }
-              ]
+              "totalLooted": 8670
             },
             {
               "id": 70000003,
@@ -1636,25 +1297,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 2,
-              "totalLooted": 8905,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#2CCVJVGQ",
-                    "name": "PrEtInHO"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#2CCVJVGQ",
-                    "name": "PrEtInHO"
-                  },
-                  "destructionPercent": 40,
-                  "stars": 1
-                }
-              ]
+              "totalLooted": 8905
             },
             {
               "id": 70000004,
@@ -1663,25 +1306,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 2,
-              "totalLooted": 9089,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#2CCVJVGQ",
-                    "name": "PrEtInHO"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#2CCVJVGQ",
-                    "name": "PrEtInHO"
-                  },
-                  "destructionPercent": 70,
-                  "stars": 2
-                }
-              ]
+              "totalLooted": 9089
             },
             {
               "id": 70000005,
@@ -1690,41 +1315,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 4,
-              "totalLooted": 8235,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#R9J2GUYQC",
-                    "name": "OGEID"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#G9Y9U22VP",
-                    "name": "LES69"
-                  },
-                  "destructionPercent": 69,
-                  "stars": 2
-                },
-                {
-                  "attacker": {
-                    "tag": "#G9Y9U22VP",
-                    "name": "LES69"
-                  },
-                  "destructionPercent": 50,
-                  "stars": 2
-                },
-                {
-                  "attacker": {
-                    "tag": "#G9Y9U22VP",
-                    "name": "LES69"
-                  },
-                  "destructionPercent": 25,
-                  "stars": 0
-                }
-              ]
+              "totalLooted": 8235
             },
             {
               "id": 70000006,
@@ -1733,41 +1324,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 4,
-              "totalLooted": 9219,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#Q9U2RCP8Y",
-                    "name": "FX MARCÃO"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#Q9U2RCP8Y",
-                    "name": "FX MARCÃO"
-                  },
-                  "destructionPercent": 82,
-                  "stars": 2
-                },
-                {
-                  "attacker": {
-                    "tag": "#G80ULGCYG",
-                    "name": "Sóquesei!"
-                  },
-                  "destructionPercent": 53,
-                  "stars": 2
-                },
-                {
-                  "attacker": {
-                    "tag": "#G80ULGCYG",
-                    "name": "Sóquesei!"
-                  },
-                  "destructionPercent": 27,
-                  "stars": 0
-                }
-              ]
+              "totalLooted": 9219
             },
             {
               "id": 70000007,
@@ -1776,33 +1333,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 3,
-              "totalLooted": 9285,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#2CCVJVGQ",
-                    "name": "PrEtInHO"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#G80ULGCYG",
-                    "name": "Sóquesei!"
-                  },
-                  "destructionPercent": 68,
-                  "stars": 2
-                },
-                {
-                  "attacker": {
-                    "tag": "#2J9GJ980Y",
-                    "name": "Rony"
-                  },
-                  "destructionPercent": 30,
-                  "stars": 0
-                }
-              ]
+              "totalLooted": 9285
             },
             {
               "id": 70000008,
@@ -1811,17 +1342,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 1,
-              "totalLooted": 5859,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#2CCVJVGQ",
-                    "name": "PrEtInHO"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                }
-              ]
+              "totalLooted": 5859
             }
           ]
         }
@@ -1849,41 +1370,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 4,
-              "totalLooted": 11997,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#YQV0QQJ92",
-                    "name": "Teddy"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#YQV0QQJ92",
-                    "name": "Teddy"
-                  },
-                  "destructionPercent": 88,
-                  "stars": 1
-                },
-                {
-                  "attacker": {
-                    "tag": "#YQV0QQJ92",
-                    "name": "Teddy"
-                  },
-                  "destructionPercent": 70,
-                  "stars": 1
-                },
-                {
-                  "attacker": {
-                    "tag": "#YQV0QQJ92",
-                    "name": "Teddy"
-                  },
-                  "destructionPercent": 44,
-                  "stars": 0
-                }
-              ]
+              "totalLooted": 11997
             },
             {
               "id": 70000001,
@@ -1892,33 +1379,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 3,
-              "totalLooted": 10663,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#YQV0QQJ92",
-                    "name": "Teddy"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#2VUYLGJGC",
-                    "name": "rawad"
-                  },
-                  "destructionPercent": 75,
-                  "stars": 2
-                },
-                {
-                  "attacker": {
-                    "tag": "#2VUYLGJGC",
-                    "name": "rawad"
-                  },
-                  "destructionPercent": 34,
-                  "stars": 0
-                }
-              ]
+              "totalLooted": 10663
             },
             {
               "id": 70000002,
@@ -1927,25 +1388,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 2,
-              "totalLooted": 8101,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#YQV0QQJ92",
-                    "name": "Teddy"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#QL9JP9RYG",
-                    "name": "boudiii"
-                  },
-                  "destructionPercent": 50,
-                  "stars": 2
-                }
-              ]
+              "totalLooted": 8101
             },
             {
               "id": 70000003,
@@ -1954,25 +1397,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 2,
-              "totalLooted": 8784,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#2VUYLGJGC",
-                    "name": "rawad"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#2VUYLGJGC",
-                    "name": "rawad"
-                  },
-                  "destructionPercent": 62,
-                  "stars": 1
-                }
-              ]
+              "totalLooted": 8784
             },
             {
               "id": 70000004,
@@ -1981,25 +1406,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 2,
-              "totalLooted": 8800,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#2YVRL8QYC",
-                    "name": "Fares Attieh"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#2YVRL8QYC",
-                    "name": "Fares Attieh"
-                  },
-                  "destructionPercent": 76,
-                  "stars": 2
-                }
-              ]
+              "totalLooted": 8800
             },
             {
               "id": 70000005,
@@ -2008,25 +1415,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 2,
-              "totalLooted": 8345,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#2YVRL8QYC",
-                    "name": "Fares Attieh"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#2YVRL8QYC",
-                    "name": "Fares Attieh"
-                  },
-                  "destructionPercent": 58,
-                  "stars": 2
-                }
-              ]
+              "totalLooted": 8345
             },
             {
               "id": 70000006,
@@ -2035,25 +1424,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 2,
-              "totalLooted": 8887,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#QL9JP9RYG",
-                    "name": "boudiii"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#QL9JP9RYG",
-                    "name": "boudiii"
-                  },
-                  "destructionPercent": 51,
-                  "stars": 1
-                }
-              ]
+              "totalLooted": 8887
             },
             {
               "id": 70000007,
@@ -2062,25 +1433,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 2,
-              "totalLooted": 8917,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#2VUYLGJGC",
-                    "name": "rawad"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                },
-                {
-                  "attacker": {
-                    "tag": "#2VUYLGJGC",
-                    "name": "rawad"
-                  },
-                  "destructionPercent": 48,
-                  "stars": 1
-                }
-              ]
+              "totalLooted": 8917
             },
             {
               "id": 70000008,
@@ -2089,620 +1442,7 @@
               "destructionPercent": 100,
               "stars": 3,
               "attackCount": 1,
-              "totalLooted": 5563,
-              "attacks": [
-                {
-                  "attacker": {
-                    "tag": "#GY9V00VGY",
-                    "name": "chris"
-                  },
-                  "destructionPercent": 100,
-                  "stars": 3
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "state": "ended",
-      "startTime": "20261218T070000.000Z",
-      "endTime": "20261221T070000.000Z",
-      "capitalTotalLoot": 327219,
-      "raidsCompleted": 4,
-      "totalAttacks": 105,
-      "enemyDistrictsDestroyed": 36,
-      "offensiveReward": 163,
-      "defensiveReward": 121,
-      "attackLog": [
-        {
-          "defender": {
-            "tag": "#2L2Q8LYG8",
-            "name": "sukadana",
-            "level": 17,
-            "badgeUrls": {
-              "small": "https://api-assets.clashofclans.com/badges/70/q7HhxbgARi5iJSuoXHVM5M-hmF-_9fFR9pvqNl4Pi40.png",
-              "large": "https://api-assets.clashofclans.com/badges/512/q7HhxbgARi5iJSuoXHVM5M-hmF-_9fFR9pvqNl4Pi40.png",
-              "medium": "https://api-assets.clashofclans.com/badges/200/q7HhxbgARi5iJSuoXHVM5M-hmF-_9fFR9pvqNl4Pi40.png"
-            }
-          },
-          "attackCount": 24,
-          "districtCount": 9,
-          "districtsDestroyed": 9,
-          "districts": [
-            {
-              "id": 70000000,
-              "name": "Capital Peak",
-              "districtHallLevel": 9,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 6,
-              "totalLooted": 12098
-            },
-            {
-              "id": 70000001,
-              "name": "Barbarian Camp",
-              "districtHallLevel": 4,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 2,
-              "totalLooted": 9681
-            },
-            {
-              "id": 70000002,
-              "name": "Wizard Valley",
-              "districtHallLevel": 4,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 2,
-              "totalLooted": 7455
-            },
-            {
-              "id": 70000003,
-              "name": "Balloon Lagoon",
-              "districtHallLevel": 3,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 2,
-              "totalLooted": 8459
-            },
-            {
-              "id": 70000004,
-              "name": "Builder's Workshop",
-              "districtHallLevel": 3,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 3,
-              "totalLooted": 9437
-            },
-            {
-              "id": 70000005,
-              "name": "Dragon Cliffs",
-              "districtHallLevel": 3,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 2,
-              "totalLooted": 7861
-            },
-            {
-              "id": 70000006,
-              "name": "Golem Quarry",
-              "districtHallLevel": 3,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 2,
-              "totalLooted": 8390
-            },
-            {
-              "id": 70000007,
-              "name": "Skeleton Park",
-              "districtHallLevel": 2,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 3,
-              "totalLooted": 7921
-            },
-            {
-              "id": 70000008,
-              "name": "Goblin Mines",
-              "districtHallLevel": 2,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 2,
-              "totalLooted": 5901
-            }
-          ]
-        },
-        {
-          "defender": {
-            "tag": "#2QCQ8Y8JV",
-            "name": "Rangers",
-            "level": 14,
-            "badgeUrls": {
-              "small": "https://api-assets.clashofclans.com/badges/70/u6kYrwr4YQ5h8okUmT00naGbeRvCnfLrM_3GbCws3f4.png",
-              "large": "https://api-assets.clashofclans.com/badges/512/u6kYrwr4YQ5h8okUmT00naGbeRvCnfLrM_3GbCws3f4.png",
-              "medium": "https://api-assets.clashofclans.com/badges/200/u6kYrwr4YQ5h8okUmT00naGbeRvCnfLrM_3GbCws3f4.png"
-            }
-          },
-          "attackCount": 26,
-          "districtCount": 9,
-          "districtsDestroyed": 9,
-          "districts": [
-            {
-              "id": 70000000,
-              "name": "Capital Peak",
-              "districtHallLevel": 9,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 5,
-              "totalLooted": 11736
-            },
-            {
-              "id": 70000001,
-              "name": "Barbarian Camp",
-              "districtHallLevel": 5,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 4,
-              "totalLooted": 10913
-            },
-            {
-              "id": 70000002,
-              "name": "Wizard Valley",
-              "districtHallLevel": 4,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 3,
-              "totalLooted": 8729
-            },
-            {
-              "id": 70000003,
-              "name": "Balloon Lagoon",
-              "districtHallLevel": 4,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 2,
-              "totalLooted": 8668
-            },
-            {
-              "id": 70000004,
-              "name": "Builder's Workshop",
-              "districtHallLevel": 3,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 2,
-              "totalLooted": 8427
-            },
-            {
-              "id": 70000005,
-              "name": "Dragon Cliffs",
-              "districtHallLevel": 3,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 3,
-              "totalLooted": 8125
-            },
-            {
-              "id": 70000006,
-              "name": "Golem Quarry",
-              "districtHallLevel": 3,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 3,
-              "totalLooted": 8250
-            },
-            {
-              "id": 70000007,
-              "name": "Skeleton Park",
-              "districtHallLevel": 3,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 3,
-              "totalLooted": 9294
-            },
-            {
-              "id": 70000008,
-              "name": "Goblin Mines",
-              "districtHallLevel": 2,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 1,
-              "totalLooted": 5698
-            }
-          ]
-        },
-        {
-          "defender": {
-            "tag": "#2QGPC00JQ",
-            "name": "uchirra",
-            "level": 16,
-            "badgeUrls": {
-              "small": "https://api-assets.clashofclans.com/badges/70/lRs2Xfc8QSplWbtLcCwY9KBBZNWDW8tywoKX1dZDfDE.png",
-              "large": "https://api-assets.clashofclans.com/badges/512/lRs2Xfc8QSplWbtLcCwY9KBBZNWDW8tywoKX1dZDfDE.png",
-              "medium": "https://api-assets.clashofclans.com/badges/200/lRs2Xfc8QSplWbtLcCwY9KBBZNWDW8tywoKX1dZDfDE.png"
-            }
-          },
-          "attackCount": 25,
-          "districtCount": 9,
-          "districtsDestroyed": 9,
-          "districts": [
-            {
-              "id": 70000000,
-              "name": "Capital Peak",
-              "districtHallLevel": 9,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 5,
-              "totalLooted": 12354
-            },
-            {
-              "id": 70000001,
-              "name": "Barbarian Camp",
-              "districtHallLevel": 5,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 3,
-              "totalLooted": 11180
-            },
-            {
-              "id": 70000002,
-              "name": "Wizard Valley",
-              "districtHallLevel": 4,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 2,
-              "totalLooted": 8496
-            },
-            {
-              "id": 70000003,
-              "name": "Balloon Lagoon",
-              "districtHallLevel": 4,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 3,
-              "totalLooted": 8205
-            },
-            {
-              "id": 70000004,
-              "name": "Builder's Workshop",
-              "districtHallLevel": 3,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 2,
-              "totalLooted": 8643
-            },
-            {
-              "id": 70000005,
-              "name": "Dragon Cliffs",
-              "districtHallLevel": 4,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 3,
-              "totalLooted": 7771
-            },
-            {
-              "id": 70000006,
-              "name": "Golem Quarry",
-              "districtHallLevel": 4,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 3,
-              "totalLooted": 8595
-            },
-            {
-              "id": 70000007,
-              "name": "Skeleton Park",
-              "districtHallLevel": 3,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 2,
-              "totalLooted": 7847
-            },
-            {
-              "id": 70000008,
-              "name": "Goblin Mines",
-              "districtHallLevel": 2,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 2,
-              "totalLooted": 6212
-            }
-          ]
-        },
-        {
-          "defender": {
-            "tag": "#9CGP8LV9",
-            "name": "My friend",
-            "level": 28,
-            "badgeUrls": {
-              "small": "https://api-assets.clashofclans.com/badges/70/Jubi0Y5BOmPAf5JrOH28yWHFx_4EKFSDXB0u7zw8qOc.png",
-              "large": "https://api-assets.clashofclans.com/badges/512/Jubi0Y5BOmPAf5JrOH28yWHFx_4EKFSDXB0u7zw8qOc.png",
-              "medium": "https://api-assets.clashofclans.com/badges/200/Jubi0Y5BOmPAf5JrOH28yWHFx_4EKFSDXB0u7zw8qOc.png"
-            }
-          },
-          "attackCount": 28,
-          "districtCount": 9,
-          "districtsDestroyed": 9,
-          "districts": [
-            {
-              "id": 70000000,
-              "name": "Capital Peak",
-              "districtHallLevel": 9,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 5,
-              "totalLooted": 12427
-            },
-            {
-              "id": 70000001,
-              "name": "Barbarian Camp",
-              "districtHallLevel": 5,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 3,
-              "totalLooted": 10709
-            },
-            {
-              "id": 70000002,
-              "name": "Wizard Valley",
-              "districtHallLevel": 4,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 3,
-              "totalLooted": 8402
-            },
-            {
-              "id": 70000003,
-              "name": "Balloon Lagoon",
-              "districtHallLevel": 4,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 4,
-              "totalLooted": 8753
-            },
-            {
-              "id": 70000004,
-              "name": "Builder's Workshop",
-              "districtHallLevel": 3,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 2,
-              "totalLooted": 8909
-            },
-            {
-              "id": 70000005,
-              "name": "Dragon Cliffs",
-              "districtHallLevel": 4,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 3,
-              "totalLooted": 8605
-            },
-            {
-              "id": 70000006,
-              "name": "Golem Quarry",
-              "districtHallLevel": 4,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 3,
-              "totalLooted": 9531
-            },
-            {
-              "id": 70000007,
-              "name": "Skeleton Park",
-              "districtHallLevel": 3,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 3,
-              "totalLooted": 9557
-            },
-            {
-              "id": 70000008,
-              "name": "Goblin Mines",
-              "districtHallLevel": 2,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 2,
-              "totalLooted": 6220
-            }
-          ]
-        },
-        {
-          "defender": {
-            "tag": "#2L2LP2CYC",
-            "name": "The Backyard",
-            "level": 16,
-            "badgeUrls": {
-              "small": "https://api-assets.clashofclans.com/badges/70/o9zTa8fKX8gFsAepY5oVYwet2qJo-YLkNZ53sX9Qiho.png",
-              "large": "https://api-assets.clashofclans.com/badges/512/o9zTa8fKX8gFsAepY5oVYwet2qJo-YLkNZ53sX9Qiho.png",
-              "medium": "https://api-assets.clashofclans.com/badges/200/o9zTa8fKX8gFsAepY5oVYwet2qJo-YLkNZ53sX9Qiho.png"
-            }
-          },
-          "attackCount": 2,
-          "districtCount": 9,
-          "districtsDestroyed": 0,
-          "districts": [
-            {
-              "id": 70000000,
-              "name": "Capital Peak",
-              "districtHallLevel": 9,
-              "destructionPercent": 0,
-              "stars": 0,
-              "attackCount": 0,
-              "totalLooted": 0
-            },
-            {
-              "id": 70000001,
-              "name": "Barbarian Camp",
-              "districtHallLevel": 4,
-              "destructionPercent": 0,
-              "stars": 0,
-              "attackCount": 0,
-              "totalLooted": 0
-            },
-            {
-              "id": 70000002,
-              "name": "Wizard Valley",
-              "districtHallLevel": 4,
-              "destructionPercent": 0,
-              "stars": 0,
-              "attackCount": 0,
-              "totalLooted": 0
-            },
-            {
-              "id": 70000003,
-              "name": "Balloon Lagoon",
-              "districtHallLevel": 4,
-              "destructionPercent": 0,
-              "stars": 0,
-              "attackCount": 0,
-              "totalLooted": 0
-            },
-            {
-              "id": 70000004,
-              "name": "Builder's Workshop",
-              "districtHallLevel": 3,
-              "destructionPercent": 0,
-              "stars": 0,
-              "attackCount": 0,
-              "totalLooted": 0
-            },
-            {
-              "id": 70000005,
-              "name": "Dragon Cliffs",
-              "districtHallLevel": 4,
-              "destructionPercent": 0,
-              "stars": 0,
-              "attackCount": 0,
-              "totalLooted": 0
-            },
-            {
-              "id": 70000006,
-              "name": "Golem Quarry",
-              "districtHallLevel": 4,
-              "destructionPercent": 0,
-              "stars": 0,
-              "attackCount": 0,
-              "totalLooted": 0
-            },
-            {
-              "id": 70000007,
-              "name": "Skeleton Park",
-              "districtHallLevel": 3,
-              "destructionPercent": 44,
-              "stars": 1,
-              "attackCount": 1,
-              "totalLooted": 3140
-            },
-            {
-              "id": 70000008,
-              "name": "Goblin Mines",
-              "districtHallLevel": 2,
-              "destructionPercent": 88,
-              "stars": 2,
-              "attackCount": 1,
-              "totalLooted": 4620
-            }
-          ]
-        }
-      ],
-      "defenseLog": [
-        {
-          "attacker": {
-            "tag": "#2GQLVJ2PJ",
-            "name": "Erudite",
-            "level": 18,
-            "badgeUrls": {
-              "small": "https://api-assets.clashofclans.com/badges/70/kK1DZWdkuHNQ_vwJReOjPlP0ikARTee03GbcBkD-Pd0.png",
-              "large": "https://api-assets.clashofclans.com/badges/512/kK1DZWdkuHNQ_vwJReOjPlP0ikARTee03GbcBkD-Pd0.png",
-              "medium": "https://api-assets.clashofclans.com/badges/200/kK1DZWdkuHNQ_vwJReOjPlP0ikARTee03GbcBkD-Pd0.png"
-            }
-          },
-          "attackCount": 17,
-          "districtCount": 9,
-          "districtsDestroyed": 5,
-          "districts": [
-            {
-              "id": 70000000,
-              "name": "Capital Peak",
-              "districtHallLevel": 9,
-              "destructionPercent": 0,
-              "stars": 0,
-              "attackCount": 0,
-              "totalLooted": 0
-            },
-            {
-              "id": 70000001,
-              "name": "Barbarian Camp",
-              "districtHallLevel": 5,
-              "destructionPercent": 0,
-              "stars": 0,
-              "attackCount": 0,
-              "totalLooted": 0
-            },
-            {
-              "id": 70000002,
-              "name": "Wizard Valley",
-              "districtHallLevel": 4,
-              "destructionPercent": 35,
-              "stars": 0,
-              "attackCount": 1,
-              "totalLooted": 1705
-            },
-            {
-              "id": 70000003,
-              "name": "Balloon Lagoon",
-              "districtHallLevel": 4,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 3,
-              "totalLooted": 8493
-            },
-            {
-              "id": 70000004,
-              "name": "Builder's Workshop",
-              "districtHallLevel": 4,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 3,
-              "totalLooted": 8743
-            },
-            {
-              "id": 70000005,
-              "name": "Dragon Cliffs",
-              "districtHallLevel": 4,
-              "destructionPercent": 91,
-              "stars": 2,
-              "attackCount": 3,
-              "totalLooted": 7560
-            },
-            {
-              "id": 70000006,
-              "name": "Golem Quarry",
-              "districtHallLevel": 4,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 3,
-              "totalLooted": 9115
-            },
-            {
-              "id": 70000007,
-              "name": "Skeleton Park",
-              "districtHallLevel": 3,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 3,
-              "totalLooted": 9136
-            },
-            {
-              "id": 70000008,
-              "name": "Goblin Mines",
-              "districtHallLevel": 2,
-              "destructionPercent": 100,
-              "stars": 3,
-              "attackCount": 1,
-              "totalLooted": 5506
+              "totalLooted": 5563
             }
           ]
         }
