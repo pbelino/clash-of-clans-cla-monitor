@@ -173,6 +173,13 @@
         "opponentAttacks": 0
       },
       {
+        "tag": "#2YV2JYG8P",
+        "name": "DeNz",
+        "townhallLevel": 18,
+        "mapPosition": 6,
+        "opponentAttacks": 0
+      },
+      {
         "tag": "#PGC0L8ULG",
         "name": "jessmaldito",
         "townhallLevel": 19,
@@ -233,13 +240,6 @@
         "name": "mr.alone",
         "townhallLevel": 18,
         "mapPosition": 8,
-        "opponentAttacks": 0
-      },
-      {
-        "tag": "#LYGGQPGV",
-        "name": "bench21",
-        "townhallLevel": 18,
-        "mapPosition": 7,
         "opponentAttacks": 0
       }
     ]

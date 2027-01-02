@@ -1,6 +1,6 @@
 # Relatório do clã
 
-_Atualizado em 01/01 20:44 (UTC-3)_
+_Atualizado em 02/01 03:31 (UTC-3)_
 
 ## Seinão? (#2C829YRCP)
 
@@ -15,7 +15,7 @@ _Atualizado em 01/01 20:44 (UTC-3)_
 | Mais estrelas na guerra | - |
 | 3 estrelas acima da posição | - |
 | Maiores doadores | Belinoide (925), Gansolas45@ (792), Jander (406) |
-| Maior saque no Raide | TOMAZZO_RT (25965), Peba Clash (24448), PrEtInHO (23478) |
+| Maior saque no Raide | TOMAZZO_RT (25965), Peba Clash (24448), Caraxes (23693) |
 | Mais pontos nos Jogos do Clã | Leo e teca ⚔️ (10000), Marcos (10000), rodrigues25 (10000) |
 | Fiéis (em dia e participaram) | 777J0KER, BAGULA, Belinoide, Caraxes, Dupla DoBarulho, Ed1984, Flávio Cactos, Flø$t@67, FX MARCÃO, Ganhabread, Gansolas45@, GOOD OF WAR, Kaus, Leo e teca ⚔️, LES69, MAGIOLO, Marcos, NARDO, OGEID, pimentinha, PrEtInHO, rodrigues25, Rony, Sr.Smith, victor, Wallace Lima |
 | Medalhas bônus da Liga (sugestão) | - |
@@ -53,7 +53,7 @@ _Nada a apontar._
 
 ## Capital do clã / Raide
 
-**Em andamento** até 04/01 04:00: 18 de 49 já atacaram · 325.224 de ouro da capital
+**Em andamento** até 04/01 04:00: 21 de 49 já atacaram · 377.602 de ouro da capital
 
 **Último encerrado** (25/12 a 28/12): 24 participantes · 399.077 de ouro
 
@@ -61,8 +61,8 @@ _Nada a apontar._
 |---|---|---|
 | wollverine | 0 | não participou |
 | GUIND.IGLIO | 0 | não participou |
-| Flø$t@67 | 0 | não participou |
 | VWB | 0 | não participou |
+| Flø$t@67 | 0 | não participou |
 | jusbins | 0 | não participou |
 | victor | 0 | não participou |
 | HelyTKD | 0 | não participou |
@@ -75,8 +75,8 @@ _Nada a apontar._
 | Klertinho | 0 | não participou |
 | @luiz | 0 | não participou |
 | R31GT0M4T3 | 0 | não participou |
-| pimentinha | 0 | não participou |
 | Peba Clash | 0 | não participou |
+| pimentinha | 0 | não participou |
 | GulosoDaSilva=) | 0 | não participou |
 | agdcr | 0 | não participou |
 | Jander | 0 | não participou |
@@ -156,8 +156,8 @@ _Precisa de 15 dias de histórico (desde 2026-12-25)._
 |---|---|---|---|---|
 | LES69 | 16 | 152 | 304 | 50 |
 | FX MARCÃO | 16 | 156 | 304 | 51 |
-| 777J0KER | 15 | 215 | 326 | 66 |
-| 6657ty56 | 16 | 208 | 299 | 69 |
+| 777J0KER | 15 | 215 | 327 | 66 |
+| 6657ty56 | 16 | 208 | 300 | 69 |
 
 ### Faltas recorrentes (últimos 4 eventos, sem olhar o mês)
 
@@ -173,32 +173,27 @@ _Nada a apontar._
 |---|---|---|
 | 2027-01-01 | 01 | entrou |
 | 2026-12-30 | Dieh | entrou |
-| 2026-12-30 | GulosoDaSilva=) | entrou |
 | 2026-12-30 | @luiz | entrou |
-| 2026-12-30 | Rei macaco | saiu |
+| 2026-12-30 | GulosoDaSilva=) | entrou |
 | 2026-12-30 | Soap | saiu |
+| 2026-12-30 | Rei macaco | saiu |
+| 2026-12-29 | Conrado | entrou |
 | 2026-12-29 | agdcr | entrou |
 | 2026-12-29 | Klertinho | entrou |
-| 2026-12-29 | Conrado | entrou |
 | 2026-12-29 | THE FURIOS | saiu |
 | 2026-12-28 | Peba Clash | entrou |
 | 2026-12-28 | Jander | entrou |
 | 2026-12-28 | Leo e teh | entrou |
 | 2026-12-28 | Leobr | saiu |
+| 2026-12-27 | michel | entrou |
 | 2026-12-27 | jusbins | entrou |
 | 2026-12-27 | ErikVelho | entrou |
 | 2026-12-27 | pimentinha | entrou |
-| 2026-12-27 | michel | entrou |
 | 2026-12-27 | wollverine | entrou |
-| 2026-12-27 | joaojed23 | saiu |
+| 2026-12-27 | Diogo | saiu |
+| 2026-12-27 | rei Andre | saiu |
 | 2026-12-27 | Tigre | saiu |
 | 2026-12-27 | Night dream❤️ | saiu |
 | 2026-12-27 | #Rei Yuri | saiu |
-| 2026-12-27 | rei Andre | saiu |
-| 2026-12-27 | Diogo | saiu |
 | 2026-12-27 | Ragnar.07 | saiu |
-| 2026-12-26 | HelyTKD | entrou |
-| 2026-12-26 | joaojed23 | entrou |
-| 2026-12-26 | TOMAZZO_RT | entrou |
-| 2026-12-26 | PEDRO _RT | entrou |
-| 2026-12-26 | Tigre | entrou |
+| 2026-12-27 | joaojed23 | saiu |

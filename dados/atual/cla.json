@@ -17,7 +17,7 @@
   },
   "clanLevel": 13,
   "clanPoints": 73400,
-  "clanBuilderBasePoints": 31012,
+  "clanBuilderBasePoints": 31000,
   "clanCapitalPoints": 2474,
   "capitalLeague": {
     "id": 85000012,
@@ -62,7 +62,7 @@
       "builderBaseTrophies": 4494,
       "clanRank": 1,
       "previousClanRank": 1,
-      "donations": 157,
+      "donations": 187,
       "donationsReceived": 124,
       "playerHouse": {
         "elements": [
@@ -217,7 +217,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png"
         }
       },
-      "trophies": 391,
+      "trophies": 402,
       "builderBaseTrophies": 4798,
       "clanRank": 4,
       "previousClanRank": 4,
@@ -600,59 +600,6 @@
       }
     },
     {
-      "tag": "#L90YYRU90",
-      "name": "Flø$t@67",
-      "role": "admin",
-      "townHallLevel": 15,
-      "expLevel": 180,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-        }
-      },
-      "leagueTier": {
-        "id": 105000023,
-        "name": "P.E.K.K.A League 23",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leaguetiers/125/0eDMQmsiZ0gs8xzViGfVETnYjwzgELTKwYhH3izevT4.png",
-          "large": "https://api-assets.clashofclans.com/leaguetiers/326/0eDMQmsiZ0gs8xzViGfVETnYjwzgELTKwYhH3izevT4.png"
-        }
-      },
-      "trophies": 217,
-      "builderBaseTrophies": 2839,
-      "clanRank": 12,
-      "previousClanRank": 12,
-      "donations": 50,
-      "donationsReceived": 0,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000002
-          },
-          {
-            "type": "walls",
-            "id": 82000052
-          },
-          {
-            "type": "roof",
-            "id": 82000036
-          },
-          {
-            "type": "decoration",
-            "id": 82000064
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000024,
-        "name": "Iron League II"
-      }
-    },
-    {
       "tag": "#Q8GQ9QUVY",
       "name": "VWB",
       "role": "admin",
@@ -674,9 +621,9 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/0eDMQmsiZ0gs8xzViGfVETnYjwzgELTKwYhH3izevT4.png"
         }
       },
-      "trophies": 214,
+      "trophies": 237,
       "builderBaseTrophies": 2604,
-      "clanRank": 13,
+      "clanRank": 12,
       "previousClanRank": 13,
       "donations": 0,
       "donationsReceived": 0,
@@ -703,6 +650,59 @@
       "builderBaseLeague": {
         "id": 44000023,
         "name": "Iron League III"
+      }
+    },
+    {
+      "tag": "#L90YYRU90",
+      "name": "Flø$t@67",
+      "role": "admin",
+      "townHallLevel": 15,
+      "expLevel": 180,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+        }
+      },
+      "leagueTier": {
+        "id": 105000023,
+        "name": "P.E.K.K.A League 23",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leaguetiers/125/0eDMQmsiZ0gs8xzViGfVETnYjwzgELTKwYhH3izevT4.png",
+          "large": "https://api-assets.clashofclans.com/leaguetiers/326/0eDMQmsiZ0gs8xzViGfVETnYjwzgELTKwYhH3izevT4.png"
+        }
+      },
+      "trophies": 217,
+      "builderBaseTrophies": 2839,
+      "clanRank": 13,
+      "previousClanRank": 12,
+      "donations": 50,
+      "donationsReceived": 0,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000002
+          },
+          {
+            "type": "walls",
+            "id": 82000052
+          },
+          {
+            "type": "roof",
+            "id": 82000036
+          },
+          {
+            "type": "decoration",
+            "id": 82000064
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000024,
+        "name": "Iron League II"
       }
     },
     {
@@ -1185,10 +1185,10 @@
         }
       },
       "trophies": 0,
-      "builderBaseTrophies": 2809,
+      "builderBaseTrophies": 2761,
       "clanRank": 23,
       "previousClanRank": 23,
-      "donations": 221,
+      "donations": 286,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -1211,8 +1211,8 @@
         ]
       },
       "builderBaseLeague": {
-        "id": 44000024,
-        "name": "Iron League II"
+        "id": 44000023,
+        "name": "Iron League III"
       }
     },
     {
@@ -1641,7 +1641,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/3kJYaYpDwKF8AEkwRLkm-947_t2mAhpEQcZJYulPPIA.png"
         }
       },
-      "trophies": 81,
+      "trophies": 96,
       "builderBaseTrophies": 2947,
       "clanRank": 32,
       "previousClanRank": 31,
@@ -1918,39 +1918,6 @@
       }
     },
     {
-      "tag": "#R2JUYLCVQ",
-      "name": "pimentinha",
-      "role": "member",
-      "townHallLevel": 11,
-      "expLevel": 79,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-        }
-      },
-      "leagueTier": {
-        "id": 105000004,
-        "name": "Barbarian League 4",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leaguetiers/125/CoTrW7nhyiNIDCI4WHUK-0BuhOxibwd_tfASdtmMWFE.png",
-          "large": "https://api-assets.clashofclans.com/leaguetiers/326/CoTrW7nhyiNIDCI4WHUK-0BuhOxibwd_tfASdtmMWFE.png"
-        }
-      },
-      "trophies": 371,
-      "builderBaseTrophies": 1763,
-      "clanRank": 38,
-      "previousClanRank": 37,
-      "donations": 312,
-      "donationsReceived": 458,
-      "builderBaseLeague": {
-        "id": 44000017,
-        "name": "Copper League III"
-      }
-    },
-    {
       "tag": "#GRYGPC92L",
       "name": "Peba Clash",
       "role": "member",
@@ -1972,9 +1939,9 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/CoTrW7nhyiNIDCI4WHUK-0BuhOxibwd_tfASdtmMWFE.png"
         }
       },
-      "trophies": 368,
+      "trophies": 408,
       "builderBaseTrophies": 2176,
-      "clanRank": 39,
+      "clanRank": 38,
       "previousClanRank": 38,
       "donations": 63,
       "donationsReceived": 198,
@@ -2004,11 +1971,44 @@
       }
     },
     {
+      "tag": "#R2JUYLCVQ",
+      "name": "pimentinha",
+      "role": "member",
+      "townHallLevel": 11,
+      "expLevel": 79,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+        }
+      },
+      "leagueTier": {
+        "id": 105000004,
+        "name": "Barbarian League 4",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leaguetiers/125/CoTrW7nhyiNIDCI4WHUK-0BuhOxibwd_tfASdtmMWFE.png",
+          "large": "https://api-assets.clashofclans.com/leaguetiers/326/CoTrW7nhyiNIDCI4WHUK-0BuhOxibwd_tfASdtmMWFE.png"
+        }
+      },
+      "trophies": 371,
+      "builderBaseTrophies": 1763,
+      "clanRank": 39,
+      "previousClanRank": 37,
+      "donations": 312,
+      "donationsReceived": 458,
+      "builderBaseLeague": {
+        "id": 44000017,
+        "name": "Copper League III"
+      }
+    },
+    {
       "tag": "#G00RC9JU9",
       "name": "GulosoDaSilva=)",
       "role": "member",
       "townHallLevel": 11,
-      "expLevel": 90,
+      "expLevel": 91,
       "league": {
         "id": 29000000,
         "name": "Unranked",
@@ -2029,7 +2029,7 @@
       "builderBaseTrophies": 921,
       "clanRank": 40,
       "previousClanRank": 39,
-      "donations": 353,
+      "donations": 390,
       "donationsReceived": 36,
       "playerHouse": {
         "elements": [
@@ -2116,7 +2116,7 @@
       "clanRank": 42,
       "previousClanRank": 41,
       "donations": 406,
-      "donationsReceived": 2688,
+      "donationsReceived": 2885,
       "playerHouse": {
         "elements": [
           {
@@ -2146,8 +2146,8 @@
       "tag": "#GCGVLLC9C",
       "name": "ErikVelho",
       "role": "member",
-      "townHallLevel": 10,
-      "expLevel": 78,
+      "townHallLevel": 11,
+      "expLevel": 79,
       "league": {
         "id": 29000000,
         "name": "Unranked",
@@ -2164,7 +2164,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/CoTrW7nhyiNIDCI4WHUK-0BuhOxibwd_tfASdtmMWFE.png"
         }
       },
-      "trophies": 239,
+      "trophies": 332,
       "builderBaseTrophies": 1566,
       "clanRank": 43,
       "previousClanRank": 42,
@@ -2433,7 +2433,7 @@
       "builderBaseTrophies": 2822,
       "clanRank": 48,
       "previousClanRank": 47,
-      "donations": 0,
+      "donations": 65,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -2606,5 +2606,5 @@
     "name": "Português",
     "languageCode": "PT"
   },
-  "_coletado_em": "2027-01-01T23:44:27.866035+00:00"
+  "_coletado_em": "2027-01-02T06:31:14.263796+00:00"
 }

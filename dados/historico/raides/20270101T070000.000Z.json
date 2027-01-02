@@ -2,10 +2,10 @@
   "state": "ongoing",
   "startTime": "20270101T070000.000Z",
   "endTime": "20270104T070000.000Z",
-  "capitalTotalLoot": 325224,
+  "capitalTotalLoot": 377602,
   "raidsCompleted": 4,
-  "totalAttacks": 99,
-  "enemyDistrictsDestroyed": 36,
+  "totalAttacks": 115,
+  "enemyDistrictsDestroyed": 43,
   "offensiveReward": 0,
   "defensiveReward": 0,
   "members": [
@@ -36,10 +36,10 @@
     {
       "tag": "#Q28PGP2QV",
       "name": "Jander",
-      "attacks": 3,
+      "attacks": 6,
       "attackLimit": 5,
       "bonusAttackLimit": 1,
-      "capitalResourcesLooted": 9108
+      "capitalResourcesLooted": 20297
     },
     {
       "tag": "#LG9LLJPRQ",
@@ -56,6 +56,14 @@
       "attackLimit": 5,
       "bonusAttackLimit": 1,
       "capitalResourcesLooted": 17968
+    },
+    {
+      "tag": "#GCGVLLC9C",
+      "name": "ErikVelho",
+      "attacks": 1,
+      "attackLimit": 5,
+      "bonusAttackLimit": 1,
+      "capitalResourcesLooted": 2402
     },
     {
       "tag": "#R9L9JRUY9",
@@ -96,6 +104,22 @@
       "attackLimit": 5,
       "bonusAttackLimit": 1,
       "capitalResourcesLooted": 17310
+    },
+    {
+      "tag": "#YGJRPCURU",
+      "name": "Caraxes",
+      "attacks": 6,
+      "attackLimit": 5,
+      "bonusAttackLimit": 1,
+      "capitalResourcesLooted": 23693
+    },
+    {
+      "tag": "#Q8GQ9QUVY",
+      "name": "VWB",
+      "attacks": 6,
+      "attackLimit": 5,
+      "bonusAttackLimit": 1,
+      "capitalResourcesLooted": 15094
     },
     {
       "tag": "#GRYGPC92L",
@@ -1414,9 +1438,9 @@
           "medium": "https://api-assets.clashofclans.com/badges/200/_tmggnT4QkPyjs_imZliyf039d-my4ZpwPrbP1xvZug.png"
         }
       },
-      "attackCount": 1,
+      "attackCount": 17,
       "districtCount": 9,
-      "districtsDestroyed": 0,
+      "districtsDestroyed": 7,
       "districts": [
         {
           "id": 70000000,
@@ -1431,19 +1455,63 @@
           "id": 70000001,
           "name": "Barbarian Camp",
           "districtHallLevel": 5,
-          "destructionPercent": 0,
-          "stars": 0,
-          "attackCount": 0,
-          "totalLooted": 0
+          "destructionPercent": 100,
+          "stars": 3,
+          "attackCount": 3,
+          "totalLooted": 11456,
+          "attacks": [
+            {
+              "attacker": {
+                "tag": "#YGJRPCURU",
+                "name": "Caraxes"
+              },
+              "destructionPercent": 100,
+              "stars": 3
+            },
+            {
+              "attacker": {
+                "tag": "#YGJRPCURU",
+                "name": "Caraxes"
+              },
+              "destructionPercent": 85,
+              "stars": 1
+            },
+            {
+              "attacker": {
+                "tag": "#YGJRPCURU",
+                "name": "Caraxes"
+              },
+              "destructionPercent": 49,
+              "stars": 0
+            }
+          ]
         },
         {
           "id": 70000002,
           "name": "Wizard Valley",
           "districtHallLevel": 4,
-          "destructionPercent": 0,
-          "stars": 0,
-          "attackCount": 0,
-          "totalLooted": 0
+          "destructionPercent": 100,
+          "stars": 3,
+          "attackCount": 2,
+          "totalLooted": 8957,
+          "attacks": [
+            {
+              "attacker": {
+                "tag": "#YGJRPCURU",
+                "name": "Caraxes"
+              },
+              "destructionPercent": 100,
+              "stars": 3
+            },
+            {
+              "attacker": {
+                "tag": "#YGJRPCURU",
+                "name": "Caraxes"
+              },
+              "destructionPercent": 67,
+              "stars": 2
+            }
+          ]
         },
         {
           "id": 70000003,
@@ -1458,38 +1526,124 @@
           "id": 70000004,
           "name": "Builder's Workshop",
           "districtHallLevel": 4,
-          "destructionPercent": 0,
-          "stars": 0,
-          "attackCount": 0,
-          "totalLooted": 0
+          "destructionPercent": 100,
+          "stars": 3,
+          "attackCount": 3,
+          "totalLooted": 9397,
+          "attacks": [
+            {
+              "attacker": {
+                "tag": "#Q8GQ9QUVY",
+                "name": "VWB"
+              },
+              "destructionPercent": 100,
+              "stars": 3
+            },
+            {
+              "attacker": {
+                "tag": "#Q8GQ9QUVY",
+                "name": "VWB"
+              },
+              "destructionPercent": 66,
+              "stars": 2
+            },
+            {
+              "attacker": {
+                "tag": "#Q8GQ9QUVY",
+                "name": "VWB"
+              },
+              "destructionPercent": 22,
+              "stars": 0
+            }
+          ]
         },
         {
           "id": 70000005,
           "name": "Dragon Cliffs",
           "districtHallLevel": 4,
-          "destructionPercent": 0,
-          "stars": 0,
-          "attackCount": 0,
-          "totalLooted": 0
+          "destructionPercent": 100,
+          "stars": 3,
+          "attackCount": 4,
+          "totalLooted": 8977,
+          "attacks": [
+            {
+              "attacker": {
+                "tag": "#Q8GQ9QUVY",
+                "name": "VWB"
+              },
+              "destructionPercent": 100,
+              "stars": 3
+            },
+            {
+              "attacker": {
+                "tag": "#Q8GQ9QUVY",
+                "name": "VWB"
+              },
+              "destructionPercent": 84,
+              "stars": 2
+            },
+            {
+              "attacker": {
+                "tag": "#Q8GQ9QUVY",
+                "name": "VWB"
+              },
+              "destructionPercent": 53,
+              "stars": 1
+            },
+            {
+              "attacker": {
+                "tag": "#YGJRPCURU",
+                "name": "Caraxes"
+              },
+              "destructionPercent": 35,
+              "stars": 0
+            }
+          ]
         },
         {
           "id": 70000006,
           "name": "Golem Quarry",
           "districtHallLevel": 4,
-          "destructionPercent": 0,
-          "stars": 0,
-          "attackCount": 0,
-          "totalLooted": 0
+          "destructionPercent": 100,
+          "stars": 3,
+          "attackCount": 2,
+          "totalLooted": 8396,
+          "attacks": [
+            {
+              "attacker": {
+                "tag": "#Q28PGP2QV",
+                "name": "Jander"
+              },
+              "destructionPercent": 100,
+              "stars": 3
+            },
+            {
+              "attacker": {
+                "tag": "#Q28PGP2QV",
+                "name": "Jander"
+              },
+              "destructionPercent": 44,
+              "stars": 0
+            }
+          ]
         },
         {
           "id": 70000007,
           "name": "Skeleton Park",
           "districtHallLevel": 3,
-          "destructionPercent": 67,
-          "stars": 2,
-          "attackCount": 1,
-          "totalLooted": 4940,
+          "destructionPercent": 100,
+          "stars": 3,
+          "attackCount": 2,
+          "totalLooted": 7733,
           "attacks": [
+            {
+              "attacker": {
+                "tag": "#Q28PGP2QV",
+                "name": "Jander"
+              },
+              "destructionPercent": 100,
+              "stars": 3
+            },
             {
               "attacker": {
                 "tag": "#LCY88UJYU",
@@ -1504,10 +1658,20 @@
           "id": 70000008,
           "name": "Goblin Mines",
           "districtHallLevel": 2,
-          "destructionPercent": 0,
-          "stars": 0,
-          "attackCount": 0,
-          "totalLooted": 0
+          "destructionPercent": 100,
+          "stars": 3,
+          "attackCount": 1,
+          "totalLooted": 2402,
+          "attacks": [
+            {
+              "attacker": {
+                "tag": "#GCGVLLC9C",
+                "name": "ErikVelho"
+              },
+              "destructionPercent": 100,
+              "stars": 3
+            }
+          ]
         }
       ]
     }
